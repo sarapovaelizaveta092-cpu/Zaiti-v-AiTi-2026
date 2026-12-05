@@ -1,0 +1,139 @@
+{
+  "config": {
+    "normal_path": "/home/runner/workspace/gtd_benchmark/vendor/обучение/data/Обучающая выборка.csv.gz",
+    "ks1_path": "/home/runner/workspace/gtd_benchmark/vendor/обучение/data/КС-1.csv.gz",
+    "ks2_path": "/home/runner/workspace/gtd_benchmark/vendor/обучение/data/КС-2.csv.gz",
+    "vendor_dir": "/home/runner/workspace/gtd_benchmark/vendor",
+    "output_dir": "/home/runner/workspace/hybrid_v5/outputs_v5_run_20261126",
+    "train_range": [
+      "2024-01-01",
+      "2025-01-01"
+    ],
+    "cal_range": [
+      "2024-03-01",
+      "2024-03-18"
+    ],
+    "test_range": [
+      "2024-03-18",
+      "2024-04-01"
+    ],
+    "exclude_train_month": 3,
+    "window_rows": 600,
+    "baseline_rows": 60,
+    "start_minute": 120,
+    "nn_min_window": 60,
+    "nn_max_window": 180,
+    "judge_window": 60,
+    "warning_local_hold": 10,
+    "judge_hold": 10,
+    "event_merge_minutes": 30,
+    "budgets_events_per_100h": {
+      "warning": 2.0,
+      "alarm": 1.0
+    },
+    "seed": 20261122,
+    "nn_epochs": 12,
+    "judge_epochs": 12,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "samples_per_case": 8,
+    "calibration_grid": 201,
+    "warning_grid": 41,
+    "bootstrap_repeats": 500,
+    "torch_threads": 1
+  },
+  "thresholds": {
+    "thr_local_warn": 5.000548814302351,
+    "thr_judge_warn": -0.8324069380760193,
+    "thr_judge_alarm": -0.8324069380760193
+  },
+  "normalizations": {
+    "judge_center": [
+      0.9111103415489197,
+      0.5360774993896484,
+      0.2951253652572632,
+      0.0,
+      -2.6436548233032227,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "judge_scale": [
+      1.2889184951782227,
+      0.9767419099807739,
+      0.4875311255455017,
+      1.0,
+      1.1117116212844849,
+      1.0,
+      1.0,
+      1.0,
+      0.6583759784698486
+    ],
+    "local_center": [
+      -0.0037991698316428534,
+      0.0009355077013411001,
+      -0.014062156213621292,
+      -0.024935904244769762,
+      -0.0004236172894331175,
+      -0.0015389579028511312
+    ],
+    "local_mad": [
+      0.2745887846643405,
+      0.2196295376189825,
+      0.27507308975290085,
+      0.05,
+      0.20950824778172994,
+      0.110617676361758
+    ],
+    "global_center": [
+      -0.016794854839734197,
+      -0.009011612053076545,
+      -0.018305988432744558,
+      -0.05923574667585618,
+      -0.013890154395581611,
+      -0.020540202982572753
+    ],
+    "global_mad": [
+      0.2896230347714019,
+      0.21173090803066408,
+      0.2787467771335162,
+      0.05,
+      0.21496615368460947,
+      0.13346461847730556
+    ],
+    "local_sha256": "3fd3d5bc417e7241c34d26237daf2a124e46db70f77be26d6f427bdfecd7fdfa"
+  },
+  "artifacts": {
+    "local_branch.npz": "3fd3d5bc417e7241c34d26237daf2a124e46db70f77be26d6f427bdfecd7fdfa",
+    "net5.pt": "d7538bbd9bc415adba6b49d55e6edd7787109abf71e865dcacbb9ff017726d1c",
+    "judge5.pt": "642b188dc5aaafa74bcb1269c27171b54fc7916eb3c473e8598337bbcce28d0e"
+  },
+  "training_manifest_sha256": "1c959ba5b25a597f8bef7dab3a1e6273b1969fad87e4b727ea2606c418b7fd78",
+  "calibration_input_sha256": "c314957b43b45e95d52a6e4fab396a2b39d05528b39108a7a0a5932d95019b71",
+  "vendor": {
+    "status": "HASHED",
+    "files": {
+      "модель/config.json": "c431e7cd4de4655a219520801487fc3866b6d8f98114ce8190e8bbecca133e18",
+      "модель/detector_models.pkl": "459fbc46d876da535dffc5bd7f9ce406450cb1b9973517574ce91abc0c2d1504",
+      "модель/hybrid.py": "8278baf4318b2aebf2d6bcfe85549e80f273a2cf1d972c7a167104b0becc40e0",
+      "модель/judge.pt": "0d8b8c20b34d5b8ae847067c2ef44a6d07984931aefb2845ebefb9ec7768e851",
+      "модель/nn.pt": "52384979b44baae586bdfea70caf8eacc1aab5f2e445f88af135dfab6ffd6c1e",
+      "обучение/README.md": "800767e3e059cff7a0a17db228750cc19e9dcd154e385d6a0f5267a028f8ed0e",
+      "обучение/data/КС-1.csv.gz": "57524d4a933f81d3b0ff44c02b82d22cbfa263f5283ff287875d284286c08294",
+      "обучение/data/КС-2.csv.gz": "6a5fc393b26393936e3b06c2c6eb2509795259fc18fe57cf5107586106acc9b4",
+      "обучение/data/Обучающая выборка.csv.gz": "c314957b43b45e95d52a6e4fab396a2b39d05528b39108a7a0a5932d95019b71",
+      "обучение/exp_judge4.py": "c885595d6a015fe1a0e822aa42e0b17ff56ea1c4863a8517d17a8b600007f446",
+      "обучение/exp_nn3.py": "47dad285c1c67367bb40b006d6116a75b6456e2db0b1bd9ed4ee290521d748dd",
+      "обучение/exp_nn4.py": "5087955b0dbacd5dfad81b94762379e0a85688aa31109c8ad266497bb5843cd5",
+      "обучение/gtd_methods.py": "24f2f8e0a4b121ae134a506a75fa5cb59fd60b2899a6a86e88efa3a7c12d3d65",
+      "обучение/результаты/threshold_v4_форма_КС-1.json": "a6d27a28956f06459eedec4e6c7e18ef4e4f5eea311d05d956b8260a59bb5df5",
+      "обучение/результаты/v4_fold_КС-1_3.pt": "e78a16269f3e1733c745915b5bb3ee1c58ad4ff440f4204c2febc20ea5e4593c"
+    },
+    "aggregate_sha256": "d8f043d2df684df310f20a688010dd5c998ff294a2f7930a217107048be378f2"
+  },
+  "alarm_rule": "finite(judge_score) AND judge_score > thr_judge_alarm",
+  "warning_rule": "judge > thr_judge_warn OR local_held10 > thr_local_warn",
+  "threshold_selection_uses_test_or_KS": false,
+  "status": "RESEARCH_NOT_NEW_EXTERNAL_VALIDATION"
+}

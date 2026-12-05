@@ -1,0 +1,29 @@
+test_N2_boundary (tests.test_v5.V5Tests.test_N2_boundary) ... ok
+test_T600_boundary (tests.test_v5.V5Tests.test_T600_boundary) ... ok
+test_alarm_is_subset_of_warning (tests.test_v5.V5Tests.test_alarm_is_subset_of_warning) ... ok
+test_alarm_never_comes_from_local_only (tests.test_v5.V5Tests.test_alarm_never_comes_from_local_only) ... ok
+test_calibration_api_has_no_test_or_KS_argument (tests.test_v5.V5Tests.test_calibration_api_has_no_test_or_KS_argument) ... ok
+test_fold_isolation (tests.test_v5.V5Tests.test_fold_isolation) ... ok
+test_gap_is_not_bridged (tests.test_v5.V5Tests.test_gap_is_not_bridged) ... ok
+test_inf_rejected (tests.test_v5.V5Tests.test_inf_rejected) ... ok
+test_judge_prefix_causality (tests.test_v5.V5Tests.test_judge_prefix_causality) ... ok
+test_local_strict_prefix_causality (tests.test_v5.V5Tests.test_local_strict_prefix_causality) ... ok
+test_microbatch_gradients_preserve_effective_batch_objective (tests.test_v5.V5Tests.test_microbatch_gradients_preserve_effective_batch_objective) ... ok
+test_nan_rejected (tests.test_v5.V5Tests.test_nan_rejected) ... ok
+test_neural_prefix_causality (tests.test_v5.V5Tests.test_neural_prefix_causality) ... ok
+test_nn_start_at_minute120_and_history_ratio (tests.test_v5.V5Tests.test_nn_start_at_minute120_and_history_ratio) ... ok
+test_no_future_in_padded_history (tests.test_v5.V5Tests.test_no_future_in_padded_history) ... ok
+test_padding_does_not_vote (tests.test_v5.V5Tests.test_padding_does_not_vote) ... ok
+test_quality_does_not_use_future (tests.test_v5.V5Tests.test_quality_does_not_use_future) ... ok
+test_raw_rows_and_windows_do_not_overlap (tests.test_v5.V5Tests.test_raw_rows_and_windows_do_not_overlap) ... ok
+test_read_csv_rejects_duplicate_or_unsorted_times (tests.test_v5.V5Tests.test_read_csv_rejects_duplicate_or_unsorted_times) ... ok
+test_safe_numeric_local_roundtrip (tests.test_v5.V5Tests.test_safe_numeric_local_roundtrip) ... ok
+test_short_segment_metadata_does_not_change_with_future (tests.test_v5.V5Tests.test_short_segment_metadata_does_not_change_with_future) ... ok
+test_synthetic_targets_and_baseline_untouched (tests.test_v5.V5Tests.test_synthetic_targets_and_baseline_untouched) ... ok
+test_thirty_elapsed_minutes_stale (tests.test_v5.V5Tests.test_thirty_elapsed_minutes_stale) ... ok
+test_window_overlap_is_rejected (tests.test_v5.V5Tests.test_window_overlap_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.428s
+
+OK

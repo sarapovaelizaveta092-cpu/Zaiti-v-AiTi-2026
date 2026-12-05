@@ -1,0 +1,28 @@
+{
+  "verified_at_utc": "2026-11-26T19:56:02.481536+00:00",
+  "all_three_stages_completed": true,
+  "unit_tests_passed": 24,
+  "total_completed_epochs": 60,
+  "final_model_sha256_verified": true,
+  "policy_sha256_verified": true,
+  "original_vendor_unchanged": true,
+  "OOF_train_blocks": 152,
+  "OOF_cases": 608,
+  "OOF_folds_disjoint_and_cover_train": true,
+  "KS_prefix_n300_passed": true,
+  "workbook_rows_verified": {
+    "Норма": 4,
+    "Эпизоды КС": 4,
+    "Поминутно КС-1": 447,
+    "Поминутно КС-2": 1020,
+    "Обучение": 60
+  },
+  "workbook_error_cells": 0,
+  "final_weights": {
+    "local_branch.npz": "3fd3d5bc417e7241c34d26237daf2a124e46db70f77be26d6f427bdfecd7fdfa",
+    "net5.pt": "d7538bbd9bc415adba6b49d55e6edd7787109abf71e865dcacbb9ff017726d1c",
+    "judge5.pt": "642b188dc5aaafa74bcb1269c27171b54fc7916eb3c473e8598337bbcce28d0e"
+  },
+  "policy_sha256": "5a6ecd6903803798ea98c4ad0c17a511b404d8e70368ad0fb019ab7e04d73382",
+  "data_health_or_true_fault_onset_confirmed": false
+}

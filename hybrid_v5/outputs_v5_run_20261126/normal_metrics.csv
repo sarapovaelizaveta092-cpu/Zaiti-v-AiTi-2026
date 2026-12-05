@@ -1,0 +1,5 @@
+split,level,monitoring_hours,events,events_per_100h,bootstrap90_low,bootstrap90_high,active_minutes,within_budget,status
+calibration,warning,188.8,0,0.0,0.0,0.0,0,True,ASSUMED_NORMAL_PREVIOUSLY_INSPECTED_DEVELOPMENT
+calibration,alarm,165.2,0,0.0,0.0,0.0,0,True,ASSUMED_NORMAL_PREVIOUSLY_INSPECTED_DEVELOPMENT
+test,warning,180.93333333333334,0,0.0,0.0,0.0,0,True,ASSUMED_NORMAL_PREVIOUSLY_INSPECTED_DEVELOPMENT
+test,alarm,158.31666666666666,0,0.0,0.0,0.0,0,True,ASSUMED_NORMAL_PREVIOUSLY_INSPECTED_DEVELOPMENT

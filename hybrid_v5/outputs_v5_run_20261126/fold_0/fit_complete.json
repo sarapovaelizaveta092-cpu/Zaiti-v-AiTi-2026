@@ -1,0 +1,9 @@
+{
+  "fold": 0,
+  "adopted_original_fit": true,
+  "evidence": "All 12 original epoch log records, loadable state_dict and local NPZ",
+  "artifacts": {
+    "net5.pt": "f96ea1226a30544a661170d364e7bcf7580399b8a5a8499f84263a28dcf46d8c",
+    "local_branch.npz": "cb3077c40d5379bf35a813f5f61d32cd327cb51fea12732902ea61a5e13fa778"
+  }
+}

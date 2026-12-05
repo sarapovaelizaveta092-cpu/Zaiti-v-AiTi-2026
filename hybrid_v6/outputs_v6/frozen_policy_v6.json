@@ -1,0 +1,181 @@
+{
+  "config": {
+    "normal_path": "data\\normal.csv.gz",
+    "ks1_path": "data\\ks1.csv.gz",
+    "ks2_path": "data\\ks2.csv.gz",
+    "vendor_dir": "vendor",
+    "output_dir": "outputs_v6",
+    "train_range": [
+      "2024-01-01",
+      "2025-01-01"
+    ],
+    "cal_range": [
+      "2024-03-01",
+      "2024-03-18"
+    ],
+    "test_range": [
+      "2024-03-18",
+      "2024-04-01"
+    ],
+    "exclude_train_month": 3,
+    "window_rows": 600,
+    "baseline_rows": 60,
+    "start_minute": 120,
+    "nn_min_window": 60,
+    "nn_max_window": 180,
+    "judge_window": 60,
+    "warning_local_hold": 10,
+    "judge_hold": 10,
+    "event_merge_minutes": 30,
+    "budgets_events_per_100h": {
+      "warning": 2.0,
+      "alarm": 1.0
+    },
+    "seed": 20261122,
+    "nn_epochs": 12,
+    "judge_epochs": 12,
+    "batch_size": 128,
+    "microbatch_size": 16,
+    "learning_rate": 0.001,
+    "samples_per_case": 8,
+    "bootstrap_repeats": 500,
+    "torch_threads": 1,
+    "calibration_method": "max_evt_conformal",
+    "calibration_pool": "march_and_oof",
+    "evt_min_peaks": 20,
+    "evt_base_quantile": 0.97,
+    "warning_local_share": 0.3,
+    "val_samples_per_case": 4,
+    "regime_envelope_quantiles": [
+      0.005,
+      0.995
+    ],
+    "drift_bins": 10,
+    "use_mlflow": true
+  },
+  "thresholds": {
+    "thr_local_warn": 12.94240414758032,
+    "thr_judge_warn": 1.0522566555695092,
+    "thr_judge_alarm": 1.538295030593872
+  },
+  "threshold_method": "max_evt_conformal",
+  "calibration_pool": "march_and_oof",
+  "calibration_pool_blocks": {
+    "march_final": 24,
+    "oof_train": 152
+  },
+  "regime_envelope": {
+    "T1": [
+      -23.0,
+      28.7
+    ],
+    "Qtg": [
+      3952.0,
+      4884.0
+    ],
+    "N2": [
+      11497.0,
+      12236.0
+    ],
+    "T4ср": [
+      641.5,
+      728.8
+    ],
+    "Fc2": [
+      0.07,
+      0.62
+    ],
+    "Fc3": [
+      0.03,
+      0.19
+    ],
+    "Fc4": [
+      0.05,
+      0.41
+    ],
+    "Fтк4": [
+      0.01,
+      0.31
+    ],
+    "Fцс": [
+      0.03,
+      0.19
+    ],
+    "VoГГ": [
+      4.53,
+      11.544199999999982
+    ]
+  },
+  "normalizations": {
+    "judge_center": [
+      0.9111103415489197,
+      0.5360774993896484,
+      0.2951253652572632,
+      0.0,
+      -2.674363851547241,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "judge_scale": [
+      1.2889184951782227,
+      0.9767419099807739,
+      0.4875311255455017,
+      1.0,
+      1.023494005203247,
+      1.0,
+      1.0,
+      1.0,
+      0.6583759784698486
+    ],
+    "local_center": [
+      -0.0037991698316429245,
+      0.0009355077013421548,
+      -0.014062156213619446,
+      -0.024935904244769325,
+      -0.0004236172894334783,
+      -0.0015389579028514018
+    ],
+    "local_mad": [
+      0.2745887846643397,
+      0.21962953761898257,
+      0.27507308975290135,
+      0.05,
+      0.20950824778173122,
+      0.11061767636175952
+    ],
+    "global_center": [
+      -0.016794854839733087,
+      -0.009011612053077878,
+      -0.018305988432752995,
+      -0.059235746675851964,
+      -0.013890154395579613,
+      -0.02054020298257553
+    ],
+    "global_mad": [
+      0.28962303477140533,
+      0.2117309080306621,
+      0.27874677713353724,
+      0.05,
+      0.21496615368461208,
+      0.13346461847730506
+    ]
+  },
+  "artifacts": {
+    "local_branch.npz": "1c8c25994e636677bcc64b6ab59afe9abd85acb81a7e984a33cd34109eee717b",
+    "net6.pt": "781ee49839cef9d419c7cd87fa566df8950770734af288bd0951689f11cd3a60",
+    "judge6.pt": "9cc27bb3f4c27f16bdd4eb0b903795ca35681ed8088af1433a973cd6d4080b02"
+  },
+  "training_manifest_sha256": "0e51c6114dc9f565f3bd67dac420e47d064a6ae0b8131c9fc63967c4b31dff19",
+  "calibration_input_sha256": "623a1ffd8596af5e4fa37818ff0c4ec0d799958f0df26a08b52edb929afcf9f8",
+  "vendor": {
+    "status": "NOT_PROVIDED",
+    "files": {},
+    "aggregate_sha256": null
+  },
+  "alarm_rule": "finite(judge_score) AND judge_score > thr_judge_alarm",
+  "warning_rule": "judge > thr_judge_warn OR local_held10 > thr_local_warn",
+  "threshold_selection_uses_test_or_KS": false,
+  "status": "RESEARCH_NOT_NEW_EXTERNAL_VALIDATION"
+}

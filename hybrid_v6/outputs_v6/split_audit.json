@@ -1,0 +1,40 @@
+[
+  {
+    "split": "train",
+    "raw_rows": 112381,
+    "valid_rows": 103917,
+    "blocks": 152,
+    "used_rows": 91200,
+    "discarded_valid_tail_rows": 12717,
+    "quality_reasons": {
+      "ok": 103917,
+      "T600_outside_envelope": 5767,
+      "vibration_unchanged_30min": 2619,
+      "outside_working_regime": 78
+    }
+  },
+  {
+    "split": "calibration",
+    "raw_rows": 15643,
+    "valid_rows": 15636,
+    "blocks": 24,
+    "used_rows": 14400,
+    "discarded_valid_tail_rows": 1236,
+    "quality_reasons": {
+      "ok": 15636,
+      "outside_working_regime": 7
+    }
+  },
+  {
+    "split": "test",
+    "raw_rows": 15140,
+    "valid_rows": 14855,
+    "blocks": 23,
+    "used_rows": 13800,
+    "discarded_valid_tail_rows": 1055,
+    "quality_reasons": {
+      "ok": 14855,
+      "vibration_unchanged_30min": 285
+    }
+  }
+]

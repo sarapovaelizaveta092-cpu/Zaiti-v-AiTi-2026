@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Вибродиагностика ГТД</title>
+<style>
+:root {
+  --bg-app: #E4E7EB; --bg-panel: #F6F7F9; --bg-surface: #FFFFFF; --bg-subtle: #EDEFF2;
+  --bg-header: #20252B; --text-header: #E6E9ED; --text-header-muted: #9AA3AE;
+  --border: #C3CAD2; --border-inner: #DBE0E5;
+  --text: #171B21; --text-muted: #59616B; --text-dim: #7A838D;
+  --normal-fg: #4B5563; --normal-bg: #ECEEF1; --normal-bd: #B9C1CB;
+  --warn-fg: #9A5B05; --warn-bg: #FDF1CF; --warn-bd: #D18A0B;
+  --alarm-fg: #B3201E; --alarm-bg: #FBE3E1; --alarm-bd: #D2302C;
+  --na-fg: #6B7280; --na-bg: #E5E7EA; --na-bd: #A1A8B1;
+  --info-fg: #1E4FB8; --info-bg: #DFE9FB;
+  --cad-stroke: #3A4350; --cad-light: #79828D; --cad-fill: #EBEEF1; --cad-shaft: #D3D8DE; --cad-grid: #D9DEE3;
+  --chart-bg: #FFFFFF; --chart-grid: #E5E9ED; --chart-axis: #5F6771; --chart-line: #1E2630; --cursor: #1E4FB8;
+  --s1: #2E5E9E; --s2: #2F8F83; --s3: #8A4FA3; --s4: #A0662A; --s5: #6B7280;
+  --btn: #FFFFFF; --btn-hover: #ECEFF2; --btn-on-bg: #20252B; --btn-on-fg: #FFFFFF;
+}
+[data-theme="dark"] {
+  --bg-app: #15181C; --bg-panel: #1C2026; --bg-surface: #22272E; --bg-subtle: #191D22;
+  --bg-header: #0F1215; --text-header: #D9DEE5; --text-header-muted: #858F9B;
+  --border: #303741; --border-inner: #2A3038;
+  --text: #D9DEE5; --text-muted: #8D96A1; --text-dim: #6F7883;
+  --normal-fg: #9CA3AE; --normal-bg: #262B32; --normal-bd: #3F4753;
+  --warn-fg: #F0A32C; --warn-bg: #2E2414; --warn-bd: #B5730E;
+  --alarm-fg: #F2716C; --alarm-bg: #331B1C; --alarm-bd: #B9302B;
+  --na-fg: #8D96A1; --na-bg: #24282E; --na-bd: #46505B;
+  --info-fg: #73A6F5; --info-bg: #19263A;
+  --cad-stroke: #A0A8B3; --cad-light: #6F7883; --cad-fill: #191D22; --cad-shaft: #2A3039; --cad-grid: #282E36;
+  --chart-bg: #191D22; --chart-grid: #272D35; --chart-axis: #8D96A1; --chart-line: #D9DEE5; --cursor: #73A6F5;
+  --s1: #6F9FE0; --s2: #4FB8AA; --s3: #B784CC; --s4: #CF9550; --s5: #9CA3AE;
+  --btn: #22272E; --btn-hover: #2C323B; --btn-on-bg: #D9DEE5; --btn-on-fg: #15181C;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { margin: 0; background: var(--bg-app); color: var(--text);
+  font: 13px/1.4 "Segoe UI", "PT Sans", Roboto, Arial, sans-serif; }
+.num { font-variant-numeric: tabular-nums; }
+button, select, input { font: inherit; font-size: 12px; color: var(--text); border-radius: 2px; }
+button { cursor: pointer; }
+
+.topbar { position: sticky; top: 0; z-index: 40; height: 42px; display: flex; align-items: center;
+  gap: 10px; padding: 0 12px; background: var(--bg-header); color: var(--text-header); border-bottom: 1px solid #0B0D10; }
+.topbar h1 { margin: 0; font-size: 14px; font-weight: 600; white-space: nowrap; }
+.topbar .sep { flex: 1; }
+.topbar select, .topbar .tb-btn { height: 26px; background: #2B313A; color: #EEF0F3; border: 1px solid #4A535F; padding: 0 9px; }
+.topbar select { max-width: 360px; }
+.topbar .tb-btn:hover { background: #363E49; }
+.link { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--text-header-muted); white-space: nowrap; }
+.link i { width: 8px; height: 8px; border-radius: 50%; background: #6B7280; display: inline-block; }
+.link.on i { background: #3FAF6A; } .link.lost i { background: #D2302C; }
+.seg { display: inline-flex; border: 1px solid #4A535F; }
+.seg button { height: 24px; padding: 0 9px; border: 0; background: #2B313A; color: #A9B1BB; font-size: 11.5px; }
+.seg button.on { background: #E6E9ED; color: #171B21; font-weight: 600; }
+
+.strip { background: var(--bg-panel); border-bottom: 1px solid var(--border); padding: 7px 12px; display: flex; flex-direction: column; gap: 7px; }
+.strip-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: stretch; justify-content: space-between; }
+.cells { display: flex; flex-wrap: wrap; gap: 6px; }
+.cell { background: var(--bg-surface); border: 1px solid var(--border); padding: 4px 10px; min-width: 128px; display: flex; flex-direction: column; justify-content: center; }
+.cell .k { font-size: 11px; color: var(--text-muted); }
+.cell .v { font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cell .s { font-size: 11px; color: var(--text-muted); white-space: nowrap; }
+.state { min-width: 170px; border: 1px solid var(--normal-bd); background: var(--normal-bg); color: var(--normal-fg); }
+.state .v { font-size: 16px; }
+.state.w { border-color: var(--warn-bd); background: var(--warn-bg); color: var(--warn-fg); }
+.state.a { border-color: var(--alarm-bd); background: var(--alarm-bg); color: var(--alarm-fg); }
+.state.a.unacked .v { animation: blink 1s steps(2) infinite; }
+.state.p, .state.u { border-color: var(--na-bd); background: var(--na-bg); color: var(--na-fg); }
+.state .k, .state .s { color: inherit; opacity: .85; }
+@keyframes blink { 50% { opacity: .3; } }
+.prox { height: 6px; background: var(--bg-subtle); border: 1px solid var(--border-inner); margin-top: 3px; position: relative; }
+.prox b { position: absolute; left: 0; top: 0; bottom: 0; background: var(--normal-fg); }
+.prox.w b { background: var(--warn-bd); } .prox.a b { background: var(--alarm-bd); }
+.controls { display: flex; gap: 4px; align-items: center; flex-wrap: wrap; }
+.btn { height: 28px; padding: 0 10px; background: var(--btn); border: 1px solid var(--border); font-size: 12px; }
+.btn:hover { background: var(--btn-hover); }
+.btn.on { background: var(--btn-on-bg); color: var(--btn-on-fg); border-color: var(--btn-on-bg); }
+.scrub-row { display: flex; align-items: center; gap: 8px; }
+.scrub-row span { font-size: 11.5px; color: var(--text-muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.scrub { flex: 1; height: 20px; border: 1px solid var(--border); background: var(--bg-surface); cursor: pointer; position: relative; }
+.scrub canvas { width: 100%; height: 100%; display: block; }
+
+.work { display: grid; grid-template-columns: minmax(0, 57fr) minmax(0, 43fr); gap: 8px; padding: 8px 12px; max-width: 1920px; margin: 0 auto; }
+.col { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.panel { background: var(--bg-panel); border: 1px solid var(--border); }
+.ph { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 5px 10px; background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border-inner); min-height: 30px; }
+.ph h2 { margin: 0; font-size: 12.5px; font-weight: 600; }
+.ph .m { font-size: 11.5px; color: var(--text-muted); }
+.pb { padding: 8px 10px; background: var(--bg-surface); }
+
+#mimic { width: 100%; height: auto; display: block; user-select: none; }
+.chart-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin: 2px 0 3px; }
+.chart-head b { font-size: 12px; font-weight: 600; }
+.legend { display: flex; flex-wrap: wrap; gap: 10px; font-size: 11px; color: var(--text-muted); }
+.legend span { display: inline-flex; align-items: center; gap: 4px; }
+.legend i { width: 14px; height: 0; border-top: 2px solid; display: inline-block; }
+.cw { position: relative; height: 150px; border: 1px solid var(--border-inner); background: var(--chart-bg); cursor: crosshair; margin-bottom: 8px; }
+.cw.short { height: 110px; }
+.cw canvas { width: 100%; height: 100%; display: block; }
+.tip { position: fixed; z-index: 60; pointer-events: none; display: none; background: var(--bg-header); color: var(--text-header);
+  border: 1px solid #4A535F; padding: 5px 8px; font-size: 11.5px; line-height: 1.45; font-variant-numeric: tabular-nums; }
+
+.card-state { border: 1px solid var(--border); border-left-width: 4px; background: var(--bg-panel); padding: 7px 10px; margin-bottom: 8px; }
+.card-state.w { border-left-color: var(--warn-bd); background: var(--warn-bg); }
+.card-state.a { border-left-color: var(--alarm-bd); background: var(--alarm-bg); }
+.card-state h3 { margin: 0 0 3px; font-size: 13px; }
+.card-state p { margin: 0; font-size: 12px; color: var(--text-muted); }
+.facts { display: grid; grid-template-columns: auto 1fr; gap: 3px 12px; font-size: 12px; margin-bottom: 8px; }
+.facts dt { color: var(--text-muted); } .facts dd { margin: 0; font-variant-numeric: tabular-nums; }
+.todo { margin: 0 0 8px; padding-left: 20px; font-size: 12px; } .todo li { margin: 2px 0; }
+.sub { font-size: 12px; font-weight: 600; margin: 6px 0 4px; }
+.fb { border-top: 1px solid var(--border-inner); padding-top: 8px; }
+.fb-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; margin-bottom: 5px; }
+.fb-row button { padding: 6px; background: var(--btn); border: 1px solid var(--border); text-align: center; font-size: 11.5px; }
+.fb-row button:hover { background: var(--btn-hover); }
+.fb input { width: 100%; height: 28px; padding: 0 8px; border: 1px solid var(--border); background: var(--bg-surface); }
+.ack-row { display: flex; gap: 5px; margin-bottom: 8px; }
+
+table { width: 100%; border-collapse: collapse; font-size: 12px; }
+th { text-align: left; font-weight: 600; font-size: 11px; color: var(--text-muted); border-bottom: 1px solid var(--border); padding: 3px 5px; white-space: nowrap; }
+td { padding: 3px 5px; border-bottom: 1px solid var(--border-inner); vertical-align: middle; }
+td.r, th.r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr.sec td { background: var(--bg-subtle); font-weight: 600; font-size: 11.5px; color: var(--text-muted); }
+.hot { color: var(--warn-fg); font-weight: 600; } .hot-a { color: var(--alarm-fg); font-weight: 600; }
+.out { color: var(--info-fg); font-weight: 600; }
+.bar { position: relative; height: 9px; min-width: 70px; background: var(--bg-subtle); border: 1px solid var(--border-inner); }
+.bar b { position: absolute; top: 0; bottom: 0; left: 0; background: var(--normal-fg); }
+.bar i { position: absolute; top: -2px; bottom: -2px; width: 1px; background: var(--warn-bd); }
+.scroll { max-height: 230px; overflow: auto; }
+.log tbody tr { cursor: pointer; } .log tbody tr:hover { background: var(--bg-subtle); } .log tbody tr.cur { background: var(--info-bg); }
+.pill { display: inline-block; padding: 0 6px; border: 1px solid; font-size: 11px; font-weight: 600; }
+.pill.w { color: var(--warn-fg); background: var(--warn-bg); border-color: var(--warn-bd); }
+.pill.a { color: var(--alarm-fg); background: var(--alarm-bg); border-color: var(--alarm-bd); }
+.tabs { display: inline-flex; gap: 4px; }
+.tabs button { padding: 2px 9px; font-size: 11.5px; border: 1px solid var(--border); background: var(--bg-surface); color: var(--text-muted); }
+.tabs button.on { background: var(--btn-on-bg); color: var(--btn-on-fg); border-color: var(--btn-on-bg); }
+.empty { text-align: center; color: var(--text-muted); padding: 14px; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 5px 12px; font-size: 11px; color: var(--text-muted);
+  background: var(--bg-panel); border-top: 1px solid var(--border); }
+.toast { position: fixed; right: 14px; bottom: 34px; z-index: 70; display: none; background: var(--bg-header); color: var(--text-header);
+  border: 1px solid #4A535F; padding: 6px 12px; font-size: 12px; }
+.btn.primary { background: var(--btn-on-bg); color: var(--btn-on-fg); border-color: var(--btn-on-bg); font-weight: 600; }
+.save-row { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; flex-wrap: wrap; }
+.save-row span { font-size: 11.5px; color: var(--text-muted); }
+dialog { border: 1px solid var(--border); background: var(--bg-panel); color: var(--text); padding: 0; width: min(620px, 94vw); }
+dialog::backdrop { background: rgba(10, 12, 15, .45); }
+dialog .dh { padding: 9px 14px; background: var(--bg-subtle); border-bottom: 1px solid var(--border-inner); font-weight: 600; }
+dialog form { padding: 12px 14px; display: grid; grid-template-columns: 150px 1fr; gap: 8px 12px; align-items: center; }
+dialog label { font-size: 12px; color: var(--text-muted); }
+dialog input, dialog select, dialog textarea, .arch input, .arch select, .arch textarea { width: 100%; height: 28px; padding: 0 8px; border: 1px solid var(--border); background: var(--bg-surface); }
+dialog textarea, .arch textarea { height: 64px; padding: 6px 8px; resize: vertical; font: inherit; font-size: 12px; }
+dialog .two { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+dialog .hint { grid-column: 2; font-size: 11.5px; color: var(--text-muted); margin-top: -4px; }
+dialog .df { grid-column: 1 / -1; display: flex; justify-content: flex-end; gap: 6px; padding-top: 4px; }
+.arch { display: grid; grid-template-columns: minmax(0, 40fr) minmax(0, 60fr); gap: 8px; padding: 8px 12px; max-width: 1920px; margin: 0 auto; }
+.filters { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin-bottom: 6px; }
+.alist tbody tr { cursor: pointer; } .alist tbody tr:hover { background: var(--bg-subtle); } .alist tbody tr.cur { background: var(--info-bg); }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 8px; }
+.stats .cell { min-width: 0; }
+.hist { position: relative; height: 210px; border: 1px solid var(--border-inner); background: var(--chart-bg); cursor: pointer; }
+.hist canvas { width: 100%; height: 100%; display: block; }
+.mini { position: relative; height: 120px; border: 1px solid var(--border-inner); background: var(--chart-bg); margin-bottom: 6px; }
+.mini canvas { width: 100%; height: 100%; display: block; }
+.notes { margin: 0; padding: 0; list-style: none; font-size: 12px; max-height: 150px; overflow: auto; }
+.notes li { padding: 4px 0; border-bottom: 1px solid var(--border-inner); } .notes li b { font-weight: 600; color: var(--text-muted); margin-right: 6px; }
+.verdict { display: inline-block; padding: 0 6px; border: 1px solid var(--border); font-size: 11px; white-space: nowrap; }
+.verdict.defect_confirmed { color: var(--alarm-fg); border-color: var(--alarm-bd); background: var(--alarm-bg); }
+.verdict.pending { color: var(--warn-fg); border-color: var(--warn-bd); background: var(--warn-bg); }
+.verdict.sensor_fault { color: var(--info-fg); border-color: var(--info-fg); background: var(--info-bg); }
+.edit-grid { display: grid; grid-template-columns: 1fr 1fr auto; gap: 6px; margin: 6px 0; }
+@media (max-width: 1150px) { .work, .arch { grid-template-columns: 1fr; } .topbar { height: auto; flex-wrap: wrap; padding: 6px 12px; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <h1>Вибродиагностика ГТД</h1>
+  <div class="seg" role="tablist" aria-label="Раздел">
+    <button id="vMon" class="on" type="button">Мониторинг</button>
+    <button id="vArch" type="button">Архив агрегата (<span id="archCount">0</span>)</button>
+  </div>
+  <select id="source" aria-label="Агрегат или запись"></select>
+  <span id="link" class="link"><i></i><span>Архив</span></span>
+  <span class="sep"></span>
+  <input id="file" type="file" accept=".json" hidden>
+  <button id="loadBtn" class="tb-btn" type="button">Открыть запись…</button>
+  <div class="seg" role="group" aria-label="Оформление">
+    <button id="thLight" class="on" type="button">День</button>
+    <button id="thDark" type="button">Ночь</button>
+  </div>
+</header>
+
+<div id="monView">
+<section class="strip">
+  <div class="strip-row">
+    <div class="cells">
+      <div id="cState" class="cell state"><span class="k">Состояние</span><span class="v">—</span><span class="s">—</span></div>
+      <div class="cell"><span class="k">Время данных</span><span id="cTime" class="v">—</span><span id="cAge" class="s">&nbsp;</span></div>
+      <div class="cell" style="min-width:178px"><span class="k">Близость к порогу тревоги</span>
+        <span id="cProx" class="v">—</span><div id="cProxBar" class="prox"><b style="width:0"></b></div></div>
+      <div class="cell" style="min-width:190px"><span class="k">Подозреваемая опора</span><span id="cGroup" class="v">—</span><span id="cAgree" class="s">&nbsp;</span></div>
+      <div class="cell"><span class="k">Режим</span><span id="cRegime" class="v">—</span><span id="cRegime2" class="s">&nbsp;</span></div>
+      <div class="cell" style="min-width:170px"><span class="k">Окно базы</span><span id="cBase" class="v">—</span><span id="cQual" class="s">&nbsp;</span></div>
+    </div>
+    <div class="controls" id="player">
+      <button id="back" class="btn num" type="button" title="На минуту назад (←)">−1 мин</button>
+      <button id="play" class="btn" type="button" style="min-width:88px">Пуск</button>
+      <button id="fwd" class="btn num" type="button" title="На минуту вперёд (→)">+1 мин</button>
+      <div class="seg" style="border-color:var(--border)" id="speeds">
+        <button class="btn on" data-speed="1" type="button">×1</button>
+        <button class="btn" data-speed="10" type="button">×10</button>
+        <button class="btn" data-speed="60" type="button">×60</button>
+      </div>
+      <button id="follow" class="btn" type="button" hidden>К текущей минуте</button>
+    </div>
+  </div>
+  <div class="scrub-row">
+    <span id="sStart">—</span>
+    <div id="scrub" class="scrub" title="Щёлкните или проведите для перехода по времени"><canvas id="scrubC"></canvas></div>
+    <span id="sEnd">—</span>
+  </div>
+</section>
+
+<main class="work">
+  <div class="col">
+    <section class="panel">
+      <div class="ph"><h2>Мнемосхема: опоры и точки контроля</h2><span id="mimicMeta" class="m">отклонение группы от ожидаемого при текущем режиме, σ</span></div>
+      <div class="pb">
+        <svg id="mimic" viewBox="0 0 880 290" xmlns="http://www.w3.org/2000/svg">
+          <g stroke="var(--cad-grid)" stroke-width="0.7">
+            <line x1="20" y1="145" x2="860" y2="145" stroke-dasharray="10 4 2 4" stroke="var(--cad-light)"/>
+            <line x1="120" y1="56" x2="120" y2="234" stroke-dasharray="2 3"/><line x1="255" y1="56" x2="255" y2="234" stroke-dasharray="2 3"/>
+            <line x1="400" y1="56" x2="400" y2="234" stroke-dasharray="2 3"/><line x1="530" y1="56" x2="530" y2="234" stroke-dasharray="2 3"/>
+            <line x1="650" y1="56" x2="650" y2="234" stroke-dasharray="2 3"/><line x1="765" y1="56" x2="765" y2="234" stroke-dasharray="2 3"/>
+          </g>
+          <path d="M 48,74 L 120,74 L 255,90 L 385,98 L 415,88 L 525,88 L 555,94 L 660,82 L 765,72 L 820,86 L 820,204 L 765,218 L 660,208 L 555,196 L 525,202 L 415,202 L 385,192 L 255,200 L 120,216 L 48,216 Z" fill="var(--cad-fill)" stroke="var(--cad-stroke)" stroke-width="1.6"/>
+          <line x1="82" y1="74" x2="82" y2="216" stroke="var(--cad-light)" stroke-width="1"/>
+          <path d="M 22,120 L 58,120 M 22,170 L 58,170" stroke="var(--cad-light)" stroke-width="1.2"/>
+          <polygon points="62,120 55,117 55,123" fill="var(--cad-light)"/><polygon points="62,170 55,167 55,173" fill="var(--cad-light)"/>
+          <g fill="none" stroke="var(--cad-stroke)" stroke-width="1.1">
+            <polygon points="128,80 146,83 146,133 128,133"/><polygon points="156,84 174,86 174,133 156,133"/><polygon points="184,88 202,90 202,133 184,133"/><polygon points="212,91 228,93 228,133 212,133"/>
+            <polygon points="128,210 146,207 146,157 128,157"/><polygon points="156,206 174,204 174,157 156,157"/><polygon points="184,202 202,200 202,157 184,157"/><polygon points="212,199 228,197 228,157 212,157"/>
+            <polygon points="274,95 290,97 290,133 274,133"/><polygon points="298,98 314,99 314,133 298,133"/><polygon points="322,100 338,101 338,133 322,133"/><polygon points="346,102 362,103 362,133 346,133"/>
+            <polygon points="274,195 290,193 290,157 274,157"/><polygon points="298,192 314,191 314,157 298,157"/><polygon points="322,190 338,189 338,157 322,157"/><polygon points="346,188 362,187 362,157 346,157"/>
+            <rect x="415" y="96" width="102" height="28" rx="3"/><rect x="415" y="166" width="102" height="28" rx="3"/>
+            <polygon points="546,96 566,94 566,133 546,133"/><polygon points="576,93 596,90 596,133 576,133"/><polygon points="622,88 646,84 646,133 622,133"/><polygon points="656,83 682,79 682,133 656,133"/>
+            <polygon points="546,194 566,196 566,157 546,157"/><polygon points="576,197 596,200 596,157 576,157"/><polygon points="622,202 646,206 646,157 622,157"/><polygon points="656,207 682,211 682,157 656,157"/>
+          </g>
+          <rect x="92" y="138" width="635" height="14" fill="var(--cad-shaft)" stroke="var(--cad-stroke)" stroke-width="1.2"/>
+          <rect x="260" y="133" width="340" height="24" fill="none" stroke="var(--cad-stroke)" stroke-width="1.2" stroke-dasharray="5 2"/>
+          <rect x="265" y="216" width="84" height="22" fill="var(--cad-fill)" stroke="var(--cad-stroke)" stroke-width="1.2"/>
+          <line x1="307" y1="157" x2="307" y2="216" stroke="var(--cad-stroke)" stroke-width="1.4"/>
+          <text x="307" y="231" fill="var(--text-muted)" font-size="10.5" text-anchor="middle">КПА</text>
+          <g fill="var(--text-muted)" font-size="10.5" text-anchor="middle">
+            <text x="82" y="66">вход</text><text x="178" y="66">КНД</text><text x="322" y="66">КВД</text><text x="466" y="66">КС</text>
+            <text x="572" y="66">ТВД</text><text x="652" y="66">ТНД</text><text x="792" y="66">выход</text>
+          </g>
+          <g font-size="10.5">
+            <rect id="tb600" x="40" y="244" width="190" height="20" fill="var(--bg-panel)" stroke="var(--border)"/><text id="t600" x="47" y="258" fill="var(--text)">T600 масло, опора вентилятора</text>
+            <rect id="tb638" x="244" y="244" width="200" height="20" fill="var(--bg-panel)" stroke="var(--border)"/><text id="t638" x="251" y="258" fill="var(--text)">T638 масло, опора компрессора</text>
+            <rect id="tb606" x="540" y="244" width="190" height="20" fill="var(--bg-panel)" stroke="var(--border)"/><text id="t606" x="547" y="258" fill="var(--text)">T606 масло, опора турбины</text>
+          </g>
+          <g id="p0"><polyline points="242,145 215,40 190,40" fill="none" stroke="var(--cad-light)"/><rect class="pt" x="234" y="131" width="16" height="28" fill="var(--bg-surface)" stroke="var(--cad-stroke)" stroke-width="1.6"/><text x="242" y="149" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--text)">1</text><rect class="lb" x="10" y="28" width="180" height="22" fill="var(--bg-panel)" stroke="var(--border)"/><text class="tx" x="17" y="43" font-size="11" fill="var(--text)">1 · КНД задняя (Fc2)</text></g>
+          <g id="p2"><polyline points="384,145 360,40 372,40" fill="none" stroke="var(--cad-light)"/><rect class="pt" x="376" y="131" width="16" height="28" fill="var(--bg-surface)" stroke="var(--cad-stroke)" stroke-width="1.6"/><text x="384" y="149" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--text)">3</text><rect class="lb" x="200" y="28" width="236" height="22" fill="var(--bg-panel)" stroke="var(--border)"/><text class="tx" x="207" y="43" font-size="11" fill="var(--text)">3 · КВД передняя (Fc4, Fтк4)</text></g>
+          <g id="p3"><polyline points="466,88 466,50" fill="none" stroke="var(--cad-light)"/><rect class="pt" x="458" y="80" width="16" height="16" fill="var(--bg-surface)" stroke="var(--cad-stroke)" stroke-width="1.6"/><text x="466" y="92" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--text)">4</text><rect class="lb" x="446" y="28" width="150" height="22" fill="var(--bg-panel)" stroke="var(--border)"/><text class="tx" x="453" y="43" font-size="11" fill="var(--text)">4 · Суфлёр (Fцс)</text></g>
+          <g id="p1"><polyline points="608,145 636,40 660,40" fill="none" stroke="var(--cad-light)"/><rect class="pt" x="600" y="131" width="16" height="28" fill="var(--bg-surface)" stroke="var(--cad-stroke)" stroke-width="1.6"/><text x="608" y="149" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--text)">2</text><rect class="lb" x="660" y="28" width="196" height="22" fill="var(--bg-panel)" stroke="var(--border)"/><text class="tx" x="667" y="43" font-size="11" fill="var(--text)">2 · ТНД передняя (Fc3)</text></g>
+          <g id="p4"><polyline points="790,192 790,244" fill="none" stroke="var(--cad-light)"/><rect class="pt" x="782" y="182" width="16" height="16" fill="var(--bg-surface)" stroke="var(--cad-stroke)" stroke-width="1.6"/><text x="790" y="194" font-size="10.5" font-weight="700" text-anchor="middle" fill="var(--text)">5</text><rect class="lb" x="738" y="244" width="136" height="36" fill="var(--bg-panel)" stroke="var(--border)"/><text class="tx" x="745" y="258" font-size="11" fill="var(--text)">5 · Корпус ГГ (VoГГ)</text><text class="tx2" x="745" y="274" font-size="11" fill="var(--text)"></text></g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="ph"><h2>Тренды</h2><span class="m">щелчок по графику — переход ко времени</span></div>
+      <div class="pb">
+        <div class="chart-head"><b>Итоговая оценка модели</b>
+          <div class="legend"><span><i style="border-color:var(--chart-line)"></i>оценка</span><span><i style="border-color:var(--alarm-bd);border-top-style:dashed"></i>порог тревоги</span><span><i style="border-color:var(--warn-bd);border-top-style:dotted"></i>порог предупреждения</span></div></div>
+        <div class="cw" id="w1"><canvas id="ch1"></canvas></div>
+        <div class="chart-head"><b>Отклонение опор от ожидаемого при режиме, σ</b><div class="legend" id="lg2"></div></div>
+        <div class="cw" id="w2"><canvas id="ch2"></canvas></div>
+        <div class="chart-head"><b>Режим работы</b>
+          <div class="legend"><span><i style="border-color:var(--chart-line)"></i>N2, об/мин (слева)</span><span><i style="border-color:var(--s2);border-top-style:dashed"></i>Qtg, нм³/ч (справа)</span></div></div>
+        <div class="cw short" id="w3"><canvas id="ch3"></canvas></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="col">
+    <section class="panel">
+      <div class="ph"><h2>Текущее состояние</h2><span id="cardMeta" class="m"></span></div>
+      <div class="pb">
+        <div id="card" class="card-state"><h3>—</h3><p>—</p></div>
+        <dl id="facts" class="facts"></dl>
+        <div class="sub">Что проверить</div>
+        <ol id="todo" class="todo"></ol>
+        <div class="save-row"><button id="saveArchBtn" class="btn primary" type="button">Сохранить в архив агрегата</button><span id="savedNote"></span></div>
+        <div id="ackRow" class="ack-row" hidden>
+          <button id="ackBtn" class="btn" type="button">Квитировать</button>
+          <button id="shelveBtn" class="btn" type="button">Отложить на 60 мин</button>
+        </div>
+        <div class="fb">
+          <div class="sub" style="margin-top:0">Заключение инженера по этой минуте</div>
+          <div class="fb-row">
+            <button data-v="defect_confirmed" type="button">Дефект подтверждён</button>
+            <button data-v="false_regime" type="button">Ложная: режим</button>
+            <button data-v="sensor_fault" type="button">Ложная: датчик</button>
+            <button data-v="unclear" type="button">Неясно</button>
+          </div>
+          <input id="fbComment" type="text" maxlength="300" placeholder="Комментарий: что видели, что проверили">
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="ph"><h2>Опоры</h2><span class="m">порог предупреждения <span id="thrLocal" class="num">—</span> σ</span></div>
+      <div class="pb" style="padding:4px 8px">
+        <table><thead><tr><th>Группа</th><th>Каналы</th><th style="width:30%">Отклонение</th><th class="r">σ</th><th class="r">за 15 мин</th></tr></thead><tbody id="groupsT"></tbody></table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="ph"><h2>Каналы</h2><span class="m">изменение к началу окна · диапазон нормы 2024</span></div>
+      <div class="pb scroll" style="padding:4px 8px; max-height:330px">
+        <table><thead><tr><th>Канал</th><th class="r">Сейчас</th><th class="r">Δ к окну</th><th class="r">Норма 2024</th></tr></thead><tbody id="chanT"></tbody></table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="ph"><h2>Журнал</h2>
+        <div class="tabs"><button id="tEv" class="on" type="button">События (<span id="nEv">0</span>)</button><button id="tFb" type="button">Заключения (<span id="nFb">0</span>)</button></div>
+        <button id="exportBtn" class="btn" type="button" style="height:22px;font-size:11px">Выгрузить CSV</button></div>
+      <div class="pb" style="padding:0">
+        <div id="evWrap" class="scroll"><table class="log"><thead><tr><th>Начало</th><th>Уровень</th><th class="r">Длит.</th><th>Опора</th><th class="r">Пик оценки</th></tr></thead><tbody id="evT"></tbody></table></div>
+        <div id="fbWrap" class="scroll" hidden><table><thead><tr><th>Время данных</th><th>Заключение</th><th>Комментарий</th><th>Записано</th></tr></thead><tbody id="fbT"></tbody></table></div>
+      </div>
+    </section>
+  </div>
+</main>
+</div>
+
+<main id="archView" class="arch" hidden>
+  <div class="col">
+    <section class="panel">
+      <div class="ph"><h2>Сохранённые эпизоды</h2>
+        <div style="display:flex;gap:4px"><input id="archFile" type="file" accept=".json" hidden>
+          <button id="archImport" class="btn" type="button" style="height:22px;font-size:11px">Загрузить</button>
+          <button id="archExport" class="btn" type="button" style="height:22px;font-size:11px">Выгрузить архив</button></div></div>
+      <div class="pb">
+        <div class="filters">
+          <select id="fUnit" aria-label="Агрегат"></select>
+          <select id="fVerdict" aria-label="Заключение"><option value="">Все заключения</option></select>
+          <select id="fStatus" aria-label="Статус"><option value="">Открытые и закрытые</option><option value="open">Только открытые</option><option value="closed">Только закрытые</option></select>
+        </div>
+        <div class="scroll" style="max-height:560px">
+          <table class="alist"><thead><tr><th>Начало</th><th>Уровень</th><th>Опора</th><th class="r">Длит.</th><th>Заключение</th></tr></thead><tbody id="archT"></tbody></table>
+        </div>
+        <p id="archWhere" class="m" style="font-size:11.5px;color:var(--text-muted);margin:8px 0 0"></p>
+      </div>
+    </section>
+  </div>
+  <div class="col">
+    <section class="panel">
+      <div class="ph"><h2 id="histTitle">История агрегата</h2><span class="m">каждая метка — сохранённый эпизод; щелчок открывает его</span></div>
+      <div class="pb">
+        <div class="hist" id="histW"><canvas id="histC"></canvas></div>
+        <div class="legend" style="margin-top:5px">
+          <span>■ тревога</span><span>● предупреждение</span>
+          <span><i style="border-color:var(--alarm-bd)"></i>дефект подтверждён</span><span><i style="border-color:var(--warn-bd)"></i>не разобрано</span>
+          <span><i style="border-color:var(--info-fg)"></i>датчик</span><span><i style="border-color:var(--text-dim)"></i>ложная или неясно</span>
+        </div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+    <section class="panel" id="detail">
+      <div class="ph"><h2 id="dTitle">Эпизод не выбран</h2><span id="dMeta" class="m"></span></div>
+      <div class="pb" id="dBody"><p class="empty">Выберите эпизод в списке или на шкале истории.</p></div>
+    </section>
+  </div>
+</main>
+
+<dialog id="saveDlg">
+  <div class="dh">Сохранить эпизод в архив агрегата</div>
+  <form id="saveForm" method="dialog">
+    <label for="sfUnit">Агрегат</label><input id="sfUnit" required maxlength="60">
+    <label for="sfTitle">Название</label><input id="sfTitle" required maxlength="160">
+    <label>Эпизод</label><div class="two"><input id="sfStart" type="datetime-local" required><input id="sfEnd" type="datetime-local" required></div>
+    <span class="hint" id="sfHint"></span>
+    <label for="sfPad">Сохранить вокруг</label>
+    <select id="sfPad"><option value="60">±1 ч</option><option value="180" selected>±3 ч</option><option value="360">±6 ч</option><option value="720">±12 ч</option></select>
+    <label for="sfVerdict">Заключение</label><select id="sfVerdict"></select>
+    <label for="sfComment">Комментарий</label><textarea id="sfComment" maxlength="1000" placeholder="Что видели, что проверили, что сделали"></textarea>
+    <label for="sfAuthor">Инженер</label><input id="sfAuthor" maxlength="80" placeholder="Фамилия И. О.">
+    <div class="df"><button class="btn" value="cancel" type="submit">Отмена</button><button id="sfSave" class="btn primary" value="save" type="submit">Сохранить</button></div>
+  </form>
+</dialog>
+
+<footer class="foot"><span id="footModel">—</span><span>Модель подсказывает, решение принимает инженер по регламенту. Оценки обучены на синтетических дефектах.</span></footer>
+<div id="tip" class="tip"></div>
+<div id="toast" class="toast"></div>
+
+<script id="hmi-data" type="application/json">null</script>
+<script>
+"use strict";
+const DATA = JSON.parse(document.getElementById("hmi-data").textContent) || {meta: null, episodes: []};
+const CHANNEL_META = {
+  N2: ["Частота вращения ротора ВД", "об/мин"], T1: ["Воздух на входе в ГГ", "°C"], Qtg: ["Расход топливного газа", "нм³/ч"],
+  "T4ср": ["Газы за ТНД, средняя", "°C"], Fc2: ["Сепаратор, задняя опора КНД", "мм/с"], Fc3: ["Сепаратор, передняя опора ТНД", "мм/с"],
+  Fc4: ["Сепаратор, передняя опора КВД", "мм/с"], "Fтк4": ["Тела качения, передняя опора КВД", "мм/с"], "Fцс": ["Центробежный суфлёр", "мм/с"],
+  "VoГГ": ["Общая виброскорость корпуса ГГ", "мм/с"], V1: ["Промежуточный корпус ГГ", "мм/с"], V2: ["Корпус силовой турбины", "мм/с"],
+  T606: ["Масло на сливе, опора турбины", "°C"], T638: ["Масло, опора компрессора", "°C"], T600: ["Масло, опора вентилятора", "°C"],
+  F1: ["1-я гармоника ротора НД", "мм/с"], "2F1": ["2-я гармоника ротора НД", "мм/с"], "3F1": ["3-я гармоника ротора НД", "мм/с"],
+  F2: ["1-я гармоника ротора ВД", "мм/с"], "2F2": ["2-я гармоника ротора ВД", "мм/с"], "3F2": ["3-я гармоника ротора ВД", "мм/с"],
+  "Fкпа": ["Рессора привода КПА", "мм/с"], "3.77F2": ["Пульсация давления, механизация компрессора", "мм/с"]
+};
+const SECTIONS = [
+  ["Вибрация опор (вход модели)", ["Fc2", "Fc3", "Fc4", "Fтк4", "Fцс", "VoГГ"]],
+  ["Корпуса", ["V1", "V2"]],
+  ["Масло", ["T600", "T638", "T606"]],
+  ["Режим", ["N2", "Qtg", "T1", "T4ср"]],
+  ["Гармоники (в модель не входят)", ["F1", "2F1", "3F1", "F2", "2F2", "3F2", "Fкпа", "3.77F2"]],
+  ["Отношения гармоник", ["2F1/F1", "3F1/F1", "2F2/F2", "3F2/F2"]]
+];
+const GROUPS = [
+  {name: "КНД задняя", ch: "Fc2"}, {name: "ТНД передняя", ch: "Fc3"}, {name: "КВД передняя", ch: "Fc4, Fтк4"},
+  {name: "Суфлёр", ch: "Fцс"}, {name: "Общая вибрация", ch: "VoГГ"}
+];
+const STATE = {n: ["Норма", "Пороги модели не превышены"], w: ["Предупреждение", "Отклонение выше порога предупреждения"],
+  a: ["Тревога", "Итоговая оценка выше порога тревоги"], p: ["Прогрев", "Модель набирает историю"], u: ["Нет данных", "Минута не оценивается"]};
+const QUALITY = {ok: "данные в порядке", nonfinite_or_bad_status: "пропуск или плохое качество тега",
+  outside_working_regime: "агрегат вне рабочего режима (N2 ≤ 11 000)", T600_outside_envelope: "T600 ≤ 30 °C",
+  vibration_unchanged_30min: "вибрация не меняется 30 мин: датчик?"};
+const VERDICT = {defect_confirmed: "Дефект подтверждён", false_regime: "Ложная: режим", sensor_fault: "Ложная: датчик", unclear: "Неясно"};
+const MERGE_MIN = 30;
+
+const nf = {}; function fmt(x, d = 1) { if (x === null || x === undefined || !Number.isFinite(x)) return "—";
+  return (nf[d] ||= new Intl.NumberFormat("ru-RU", {minimumFractionDigits: d, maximumFractionDigits: d})).format(x); }
+function pad(n) { return String(n).padStart(2, "0"); }
+function dstr(d, withDate = true) { return (withDate ? `${pad(d.getDate())}.${pad(d.getMonth() + 1)}.${d.getFullYear()} ` : "") + `${pad(d.getHours())}:${pad(d.getMinutes())}`; }
+function dur(min) { if (min < 60) return `${min} мин`; const h = Math.floor(min / 60), m = min % 60; return m ? `${h} ч ${m} мин` : `${h} ч`; }
+function css(v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); }
+function toast(msg) { const t = document.getElementById("toast"); t.textContent = msg; t.style.display = "block"; clearTimeout(toast.h); toast.h = setTimeout(() => t.style.display = "none", 2600); }
+function median(a) { const v = a.filter(Number.isFinite).sort((x, y) => x - y); if (!v.length) return null; const m = v.length >> 1; return v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2; }
+
+// ---------------------------------------------------------------- state
+let meta = DATA.meta, ep = null, idx = 0, playing = false, speed = 1, timer = null, hover = -1;
+let live = false, liveUnits = [], liveUnit = null, follow = true, liveAlarm = null;
+let feedback = []; try { feedback = JSON.parse(localStorage.getItem("hmi-feedback") || "[]"); } catch (e) { feedback = []; }
+
+function prepare(e) {
+  const c = e.cols, n = c.t.length, t0 = new Date(e.t0.replace(" ", "T"));
+  e.n = n; e.time = c.t.map(m => new Date(t0.getTime() + m * 60000));
+  e.ref = e.reference ? new Date(e.reference.replace(" ", "T")) : null;
+  e.events = findEvents(e); return e;
+}
+function findEvents(e) {
+  const c = e.cols, out = []; let cur = null;
+  for (let i = 0; i < e.n; i++) {
+    const s = c.s[i], on = s === "w" || s === "a";
+    if (on) {
+      if (cur && c.t[i] - c.t[cur.last] <= MERGE_MIN + 1) { cur.last = i; } else { cur = {first: i, last: i, level: "w", peak: -Infinity, groups: {}}; out.push(cur); }
+      if (s === "a") cur.level = "a";
+      if (Number.isFinite(c.j[i])) cur.peak = Math.max(cur.peak, c.j[i]);
+      if (c.sg[i]) cur.groups[c.sg[i]] = (cur.groups[c.sg[i]] || 0) + 1;
+    }
+  }
+  out.forEach(ev => { ev.group = Object.entries(ev.groups).sort((a, b) => b[1] - a[1]).map(x => x[0])[0] || "—";
+    ev.minutes = c.t[ev.last] - c.t[ev.first] + 1; });
+  return out;
+}
+function thr() { return meta ? meta.thresholds : {thr_judge_alarm: 0, thr_judge_warn: 0, thr_local_warn: 5}; }
+
+// ---------------------------------------------------------------- rendering: strip
+function stateRun(i) { const c = ep.cols, s = c.s[i]; let k = i; while (k > 0 && c.s[k - 1] === s && c.t[k] - c.t[k - 1] === 1) k--; return c.t[i] - c.t[k] + 1; }
+function proximity(j) {
+  const T = thr(), m0 = meta && Number.isFinite(meta.judge_normal_median) ? meta.judge_normal_median : null;
+  if (!Number.isFinite(j) || m0 === null) return null;
+  return Math.max(0, (j - m0) / (T.thr_judge_alarm - m0) * 100);
+}
+function windowStart(i) { return Math.max(0, i - (ep.cols.bm[i] || 1) + 1); }
+function baselineOf(code, i) {
+  const ws = windowStart(i), c = ep.cols;
+  if (c.bm[i] < 60) return null;
+  const take = [];
+  for (let k = ws; k < ws + 60; k++) take.push(valueOf(code, k));
+  return median(take);
+}
+function valueOf(code, i) {
+  const c = ep.cols;
+  if (code.includes("/")) { const [a, b] = code.split("/"); const x = c["c_" + a]?.[i], y = c["c_" + b]?.[i]; return (Number.isFinite(x) && Number.isFinite(y) && y > 0) ? x / y : null; }
+  const v = c["c_" + code]; return v ? v[i] : null;
+}
+
+function renderStrip() {
+  const c = ep.cols, i = idx, s = c.s[i], T = thr();
+  const st = document.getElementById("cState"); st.className = "cell state " + s + (live && liveAlarm && liveAlarm.AlarmActive && !liveAlarm.AlarmAcked ? " unacked" : (!live && s === "a" ? " unacked" : ""));
+  st.querySelector(".v").textContent = STATE[s][0];
+  st.querySelector(".s").textContent = s === "p" ? `готовность через ${Math.max(0, 188 - c.bm[i])} мин` : `длится ${dur(stateRun(i))}`;
+  document.getElementById("cTime").textContent = dstr(ep.time[i]);
+  document.getElementById("cAge").textContent = live ? (follow ? "текущая минута" : "просмотр истории") : ep.label;
+  const p = proximity(c.j[i]), pb = document.getElementById("cProxBar");
+  document.getElementById("cProx").textContent = p === null ? "—" : `${fmt(p, 0)} %`;
+  pb.className = "prox " + (s === "a" ? "a" : (p !== null && p >= 75 ? "w" : ""));
+  pb.querySelector("b").style.width = `${Math.min(100, p || 0)}%`;
+  const dev = s === "w" || s === "a";
+  document.getElementById("cGroup").textContent = dev ? (c.sg[i] || "—") : "нет";
+  document.getElementById("cAgree").textContent = !c.sg[i] ? " " : dev ? (c.ng[i] === c.sg[i] ? "нейросеть указывает ту же" : `нейросеть: ${c.ng[i] || "—"}`) : `наибольшее отклонение: ${c.sg[i]}`;
+  document.getElementById("cRegime").textContent = Number.isFinite(valueOf("N2", i)) ? `${fmt(valueOf("N2", i), 0)} об/мин` : "—";
+  document.getElementById("cRegime2").textContent = Number.isFinite(valueOf("Qtg", i)) ? `газ ${fmt(valueOf("Qtg", i), 0)} нм³/ч · T1 ${fmt(valueOf("T1", i), 1)} °C` : " ";
+  const frozen = c.fz[i] === 1;
+  document.getElementById("cBase").textContent = c.bm[i] ? `${dur(c.bm[i])}${frozen ? ", заморожено" : ""}` : "—";
+  document.getElementById("cQual").textContent = QUALITY[c.q[i]] || c.q[i];
+}
+
+// ---------------------------------------------------------------- mimic
+function renderMimic() {
+  const c = ep.cols, i = idx, T = thr();
+  GROUPS.forEach((g, k) => {
+    const el = document.getElementById("p" + k), v = c["g" + k][i];
+    const isAlarm = c.s[i] === "a" && c.sg[i] === g.name, isWarn = Number.isFinite(v) && v > T.thr_local_warn;
+    const [bd, bg, fg] = isAlarm ? ["--alarm-bd", "--alarm-bg", "--alarm-fg"] : isWarn ? ["--warn-bd", "--warn-bg", "--warn-fg"] : ["--cad-stroke", "--bg-surface", "--text"];
+    el.querySelector(".pt").setAttribute("stroke", `var(${bd})`); el.querySelector(".pt").setAttribute("fill", `var(${bg})`);
+    el.querySelector(".pt").setAttribute("stroke-width", isAlarm || isWarn ? "2.4" : "1.6");
+    el.querySelector(".lb").setAttribute("stroke", isAlarm || isWarn ? `var(${bd})` : "var(--border)");
+    el.querySelector(".lb").setAttribute("fill", isAlarm || isWarn ? `var(${bg})` : "var(--bg-panel)");
+    const tx = el.querySelector(".tx"); tx.setAttribute("fill", `var(${fg})`);
+    const base = tx.dataset.base || (tx.dataset.base = tx.textContent);
+    const tx2 = el.querySelector(".tx2");
+    if (tx2) { tx.textContent = base; tx2.textContent = Number.isFinite(v) ? `${fmt(v, 1)}σ` : ""; tx2.setAttribute("fill", `var(${fg})`); }
+    else tx.textContent = Number.isFinite(v) ? `${base} · ${fmt(v, 1)}σ` : base;
+  });
+  [["600", "T600 масло, опора вентилятора"], ["638", "T638 масло, опора компрессора"], ["606", "T606 масло, опора турбины"]].forEach(([k, label]) => {
+    const v = valueOf("T" + k, i), b = baselineOf("T" + k, i);
+    document.getElementById("t" + k).textContent = Number.isFinite(v) ? `${label.split(" ")[0]}: ${fmt(v, 1)} °C${Number.isFinite(b) ? ` (${v - b >= 0 ? "+" : "−"}${fmt(Math.abs(v - b), 1)})` : ""}` : label;
+  });
+}
+
+// ---------------------------------------------------------------- right column
+function currentEvent() { return ep.events.find(e => idx >= e.first && idx <= e.last) || null; }
+function renderCard() {
+  const c = ep.cols, i = idx, s = c.s[i], ev = currentEvent(), T = thr();
+  const card = document.getElementById("card"); card.className = "card-state " + (s === "a" || s === "w" ? s : "");
+  const grp = (s === "a" || s === "w") ? c.sg[i] : null;
+  const head = {n: "Пороги модели не превышены", w: `Предупреждение${grp ? ": " + grp : ""}`, a: `Тревога${grp ? ": " + grp : ""}`,
+    p: "Модель набирает историю", u: "Минута не оценивается"}[s];
+  const why = {n: "Оценка и отклонения опор в пределах обычного для этого режима.",
+    w: Number.isFinite(c.l[i]) && c.l[i] > T.thr_local_warn ? `Отклонение опоры ${fmt(c.l[i], 1)}σ выше порога ${fmt(T.thr_local_warn, 1)}σ держится не менее 10 мин.` : "Итоговая оценка выше порога предупреждения не менее 10 мин.",
+    a: `Итоговая оценка выше порога тревоги не менее 10 мин${grp ? "; наибольшее отклонение у группы «" + grp + "»" : ""}.`,
+    p: `После перерыва в данных нужно 188 мин истории; осталось ${Math.max(0, 188 - c.bm[i])} мин.`,
+    u: QUALITY[c.q[i]] ? "Причина: " + QUALITY[c.q[i]] + "." : "Нет данных."}[s];
+  card.innerHTML = `<h3>${head}</h3><p>${why}</p>`;
+  const facts = [];
+  if (ev) {
+    facts.push(["Событие", `с ${dstr(ep.time[ev.first], false)} · ${dur(ev.minutes)} · ${ev.level === "a" ? "тревога" : "предупреждение"}`]);
+    facts.push(["Пик оценки", `${fmt(proximity(ev.peak), 0)} % от порога тревоги`]);
+  }
+  if (grp && (s === "a" || s === "w")) facts.push(["Согласие ветвей", c.ng[i] === grp ? "статистика и нейросеть указывают одну опору" : `нет: нейросеть указывает «${c.ng[i] || "—"}»`]);
+  if (c.fz[i] === 1) facts.push(["База окна", `заморожена, окно ${dur(c.bm[i])}: рост не «растворяется» в норме`]);
+  if (ep.ref) facts.push(["Отметка события", `${dstr(ep.ref)} (не подтверждена)`]);
+  document.getElementById("facts").innerHTML = facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("");
+  const chans = grp ? (GROUPS.find(g => g.name === grp) || {}).ch : null;
+  const todo = {
+    a: [`Сверить вибрацию опоры «${grp || "—"}» (${chans || "—"}) со штатной системой вибромониторинга.`,
+        "Проверить, менялся ли режим за последние 30 мин (N2, расход газа): при смене режима оценка может расти без дефекта.",
+        "Исключить неисправность датчика: скачок одного канала без роста соседних, обрыв, залипание.",
+        "Проверить температуру масла на сливе соответствующей опоры.",
+        "Если отклонение подтверждается — действовать по регламенту предприятия; записать заключение ниже."],
+    w: [`Наблюдать тренд опоры «${grp || "—"}» (${chans || "—"}) и итоговую оценку.`,
+        "Проверить режим и исправность датчиков группы.", "Записать заключение, если причина понятна."],
+    n: ["Действий не требуется. Штатные проверки по регламенту сохраняются."],
+    p: ["Контролировать агрегат штатными средствами до окончания прогрева."],
+    u: ["Проверить связь и качество тегов в SCADA.", "Контролировать агрегат штатными средствами."]
+  }[s];
+  document.getElementById("todo").innerHTML = todo.map(x => `<li>${x}</li>`).join("");
+  document.getElementById("cardMeta").textContent = ep.events.length ? `событий в записи: ${ep.events.length}` : "";
+  document.getElementById("ackRow").hidden = !(live && liveAlarm && (liveAlarm.AlarmActive || liveAlarm.WarningActive));
+}
+function renderGroups() {
+  const c = ep.cols, i = idx, T = thr(), maxScale = Math.max(T.thr_local_warn * 1.6, 8);
+  document.getElementById("thrLocal").textContent = fmt(T.thr_local_warn, 1);
+  document.getElementById("groupsT").innerHTML = GROUPS.map((g, k) => {
+    const v = c["g" + k][i], p = (k >= 0 && i >= 15 && windowStart(i) <= i - 15) ? c["g" + k][i - 15] : null;
+    const d = Number.isFinite(v) && Number.isFinite(p) ? v - p : null;
+    const cls = c.s[i] === "a" && c.sg[i] === g.name ? "hot-a" : (Number.isFinite(v) && v > T.thr_local_warn ? "hot" : "");
+    const w = Number.isFinite(v) ? Math.max(0, Math.min(100, v / maxScale * 100)) : 0;
+    return `<tr><td class="${cls}">${g.name}</td><td>${g.ch}</td><td><div class="bar"><b style="width:${w}%;${cls ? "background:var(--" + (cls === "hot-a" ? "alarm" : "warn") + "-bd)" : ""}"></b><i style="left:${T.thr_local_warn / maxScale * 100}%"></i></div></td>` +
+      `<td class="r ${cls}">${fmt(v, 1)}</td><td class="r">${d === null ? "—" : (d >= 0 ? "+" : "−") + fmt(Math.abs(d), 1)}</td></tr>`;
+  }).join("");
+}
+function renderChannels() {
+  const i = idx, chMeta = (meta && meta.channels) || {}, ratios = (meta && meta.ratios) || {};
+  let html = "";
+  SECTIONS.forEach(([title, codes]) => {
+    html += `<tr class="sec"><td colspan="4">${title}</td></tr>`;
+    codes.forEach(code => {
+      const isRatio = code.includes("/"), m = isRatio ? null : (chMeta[code] || {name: CHANNEL_META[code]?.[0], unit: CHANNEL_META[code]?.[1]});
+      const unit = isRatio ? "" : (m.unit || CHANNEL_META[code]?.[1] || "");
+      const v = valueOf(code, i), b = baselineOf(code, i), range = isRatio ? ratios[code]?.range : m.range;
+      const dec = isRatio ? 2 : (unit === "мм/с" ? 2 : (unit === "°C" ? 1 : 0));
+      let delta = "—";
+      if (Number.isFinite(v) && Number.isFinite(b)) {
+        delta = (unit === "°C" || isRatio) ? `${v - b >= 0 ? "+" : "−"}${fmt(Math.abs(v - b), dec)}` : (b !== 0 ? `${v >= b ? "+" : "−"}${fmt(Math.abs(v / b - 1) * 100, 0)} %` : "—");
+      }
+      const out = range && Number.isFinite(v) && (v < range[0] || v > range[2]);
+      const rangeTxt = range ? `${fmt(range[0], dec)}…${fmt(range[2], dec)}` : "—";
+      const label = isRatio ? code : `${code} <span style="color:var(--text-muted)">${m.name || CHANNEL_META[code]?.[0] || ""}</span>`;
+      html += `<tr><td>${label}</td><td class="r ${out ? "out" : ""}">${fmt(v, dec)}${unit ? " " + unit : ""}</td><td class="r">${delta}</td><td class="r" title="${out ? "вне диапазона 2024" : ""}">${rangeTxt}</td></tr>`;
+    });
+  });
+  document.getElementById("chanT").innerHTML = html;
+}
+function renderLog() {
+  document.getElementById("nEv").textContent = ep.events.length;
+  const cur = currentEvent();
+  document.getElementById("evT").innerHTML = ep.events.length ? ep.events.slice().reverse().map(ev =>
+    `<tr data-i="${ev.first}" class="${cur === ev ? "cur" : ""}"><td class="num">${dstr(ep.time[ev.first])}</td><td><span class="pill ${ev.level}">${ev.level === "a" ? "Тревога" : "Предупр."}</span></td>` +
+    `<td class="r">${dur(ev.minutes)}</td><td>${ev.group}</td><td class="r">${fmt(proximity(ev.peak), 0)} %</td></tr>`).join("")
+    : `<tr><td colspan="5" class="empty">Событий нет</td></tr>`;
+  document.getElementById("nFb").textContent = feedback.length;
+  document.getElementById("fbT").innerHTML = feedback.length ? feedback.map(f =>
+    `<tr><td class="num">${f.data_time}</td><td>${VERDICT[f.verdict] || f.verdict}</td><td>${(f.comment || "—").replace(/[<>&]/g, "")}</td><td class="num">${f.written}</td></tr>`).join("")
+    : `<tr><td colspan="4" class="empty">Заключений пока нет</td></tr>`;
+}
+
+// ---------------------------------------------------------------- charts
+function setup(cv) { const r = cv.parentElement.getBoundingClientRect(), dpr = window.devicePixelRatio || 1, w = Math.max(100, r.width | 0), h = Math.max(20, r.height | 0);
+  if (cv.width !== w * dpr || cv.height !== h * dpr) { cv.width = w * dpr; cv.height = h * dpr; }
+  const ctx = cv.getContext("2d"); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); return {ctx, w, h}; }
+const PAD = {l: 52, r: 52, t: 8, b: 20};
+function xmap(w) { const t = ep.cols.t, a = t[0], z = t[ep.n - 1] || a + 1; return m => PAD.l + (m - a) / Math.max(1, z - a) * (w - PAD.l - PAD.r); }
+function drawFrame(ctx, w, h, x, yMin, yMax, decimals, rightAxis) {
+  const ph = h - PAD.t - PAD.b, y = v => PAD.t + (1 - (v - yMin) / (yMax - yMin)) * ph;
+  ctx.fillStyle = css("--chart-bg"); ctx.fillRect(0, 0, w, h);
+  ctx.strokeStyle = css("--chart-grid"); ctx.fillStyle = css("--chart-axis"); ctx.lineWidth = 1; ctx.font = "10.5px Segoe UI, Arial";
+  ctx.textAlign = "right"; ctx.textBaseline = "middle";
+  for (let k = 0; k <= 4; k++) { const v = yMin + k / 4 * (yMax - yMin), yy = Math.round(y(v)) + .5;
+    ctx.beginPath(); ctx.moveTo(PAD.l, yy); ctx.lineTo(w - PAD.r, yy); ctx.stroke(); ctx.fillText(fmt(v, decimals), PAD.l - 5, yy); }
+  if (rightAxis) { ctx.textAlign = "left"; for (let k = 0; k <= 4; k++) { const v = rightAxis.min + k / 4 * (rightAxis.max - rightAxis.min); ctx.fillText(fmt(v, 0), w - PAD.r + 5, Math.round(PAD.t + (1 - k / 4) * ph) + .5); } }
+  ctx.textAlign = "center"; ctx.textBaseline = "top";
+  const t = ep.cols.t, span = t[ep.n - 1] - t[0], step = [30, 60, 120, 180, 360, 720, 1440].find(s => span / s <= Math.max(3, (w - PAD.l - PAD.r) / 90)) || 1440;
+  const start = ep.time[0], firstTick = Math.ceil((t[0] + start.getHours() * 60 + start.getMinutes() - t[0]) / step) * step - (start.getHours() * 60 + start.getMinutes()) + t[0];
+  for (let m = firstTick; m <= t[ep.n - 1]; m += step) { const xx = Math.round(x(m)) + .5, d = new Date(start.getTime() + (m - t[0]) * 60000);
+    ctx.beginPath(); ctx.moveTo(xx, PAD.t); ctx.lineTo(xx, PAD.t + ph); ctx.stroke();
+    ctx.fillText(d.getHours() === 0 && d.getMinutes() === 0 ? `${pad(d.getDate())}.${pad(d.getMonth() + 1)}` : `${pad(d.getHours())}:${pad(d.getMinutes())}`, xx, PAD.t + ph + 4); }
+  return y;
+}
+function shade(ctx, x, h) { const c = ep.cols, ph = h - PAD.t - PAD.b;
+  for (let i = 0; i < ep.n; i++) { const s = c.s[i]; if (s !== "a" && s !== "w" && s !== "u") continue;
+    ctx.fillStyle = s === "a" ? "rgba(210,48,44,.13)" : s === "w" ? "rgba(209,138,11,.16)" : "rgba(120,128,138,.12)";
+    const x0 = x(c.t[i]), x1 = x(c.t[i] + 1); ctx.fillRect(x0, PAD.t, Math.max(1, x1 - x0), ph); } }
+function line(ctx, x, y, arr, color, dash = []) { const t = ep.cols.t; ctx.strokeStyle = color; ctx.lineWidth = 1.5; ctx.setLineDash(dash); ctx.beginPath(); let pen = false;
+  for (let i = 0; i < ep.n; i++) { const v = arr[i]; if (!Number.isFinite(v) || (i && t[i] - t[i - 1] > 1)) { pen = false; if (!Number.isFinite(v)) continue; }
+    const xx = x(t[i]), yy = y(v); pen ? ctx.lineTo(xx, yy) : ctx.moveTo(xx, yy); pen = true; } ctx.stroke(); ctx.setLineDash([]); }
+function hline(ctx, w, y, v, color, dash) { const yy = Math.round(y(v)) + .5; ctx.strokeStyle = color; ctx.lineWidth = 1.2; ctx.setLineDash(dash); ctx.beginPath(); ctx.moveTo(PAD.l, yy); ctx.lineTo(w - PAD.r, yy); ctx.stroke(); ctx.setLineDash([]); }
+function cursor(ctx, x, h) { const ph = h - PAD.t - PAD.b, c = ep.cols;
+  if (ep.ref) { const m = (ep.ref - ep.time[0]) / 60000 + c.t[0]; if (m >= c.t[0] && m <= c.t[ep.n - 1]) { const xx = Math.round(x(m)) + .5; ctx.strokeStyle = css("--text-muted"); ctx.setLineDash([2, 3]); ctx.beginPath(); ctx.moveTo(xx, PAD.t); ctx.lineTo(xx, PAD.t + ph); ctx.stroke(); ctx.setLineDash([]); ctx.fillStyle = css("--text-muted"); ctx.textAlign = "right"; ctx.textBaseline = "top"; ctx.fillText("отметка события", xx - 3, PAD.t + 2); } }
+  if (hover >= 0) { const xx = Math.round(x(c.t[hover])) + .5; ctx.strokeStyle = css("--text-dim"); ctx.setLineDash([2, 2]); ctx.beginPath(); ctx.moveTo(xx, PAD.t); ctx.lineTo(xx, PAD.t + ph); ctx.stroke(); ctx.setLineDash([]); }
+  const xx = Math.round(x(c.t[idx])) + .5; ctx.strokeStyle = css("--cursor"); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(xx, PAD.t); ctx.lineTo(xx, PAD.t + ph); ctx.stroke(); }
+function range(arrs, extra = [], padFrac = .1, floor = -Infinity) { let lo = Infinity, hi = -Infinity; arrs.forEach(a => a.forEach(v => { if (Number.isFinite(v)) { lo = Math.min(lo, v); hi = Math.max(hi, v); } }));
+  extra.forEach(v => { if (Number.isFinite(v)) { lo = Math.min(lo, v); hi = Math.max(hi, v); } }); if (!Number.isFinite(lo)) { lo = 0; hi = 1; }
+  const p = (hi - lo) * padFrac || 1; return [Math.max(floor, lo - p), hi + p]; }
+function drawCharts() {
+  if (!ep) return; const c = ep.cols, T = thr();
+  { const {ctx, w, h} = setup(document.getElementById("ch1")), x = xmap(w), [a, b] = range([c.j], [T.thr_judge_alarm, T.thr_judge_warn]);
+    const y = drawFrame(ctx, w, h, x, a, b, 1); shade(ctx, x, h);
+    hline(ctx, w, y, T.thr_judge_alarm, css("--alarm-bd"), [6, 3]); if (T.thr_judge_warn < T.thr_judge_alarm) hline(ctx, w, y, T.thr_judge_warn, css("--warn-bd"), [2, 3]);
+    line(ctx, x, y, c.j, css("--chart-line")); cursor(ctx, x, h); }
+  { const {ctx, w, h} = setup(document.getElementById("ch2")), x = xmap(w), arrs = [0, 1, 2, 3, 4].map(k => c["g" + k]), [a, b] = range(arrs, [T.thr_local_warn, 0]);
+    const y = drawFrame(ctx, w, h, x, a, b, 0); shade(ctx, x, h); hline(ctx, w, y, T.thr_local_warn, css("--warn-bd"), [6, 3]);
+    arrs.forEach((arr, k) => line(ctx, x, y, arr, css("--s" + (k + 1)))); cursor(ctx, x, h); }
+  { const {ctx, w, h} = setup(document.getElementById("ch3")), x = xmap(w), n2 = c["c_N2"] || [], q = c["c_Qtg"] || [], [a, b] = range([n2], [], .1, 0), [qa, qb] = range([q], [], .1, 0);
+    const y = drawFrame(ctx, w, h, x, a, b, 0, {min: qa, max: qb}); shade(ctx, x, h); line(ctx, x, y, n2, css("--chart-line"));
+    const yq = v => PAD.t + (1 - (v - qa) / (qb - qa)) * (h - PAD.t - PAD.b); line(ctx, x, yq, q, css("--s2"), [5, 3]); cursor(ctx, x, h); }
+  drawScrub();
+}
+function drawScrub() { const {ctx, w, h} = setup(document.getElementById("scrubC")), c = ep.cols, a = c.t[0], z = c.t[ep.n - 1] || a + 1, x = m => (m - a) / Math.max(1, z - a) * w;
+  ctx.fillStyle = css("--bg-surface"); ctx.fillRect(0, 0, w, h);
+  for (let i = 0; i < ep.n; i++) { const s = c.s[i]; const col = s === "a" ? css("--alarm-bd") : s === "w" ? css("--warn-bd") : (s === "u" || s === "p") ? css("--na-bg") : null;
+    if (col) { ctx.fillStyle = col; ctx.fillRect(x(c.t[i]), 0, Math.max(1, x(c.t[i] + 1) - x(c.t[i])), h); } }
+  if (ep.ref) { const m = (ep.ref - ep.time[0]) / 60000 + a; if (m >= a && m <= z) { ctx.fillStyle = css("--text"); ctx.fillRect(x(m) - .5, 0, 1, h); } }
+  ctx.fillStyle = css("--cursor"); ctx.fillRect(x(c.t[idx]) - 1.5, 0, 3, h); }
+
+// ---------------------------------------------------------------- update
+function update() { if (!ep || !ep.n) return; renderStrip(); renderMimic(); renderCard(); renderGroups(); renderChannels(); renderLog(); drawCharts(); }
+function setIdx(i, byUser = true) { if (!ep) return; idx = Math.max(0, Math.min(ep.n - 1, i)); if (live && byUser) { follow = idx === ep.n - 1; document.getElementById("follow").hidden = follow; } update(); }
+function loadEpisode(e) { stop(); ep = prepare(e); idx = defaultIndex(ep); document.getElementById("sStart").textContent = dstr(ep.time[0]); document.getElementById("sEnd").textContent = dstr(ep.time[ep.n - 1]); update(); }
+function defaultIndex(e) { if (live) return e.n - 1; const firstAlarm = e.events.find(v => v.level === "a"); return firstAlarm ? Math.min(e.n - 1, firstAlarm.first + 30) : Math.min(e.n - 1, 300); }
+
+// ---------------------------------------------------------------- player & interaction
+function stop() { playing = false; clearInterval(timer); const b = document.getElementById("play"); b.textContent = "Пуск"; b.classList.remove("on"); }
+function start() { playing = true; const b = document.getElementById("play"); b.textContent = "Пауза"; b.classList.add("on");
+  clearInterval(timer); timer = setInterval(() => { if (idx >= ep.n - 1) stop(); else setIdx(idx + 1); }, Math.max(25, 600 / speed)); }
+document.getElementById("play").onclick = () => playing ? stop() : start();
+document.getElementById("back").onclick = () => { stop(); setIdx(idx - 1); };
+document.getElementById("fwd").onclick = () => { stop(); setIdx(idx + 1); };
+document.querySelectorAll("#speeds button").forEach(b => b.onclick = () => { speed = +b.dataset.speed; document.querySelectorAll("#speeds button").forEach(x => x.classList.toggle("on", x === b)); if (playing) start(); });
+document.getElementById("follow").onclick = () => { follow = true; document.getElementById("follow").hidden = true; setIdx(ep.n - 1, false); };
+document.addEventListener("keydown", e => { if (e.target.tagName === "INPUT") return; if (e.key === "ArrowLeft") { stop(); setIdx(idx - (e.shiftKey ? 10 : 1)); } if (e.key === "ArrowRight") { stop(); setIdx(idx + (e.shiftKey ? 10 : 1)); } if (e.key === " ") { e.preventDefault(); playing ? stop() : start(); } });
+function idxAtX(el, clientX, padL, padR) { const r = el.getBoundingClientRect(), f = Math.max(0, Math.min(1, (clientX - r.left - padL) / Math.max(1, r.width - padL - padR)));
+  const m = ep.cols.t[0] + f * (ep.cols.t[ep.n - 1] - ep.cols.t[0]); let lo = 0, hi = ep.n - 1; while (lo < hi) { const mid = (lo + hi) >> 1; if (ep.cols.t[mid] < m) lo = mid + 1; else hi = mid; } return lo; }
+const scrub = document.getElementById("scrub"); let drag = false;
+scrub.addEventListener("mousedown", e => { drag = true; stop(); setIdx(idxAtX(scrub, e.clientX, 0, 0)); });
+addEventListener("mousemove", e => { if (drag) setIdx(idxAtX(scrub, e.clientX, 0, 0)); }); addEventListener("mouseup", () => drag = false);
+const tip = document.getElementById("tip");
+["w1", "w2", "w3"].forEach(id => { const el = document.getElementById(id);
+  el.addEventListener("click", e => { stop(); setIdx(idxAtX(el, e.clientX, PAD.l, PAD.r)); });
+  el.addEventListener("mousemove", e => { hover = idxAtX(el, e.clientX, PAD.l, PAD.r); const c = ep.cols, i = hover;
+    tip.innerHTML = `<b>${dstr(ep.time[i])}</b> · ${STATE[c.s[i]][0]}<br>оценка: ${fmt(proximity(c.j[i]), 0)} % от порога тревоги<br>` +
+      GROUPS.map((g, k) => `${g.name}: ${fmt(c["g" + k][i], 1)}σ`).join("<br>") + `<br>N2: ${fmt(valueOf("N2", i), 0)} об/мин`;
+    tip.style.display = "block"; tip.style.left = Math.min(innerWidth - 240, e.clientX + 14) + "px"; tip.style.top = Math.max(8, e.clientY - 70) + "px"; drawCharts(); });
+  el.addEventListener("mouseleave", () => { hover = -1; tip.style.display = "none"; drawCharts(); }); });
+document.getElementById("evT").addEventListener("click", e => { const tr = e.target.closest("tr[data-i]"); if (tr) { stop(); setIdx(+tr.dataset.i); } });
+document.getElementById("tEv").onclick = () => { document.getElementById("tEv").classList.add("on"); document.getElementById("tFb").classList.remove("on"); document.getElementById("evWrap").hidden = false; document.getElementById("fbWrap").hidden = true; };
+document.getElementById("tFb").onclick = () => { document.getElementById("tFb").classList.add("on"); document.getElementById("tEv").classList.remove("on"); document.getElementById("evWrap").hidden = true; document.getElementById("fbWrap").hidden = false; };
+document.getElementById("thLight").onclick = () => { document.documentElement.dataset.theme = "light"; document.getElementById("thLight").classList.add("on"); document.getElementById("thDark").classList.remove("on"); update(); };
+document.getElementById("thDark").onclick = () => { document.documentElement.dataset.theme = "dark"; document.getElementById("thDark").classList.add("on"); document.getElementById("thLight").classList.remove("on"); update(); };
+addEventListener("resize", () => drawCharts());
+
+// ---------------------------------------------------------------- engineer's conclusions
+document.querySelectorAll(".fb-row button").forEach(b => b.onclick = async () => {
+  if (!ep) return; const v = b.dataset.v, comment = document.getElementById("fbComment").value.trim();
+  if (v === "false_regime" && !comment) { toast("Для «Ложная: режим» укажите, что изменилось в режиме"); document.getElementById("fbComment").focus(); return; }
+  const entry = {source: ep.label, data_time: dstr(ep.time[idx]), verdict: v, comment, state: STATE[ep.cols.s[idx]][0], written: dstr(new Date())};
+  if (live) { try { const dt = ep.time[idx], iso = `${dt.getFullYear()}-${pad(dt.getMonth() + 1)}-${pad(dt.getDate())} ${pad(dt.getHours())}:${pad(dt.getMinutes())}:00`;
+      const r = await fetch("/api/feedback", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({unit: liveUnit, dt: iso,
+        verdict: v === "false_regime" ? "false_alarm" : v, comment: v === "false_regime" ? "режим: " + comment : comment})});
+      if (!r.ok) throw new Error((await r.json()).error); } catch (err) { toast("Не записано в журнал сервиса: " + err.message); return; } }
+  feedback.unshift(entry); try { localStorage.setItem("hmi-feedback", JSON.stringify(feedback.slice(0, 500))); } catch (e) {}
+  document.getElementById("fbComment").value = ""; renderLog(); toast(`Записано: ${VERDICT[v]} · ${entry.data_time}`);
+});
+document.getElementById("exportBtn").onclick = () => {
+  const evMode = !document.getElementById("evWrap").hidden; let rows;
+  if (evMode) rows = [["Начало", "Конец", "Уровень", "Длительность, мин", "Опора", "Пик, % от порога"]].concat(ep.events.map(e => [dstr(ep.time[e.first]), dstr(ep.time[e.last]), e.level === "a" ? "тревога" : "предупреждение", e.minutes, e.group, fmt(proximity(e.peak), 0)]));
+  else rows = [["Запись", "Время данных", "Заключение", "Комментарий", "Состояние", "Записано"]].concat(feedback.map(f => [f.source, f.data_time, VERDICT[f.verdict], f.comment, f.state, f.written]));
+  const csv = "﻿" + rows.map(r => r.map(v => `"${String(v ?? "").replace(/"/g, '""')}"`).join(";")).join("\r\n");
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], {type: "text/csv"})); a.download = evMode ? `события_${ep.label}.csv` : "заключения_инженера.csv"; a.click(); URL.revokeObjectURL(a.href);
+};
+
+// ---------------------------------------------------------------- sources: archive, file, live service
+function fillSources() {
+  const sel = document.getElementById("source"); sel.innerHTML = "";
+  if (live) liveUnits.forEach(u => sel.add(new Option(`${u.unit} · ${STATE[{normal: "n", warning: "w", alarm: "a", warming_up: "p"}[u.state] || "u"][0]}`, "live:" + u.unit)));
+  DATA.episodes.forEach((e, k) => sel.add(new Option(`Запись: ${e.label}`, "ep:" + k)));
+  if (openedArch) sel.add(new Option(openedArch.label, "arch"));
+  sel.value = live && liveUnit ? "live:" + liveUnit : (openedArch && !liveUnit ? "arch" : (sel.options[0] ? sel.options[0].value : ""));
+}
+document.getElementById("source").onchange = e => { const v = e.target.value;
+  if (v === "arch" && openedArch) { liveUnit = null; loadEpisode(openedArch.episode); document.getElementById("player").hidden = false; return; }
+  if (v.startsWith("ep:")) { liveUnit = null; setLink(live ? "on" : "", live ? "Сервис на связи · просмотр архива" : "Архив"); loadEpisode(DATA.episodes[+v.slice(3)]); document.getElementById("player").hidden = false; }
+  else { liveUnit = v.slice(5); follow = true; pollHistory(true); } };
+document.getElementById("loadBtn").onclick = () => document.getElementById("file").click();
+document.getElementById("file").onchange = async e => { const f = e.target.files[0]; if (!f) return;
+  try { const d = JSON.parse(await f.text()); if (!d.episodes || !d.episodes.length) throw new Error("нет записей");
+    if (d.meta) meta = d.meta; d.episodes.forEach(x => DATA.episodes.push(x)); fillSources(); document.getElementById("source").value = "ep:" + (DATA.episodes.length - d.episodes.length);
+    loadEpisode(DATA.episodes[DATA.episodes.length - d.episodes.length]); toast(`Открыто: ${f.name}`); } catch (err) { toast("Файл не подходит: " + err.message); }
+  e.target.value = ""; };
+function setLink(cls, text) { const l = document.getElementById("link"); l.className = "link " + cls; l.querySelector("span").textContent = text; }
+function fromPayload(rows, label = liveUnit) {
+  const first = new Date(rows[0].dt.replace(" ", "T")), cols = {t: [], s: [], q: [], j: [], l: [], nn: [], sg: [], ng: [], fz: [], bm: []};
+  const S = {normal: "n", warning: "w", alarm: "a", warming_up: "p", unavailable: "u", no_data: "u"};
+  for (let k = 0; k < 5; k++) cols["g" + k] = [];
+  Object.keys(CHANNEL_META).forEach(c => cols["c_" + c] = []);
+  rows.forEach(r => { cols.t.push(Math.round((new Date(r.dt.replace(" ", "T")) - first) / 60000)); cols.s.push(S[r.state] || "u"); cols.q.push(r.quality || "");
+    cols.j.push(r.judge_score ?? null); cols.l.push(r.local_score ?? null); cols.nn.push(r.nn_score ?? null); cols.sg.push(r.suspected_group || null); cols.ng.push(r.nn_group || null);
+    cols.fz.push(r.baseline_frozen ? 1 : 0); cols.bm.push(r.block_minutes || 0);
+    GROUPS.forEach((g, k) => cols["g" + k].push(r["group_" + g.name] ?? null));
+    Object.keys(CHANNEL_META).forEach(c => cols["c_" + c].push(r["ch_" + c] ?? null)); });
+  const last = rows[rows.length - 1];
+  if (last.thr_judge_alarm !== undefined) { meta = Object.assign({}, meta || {}, {thresholds: {thr_judge_alarm: last.thr_judge_alarm, thr_judge_warn: last.thr_judge_warn, thr_local_warn: last.thr_local_warn},
+    judge_normal_median: last.judge_normal_median ?? (meta && meta.judge_normal_median)}); }
+  return {id: "live", label, t0: rows[0].dt.slice(0, 16), reference: null, cols};
+}
+async function pollStatus() {
+  try { const r = await fetch("/api/status", {cache: "no-store"}); if (!r.ok) throw new Error(r.status); const s = await r.json();
+    const first = !live; live = true; liveUnits = s.units; const u = s.units.find(x => x.unit === liveUnit); liveAlarm = u ? u.alarm : null;
+    if (first) { liveUnit = (s.units.find(x => x.state === "alarm") || s.units.find(x => x.state === "warning") || s.units[0] || {}).unit; fillSources(); pollHistory(true); refreshArchiveCount(); }
+    else { const keep = document.getElementById("source").value; fillSources(); document.getElementById("source").value = keep; }
+    footer(s.model); if (liveUnit) setLink(u && u.age_s !== null && u.age_s > 180 ? "lost" : "on", u && u.age_s !== null && u.age_s > 180 ? `нет данных ${Math.round(u.age_s)} с` : `Сервис на связи · режим ${s.mode === "shadow" ? "теневой" : "советующий"}`);
+  } catch (e) { if (live) setLink("lost", "Нет связи с сервисом"); }
+}
+async function pollHistory(reset) {
+  if (!live || !liveUnit) return;
+  try { const r = await fetch(`/api/history?full=1&n=720&unit=${encodeURIComponent(liveUnit)}`, {cache: "no-store"}); const rows = await r.json(); if (!rows.length) return;
+    const keepIdx = idx, e = prepare(fromPayload(rows)); ep = e; document.getElementById("player").hidden = true;
+    idx = (reset || follow) ? e.n - 1 : Math.min(keepIdx, e.n - 1); document.getElementById("follow").hidden = follow;
+    document.getElementById("sStart").textContent = dstr(e.time[0]); document.getElementById("sEnd").textContent = dstr(e.time[e.n - 1]); update();
+  } catch (e) { setLink("lost", "Нет связи с сервисом"); }
+}
+document.getElementById("ackBtn").onclick = async () => { if (!liveUnit) return; await fetch("/api/ack", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({unit: liveUnit})}); toast("Квитировано"); pollStatus(); };
+document.getElementById("shelveBtn").onclick = async () => { if (!liveUnit) return; await fetch("/api/shelve", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({unit: liveUnit, minutes: 60})}); toast("Сигнализация отложена на 60 мин"); pollStatus(); };
+function footer(model) { const T = thr(), m = model || (meta && meta.model) || {};
+  document.getElementById("footModel").textContent = `Модель: ${m.policy_file || "—"}, вычисление ${m.backend || "—"} · пороги: тревога ${fmt(T.thr_judge_alarm, 2)}, предупреждение ${fmt(T.thr_judge_warn, 2)} / ${fmt(T.thr_local_warn, 1)}σ` +
+    (meta && meta.ranges_note ? ` · норма: ${meta.ranges_note}` : ""); }
+
+
+// ---------------------------------------------------------------- unit archive
+const ARCH_VERDICT = {pending: "Не разобрано", defect_confirmed: "Дефект подтверждён", false_regime: "Ложная: режим", sensor_fault: "Ложная: датчик", unclear: "Неясно"};
+const ARCH_STATUS = {open: "Открыт", closed: "Закрыт"};
+const LOCAL_KEY = "hmi-unit-archive-v1";
+let archItems = [], archSel = null, archMarks = [], openedArch = null;
+const $ = id => document.getElementById(id);
+function isoMin(d) { return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}:00`; }
+function toInput(d) { return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`; }
+function parseDt(x) { return new Date(String(x).replace(" ", "T")); }
+function post(body) { return {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)}; }
+function esc(x) { return String(x ?? "").replace(/[&<>"]/g, ch => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[ch])); }
+function itemMinutes(it) { return Math.round((parseDt(it.end_dt) - parseDt(it.start_dt)) / 60000) + 1; }
+
+const Store = {
+  local() { try { return JSON.parse(localStorage.getItem(LOCAL_KEY) || "[]"); } catch (e) { return []; } },
+  saveLocal(items) { localStorage.setItem(LOCAL_KEY, JSON.stringify(items)); },
+  async list() {
+    const local = this.local().map(x => Object.assign({}, x, {data: undefined, where: "browser"}));
+    if (!live) return local;
+    try { const r = await fetch("/api/archive", {cache: "no-store"}); const srv = r.ok ? await r.json() : [];
+      return srv.map(x => Object.assign(x, {where: "service"})).concat(local); } catch (e) { return local; }
+  },
+  async get(it) {
+    if (it.where === "service") { const r = await fetch(`/api/archive/item?id=${it.id}`, {cache: "no-store"}); const d = await r.json();
+      if (!r.ok) throw new Error(d.error); return {item: Object.assign(d, {where: "service"}), episode: fromPayload(d.rows, d.title)}; }
+    const d = this.local().find(x => x.id === it.id); if (!d) throw new Error("эпизод не найден");
+    return {item: Object.assign({}, d, {where: "browser"}), episode: {id: d.id, label: d.title, t0: d.data.t0, reference: null, cols: d.data.cols}};
+  },
+  async update(it, patch, author) {
+    if (it.where === "service") { const r = await fetch("/api/archive/update", post(Object.assign({id: it.id, author}, patch))); const d = await r.json(); if (!r.ok) throw new Error(d.error); return; }
+    const items = this.local(), x = items.find(v => v.id === it.id), stamp = dstr(new Date());
+    if (patch.verdict && patch.verdict !== x.verdict) { x.notes.push({time: stamp, author, text: `заключение: ${ARCH_VERDICT[patch.verdict]}`}); x.verdict = patch.verdict; }
+    if (patch.status && patch.status !== x.status) { x.notes.push({time: stamp, author, text: `статус: ${ARCH_STATUS[patch.status]}`}); x.status = patch.status; }
+    if (patch.note) x.notes.push({time: stamp, author, text: patch.note});
+    this.saveLocal(items);
+  },
+  remove(it) { this.saveLocal(this.local().filter(x => x.id !== it.id)); }
+};
+
+// ---- save dialog
+function sliceEpisode(e, i0, i1) {
+  const cols = {}; Object.entries(e.cols).forEach(([k, v]) => cols[k] = v.slice(i0, i1 + 1));
+  const base = cols.t[0]; cols.t = cols.t.map(m => m - base);
+  const d = e.time[i0]; return {t0: `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`, cols};
+}
+function episodeStats(e, start, end) {
+  const c = e.cols, counts = {}; let level = "", peak = null, any = 0;
+  for (let i = 0; i < e.n; i++) { const t = e.time[i]; if (t < start || t > end) continue; any++;
+    if (c.s[i] === "a") level = "a"; else if (c.s[i] === "w" && level !== "a") level = "w";
+    const p = proximity(c.j[i]); if (p !== null) peak = peak === null ? p : Math.max(peak, p);
+    if (c.sg[i] && (c.s[i] === "a" || c.s[i] === "w")) counts[c.sg[i]] = (counts[c.sg[i]] || 0) + 1; }
+  const grp = Object.entries(counts).sort((a, b) => b[1] - a[1]).map(x => x[0])[0] || "";
+  return {level, peak, grp, any};
+}
+$("saveArchBtn").onclick = () => {
+  if (!ep) return; const ev = currentEvent(), a = ev ? ev.first : Math.max(0, idx - 30), b = ev ? ev.last : idx;
+  const st = episodeStats(ep, ep.time[a], ep.time[b]);
+  const kind = st.level === "a" ? "Тревога" : st.level === "w" ? "Предупреждение" : "Фрагмент";
+  $("sfUnit").value = live && liveUnit ? liveUnit : (localStorage.getItem("hmi-unit") || "ГПА-1"); $("sfUnit").readOnly = !!(live && liveUnit);
+  $("sfTitle").value = `${kind} · ${st.grp || "опора не определена"} · ${dstr(ep.time[a])}`;
+  $("sfStart").value = toInput(ep.time[a]); $("sfEnd").value = toInput(ep.time[b]);
+  $("sfHint").textContent = ev ? `найдено событие: ${dur(ev.minutes)}, пик ${fmt(proximity(ev.peak), 0)} % от порога тревоги` : "события на этой минуте нет: сохранится выбранный фрагмент";
+  $("sfVerdict").innerHTML = Object.entries(ARCH_VERDICT).map(([k, v]) => `<option value="${k}">${v}</option>`).join("");
+  $("sfComment").value = $("fbComment").value; $("sfAuthor").value = localStorage.getItem("hmi-author") || "";
+  $("saveDlg").showModal();
+};
+$("saveForm").addEventListener("submit", async e => {
+  if (!e.submitter || e.submitter.value !== "save") return;
+  e.preventDefault();
+  const start = new Date($("sfStart").value), end = new Date($("sfEnd").value), padMin = +$("sfPad").value;
+  if (!(end >= start)) { toast("Конец эпизода раньше начала"); return; }
+  const from = new Date(start.getTime() - padMin * 60000), to = new Date(end.getTime() + padMin * 60000);
+  const st = episodeStats(ep, start, end); if (!st.any) { toast("В выбранном периоде нет минут этой записи"); return; }
+  const unit = $("sfUnit").value.trim(), author = $("sfAuthor").value.trim() || "инженер";
+  const meta0 = {unit, title: $("sfTitle").value.trim(), start_dt: isoMin(start), end_dt: isoMin(end), from_dt: isoMin(from), to_dt: isoMin(to),
+    level: st.level, grp: st.grp, peak: st.peak, verdict: $("sfVerdict").value, comment: $("sfComment").value.trim(), author};
+  localStorage.setItem("hmi-author", author); if (!(live && liveUnit)) localStorage.setItem("hmi-unit", unit);
+  try {
+    if (live && liveUnit) {
+      const r = await fetch("/api/archive", post({unit: liveUnit, title: meta0.title, start: meta0.start_dt, end: meta0.end_dt, from: meta0.from_dt, to: meta0.to_dt,
+        level: st.level, group: st.grp, peak: st.peak, verdict: meta0.verdict, comment: meta0.comment, author}));
+      const d = await r.json(); if (!r.ok) throw new Error(d.error);
+    } else {
+      let i0 = ep.time.findIndex(t => t >= from), i1 = ep.n - 1; while (i1 > 0 && ep.time[i1] > to) i1--;
+      if (i0 < 0) i0 = 0;
+      const items = Store.local(); items.unshift(Object.assign({id: "L" + Date.now(), status: "open", notes: [], created: dstr(new Date()), data: sliceEpisode(ep, i0, i1)}, meta0));
+      Store.saveLocal(items);
+    }
+  } catch (err) { toast(err.name === "QuotaExceededError" ? "Память браузера заполнена: выгрузите архив в файл и удалите старые эпизоды" : "Не сохранено: " + err.message); return; }
+  $("saveDlg").close(); $("savedNote").textContent = `Сохранено: ${meta0.title}`; toast("Эпизод сохранён в архив агрегата"); refreshArchiveCount();
+});
+
+// ---- archive view
+async function refreshArchiveCount() { archItems = await Store.list(); $("archCount").textContent = archItems.length; }
+function showView(v) { $("monView").hidden = v !== "mon"; $("archView").hidden = v !== "arch"; $("vMon").classList.toggle("on", v === "mon"); $("vArch").classList.toggle("on", v === "arch");
+  if (v === "arch") refreshArchive(); else update(); }
+$("vMon").onclick = () => showView("mon"); $("vArch").onclick = () => showView("arch");
+async function refreshArchive() {
+  archItems = await Store.list(); $("archCount").textContent = archItems.length;
+  const units = [...new Set(archItems.map(x => x.unit))].sort(), cur = $("fUnit").value || (live && liveUnit) || units[0] || "";
+  $("fUnit").innerHTML = units.length ? units.map(u => `<option value="${esc(u)}">${esc(u)}</option>`).join("") : `<option value="">Агрегат: нет эпизодов</option>`;
+  if (units.includes(cur)) $("fUnit").value = cur;
+  if ($("fVerdict").options.length === 1) Object.entries(ARCH_VERDICT).forEach(([k, v]) => $("fVerdict").add(new Option(v, k)));
+  $("archWhere").textContent = live ? "Эпизоды агрегатов сервиса хранятся в его журнале; эпизоды из архивных записей — в этом браузере." : "Сервис не подключён: эпизоды хранятся в этом браузере. Выгрузите архив в файл, чтобы перенести или сохранить его.";
+  renderArchive();
+}
+function unitItems() { const u = $("fUnit").value; return archItems.filter(x => x.unit === u); }
+function filteredItems() { const v = $("fVerdict").value, s = $("fStatus").value; return unitItems().filter(x => (!v || x.verdict === v) && (!s || x.status === s)); }
+["fUnit", "fVerdict", "fStatus"].forEach(id => $(id).onchange = () => { if (id === "fUnit") archSel = null; renderArchive(); });
+function renderArchive() {
+  const items = filteredItems().sort((a, b) => b.start_dt.localeCompare(a.start_dt));
+  $("histTitle").textContent = $("fUnit").value ? `История агрегата ${$("fUnit").value}` : "История агрегата";
+  $("archT").innerHTML = items.length ? items.map(x => `<tr data-k="${esc(x.where + ":" + x.id)}" class="${archSel && archSel.id === x.id && archSel.where === x.where ? "cur" : ""}">` +
+    `<td class="num">${dstr(parseDt(x.start_dt))}</td><td>${x.level ? `<span class="pill ${x.level}">${x.level === "a" ? "Тревога" : "Предупр."}</span>` : "—"}</td>` +
+    `<td>${esc(x.grp || "—")}</td><td class="r">${dur(itemMinutes(x))}</td><td><span class="verdict ${x.verdict}">${ARCH_VERDICT[x.verdict] || x.verdict}</span>${x.status === "closed" ? "" : " · открыт"}</td></tr>`).join("")
+    : `<tr><td colspan="5" class="empty">Сохранённых эпизодов нет. Откройте тревогу на мониторинге и нажмите «Сохранить в архив агрегата».</td></tr>`;
+  drawHistory(); renderStats();
+}
+$("archT").addEventListener("click", e => { const tr = e.target.closest("tr[data-k]"); if (!tr) return; const [w, ...rest] = tr.dataset.k.split(":"), id = rest.join(":");
+  const it = archItems.find(x => x.where === w && String(x.id) === id); if (it) selectItem(it); });
+
+function drawHistory() {
+  const {ctx, w, h} = setup($("histC")), items = filteredItems(), lanes = GROUPS.map(g => g.name).concat(["не определена"]);
+  ctx.fillStyle = css("--chart-bg"); ctx.fillRect(0, 0, w, h); archMarks = [];
+  const L = 120, R = 16, T = 10, B = 22, lh = (h - T - B) / lanes.length;
+  ctx.font = "11px Segoe UI, Arial"; ctx.textBaseline = "middle"; ctx.textAlign = "right";
+  lanes.forEach((name, k) => { const y = T + lh * (k + .5); ctx.fillStyle = css("--text-muted"); ctx.fillText(name, L - 8, y);
+    ctx.strokeStyle = css("--chart-grid"); ctx.beginPath(); ctx.moveTo(L, Math.round(y) + .5); ctx.lineTo(w - R, Math.round(y) + .5); ctx.stroke(); });
+  if (!items.length) { ctx.textAlign = "center"; ctx.fillStyle = css("--text-muted"); ctx.fillText("Нет эпизодов для отображения", (L + w - R) / 2, h / 2); return; }
+  let a = Math.min(...items.map(x => parseDt(x.start_dt).getTime())), z = Math.max(...items.map(x => parseDt(x.end_dt).getTime()));
+  const span0 = Math.max(z - a, 86400000); a -= span0 * .06; z += span0 * .06;
+  const x = ms => L + (ms - a) / (z - a) * (w - L - R), span = z - a;
+  ctx.textAlign = "center"; ctx.textBaseline = "top"; ctx.fillStyle = css("--chart-axis");
+  const d0 = new Date(a), ticks = [];
+  if (span > 3 * 365 * 864e5) { for (let y = d0.getFullYear() + 1; ; y++) { const t = new Date(y, 0, 1).getTime(); if (t > z) break; ticks.push([t, String(y)]); } }
+  else if (span > 60 * 864e5) { let d = new Date(d0.getFullYear(), d0.getMonth() + 1, 1); const step = span > 400 * 864e5 ? 3 : 1; while (d.getTime() <= z) { ticks.push([d.getTime(), `${pad(d.getMonth() + 1)}.${d.getFullYear()}`]); d = new Date(d.getFullYear(), d.getMonth() + step, 1); } }
+  else { const stepDays = Math.max(1, Math.ceil(span / 864e5 / 8)); let d = new Date(d0.getFullYear(), d0.getMonth(), d0.getDate() + 1); while (d.getTime() <= z) { ticks.push([d.getTime(), `${pad(d.getDate())}.${pad(d.getMonth() + 1)}`]); d = new Date(d.getFullYear(), d.getMonth(), d.getDate() + stepDays); } }
+  ticks.forEach(([t, label]) => { const xx = Math.round(x(t)) + .5; ctx.strokeStyle = css("--chart-grid"); ctx.beginPath(); ctx.moveTo(xx, T); ctx.lineTo(xx, h - B); ctx.stroke(); ctx.fillText(label, xx, h - B + 5); });
+  const color = v => v === "defect_confirmed" ? css("--alarm-bd") : v === "pending" ? css("--warn-bd") : v === "sensor_fault" ? css("--info-fg") : css("--text-dim");
+  items.forEach(it => { const k = Math.max(0, lanes.indexOf(it.grp || "не определена")), y = T + lh * (k + .5), xs = x(parseDt(it.start_dt).getTime()), xe = x(parseDt(it.end_dt).getTime());
+    const col = color(it.verdict); ctx.strokeStyle = col; ctx.fillStyle = col; ctx.lineWidth = 2;
+    if (xe - xs > 3) { ctx.beginPath(); ctx.moveTo(xs, y); ctx.lineTo(xe, y); ctx.stroke(); }
+    ctx.beginPath(); if (it.level === "a") ctx.rect(xs - 5, y - 5, 10, 10); else ctx.arc(xs, y, 5, 0, 2 * Math.PI); ctx.fill();
+    if (archSel && archSel.id === it.id && archSel.where === it.where) { ctx.strokeStyle = css("--cursor"); ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(xs, y, 9, 0, 2 * Math.PI); ctx.stroke(); }
+    archMarks.push({x: xs, y, it}); });
+}
+$("histW").addEventListener("click", e => { const r = $("histW").getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top;
+  let best = null, bd = 18; archMarks.forEach(m => { const d = Math.hypot(m.x - px, m.y - py); if (d < bd) { bd = d; best = m; } }); if (best) selectItem(best.it); });
+$("histW").addEventListener("mousemove", e => { const r = $("histW").getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top;
+  const m = archMarks.find(m => Math.hypot(m.x - px, m.y - py) < 10);
+  if (m) { tip.innerHTML = `<b>${esc(m.it.title)}</b><br>${dstr(parseDt(m.it.start_dt))} · ${dur(itemMinutes(m.it))}<br>${ARCH_VERDICT[m.it.verdict]}`; tip.style.display = "block";
+    tip.style.left = Math.min(innerWidth - 260, e.clientX + 14) + "px"; tip.style.top = Math.max(8, e.clientY - 50) + "px"; } else tip.style.display = "none"; });
+$("histW").addEventListener("mouseleave", () => tip.style.display = "none");
+
+function renderStats() {
+  const items = unitItems(), n = items.length, A = items.filter(x => x.level === "a").length;
+  const cnt = k => items.filter(x => x.verdict === k).length, falseN = cnt("false_regime") + cnt("sensor_fault") + cnt("unclear");
+  const by = {}; items.forEach(x => { if (x.grp) by[x.grp] = (by[x.grp] || 0) + 1; }); const top = Object.entries(by).sort((a, b) => b[1] - a[1])[0];
+  const starts = items.map(x => parseDt(x.start_dt).getTime()).sort((a, b) => a - b), gaps = starts.slice(1).map((t, k) => (t - starts[k]) / 864e5);
+  const last = starts.length ? new Date(starts[starts.length - 1]) : null;
+  const cell = (k, v, s) => `<div class="cell"><span class="k">${k}</span><span class="v">${v}</span><span class="s">${s}</span></div>`;
+  $("stats").innerHTML = cell("Эпизодов", n, `тревог ${A}, предупреждений ${n - A}`) +
+    cell("Подтверждено дефектов", cnt("defect_confirmed"), `ложных и неясных ${falseN}, не разобрано ${cnt("pending")}`) +
+    cell("Чаще всего опора", top ? esc(top[0]) : "—", top ? `${top[1]} из ${n}` : " ") +
+    cell("Последний эпизод", last ? dstr(last, true).slice(0, 10) : "—", gaps.length ? `обычный интервал ${fmt(median(gaps), 0)} сут` : " ");
+}
+
+function miniChart(cv, e, kind, start, end) {
+  const {ctx, w, h} = setup(cv), c = e.cols, t = c.t, T = thr(), P = {l: 46, r: 10, t: 6, b: 18};
+  const x = m => P.l + (m - t[0]) / Math.max(1, t[e.n - 1] - t[0]) * (w - P.l - P.r);
+  const arrs = kind === "j" ? [c.j] : [0, 1, 2, 3, 4].map(k => c["g" + k]), extra = kind === "j" ? [T.thr_judge_alarm] : [T.thr_local_warn, 0];
+  let lo = Infinity, hi = -Infinity; arrs.forEach(a => a.forEach(v => { if (Number.isFinite(v)) { lo = Math.min(lo, v); hi = Math.max(hi, v); } })); extra.forEach(v => { lo = Math.min(lo, v); hi = Math.max(hi, v); });
+  if (!Number.isFinite(lo)) { lo = 0; hi = 1; } const pd = (hi - lo) * .1 || 1; lo -= pd; hi += pd;
+  const y = v => P.t + (1 - (v - lo) / (hi - lo)) * (h - P.t - P.b);
+  ctx.fillStyle = css("--chart-bg"); ctx.fillRect(0, 0, w, h); ctx.font = "10.5px Segoe UI, Arial"; ctx.fillStyle = css("--chart-axis"); ctx.strokeStyle = css("--chart-grid");
+  ctx.textAlign = "right"; ctx.textBaseline = "middle"; for (let k = 0; k <= 2; k++) { const v = lo + k / 2 * (hi - lo), yy = Math.round(y(v)) + .5; ctx.beginPath(); ctx.moveTo(P.l, yy); ctx.lineTo(w - P.r, yy); ctx.stroke(); ctx.fillText(fmt(v, kind === "j" ? 1 : 0), P.l - 4, yy); }
+  for (let i = 0; i < e.n; i++) { const s = c.s[i]; if (s !== "a" && s !== "w") continue; ctx.fillStyle = s === "a" ? "rgba(210,48,44,.13)" : "rgba(209,138,11,.16)"; ctx.fillRect(x(t[i]), P.t, Math.max(1, x(t[i] + 1) - x(t[i])), h - P.t - P.b); }
+  const hl = (v, col, dash) => { ctx.strokeStyle = col; ctx.setLineDash(dash); ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(w - P.r, y(v)); ctx.stroke(); ctx.setLineDash([]); };
+  if (kind === "j") hl(T.thr_judge_alarm, css("--alarm-bd"), [6, 3]); else hl(T.thr_local_warn, css("--warn-bd"), [6, 3]);
+  arrs.forEach((a, k) => { ctx.strokeStyle = kind === "j" ? css("--chart-line") : css("--s" + (k + 1)); ctx.lineWidth = 1.4; ctx.beginPath(); let pen = false;
+    for (let i = 0; i < e.n; i++) { const v = a[i]; if (!Number.isFinite(v) || (i && t[i] - t[i - 1] > 1)) { pen = false; if (!Number.isFinite(v)) continue; } const xx = x(t[i]), yy = y(v); pen ? ctx.lineTo(xx, yy) : ctx.moveTo(xx, yy); pen = true; } ctx.stroke(); });
+  [start, end].forEach(d => { const m = (d - e.time[0]) / 60000 + t[0]; const xx = Math.round(x(m)) + .5; ctx.strokeStyle = css("--cursor"); ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(xx, P.t); ctx.lineTo(xx, h - P.b); ctx.stroke(); ctx.setLineDash([]); });
+  ctx.fillStyle = css("--chart-axis"); ctx.textBaseline = "top"; ctx.textAlign = "left"; ctx.fillText(dstr(e.time[0]), P.l, h - P.b + 4); ctx.textAlign = "right"; ctx.fillText(dstr(e.time[e.n - 1]), w - P.r, h - P.b + 4);
+}
+
+async function selectItem(it) {
+  let got; try { got = await Store.get(it); } catch (err) { toast("Не открыто: " + err.message); return; }
+  archSel = got.item; const e = prepare(got.episode), item = got.item, start = parseDt(item.start_dt), end = parseDt(item.end_dt);
+  $("dTitle").textContent = item.title; $("dMeta").textContent = `${item.unit} · сохранён ${item.created ? (String(item.created).includes("-") ? dstr(parseDt(item.created)) : item.created) : ""} · ${item.author || "—"}`;
+  const notes = (item.notes || []).slice().reverse();
+  $("dBody").innerHTML = `
+    <dl class="facts">
+      <dt>Эпизод</dt><dd>${dstr(start)} — ${dstr(end, false)} · ${dur(itemMinutes(item))}${item.level ? " · " + (item.level === "a" ? "тревога" : "предупреждение") : ""}</dd>
+      <dt>Опора</dt><dd>${esc(item.grp || "не определена")}</dd>
+      <dt>Пик оценки</dt><dd>${item.peak === null || item.peak === undefined ? "—" : fmt(item.peak, 0) + " % от порога тревоги"}</dd>
+      <dt>Сохранено минут</dt><dd>${e.n} (${dstr(e.time[0])} — ${dstr(e.time[e.n - 1], false)}) · ${item.where === "service" ? "в журнале сервиса" : "в этом браузере"}</dd>
+      <dt>Заключение</dt><dd><span class="verdict ${item.verdict}">${ARCH_VERDICT[item.verdict]}</span> · ${ARCH_STATUS[item.status] || item.status}</dd>
+      ${item.comment ? `<dt>Комментарий</dt><dd>${esc(item.comment)}</dd>` : ""}
+    </dl>
+    <div class="sub">Итоговая оценка модели</div><div class="mini"><canvas id="mj"></canvas></div>
+    <div class="sub">Отклонение опор, σ</div><div class="mini"><canvas id="mg"></canvas></div>
+    <div class="legend" id="mgLegend" style="margin-bottom:6px"></div>
+    <div class="sub">Изменить заключение</div>
+    <div class="edit-grid"><select id="eVerdict">${Object.entries(ARCH_VERDICT).map(([k, v]) => `<option value="${k}" ${k === item.verdict ? "selected" : ""}>${v}</option>`).join("")}</select>
+      <select id="eStatus">${Object.entries(ARCH_STATUS).map(([k, v]) => `<option value="${k}" ${k === item.status ? "selected" : ""}>${v}</option>`).join("")}</select>
+      <button id="eSave" class="btn" type="button">Сохранить</button></div>
+    <div class="sub">Записи по эпизоду</div>
+    <ul class="notes">${notes.length ? notes.map(n => `<li><b>${esc(n.time)} · ${esc(n.author)}</b>${esc(n.text)}</li>`).join("") : `<li style="color:var(--text-muted)">Записей пока нет</li>`}</ul>
+    <textarea id="eNote" maxlength="1000" placeholder="Что сделано: осмотр, замена датчика, результаты ТО…" style="margin-top:6px"></textarea>
+    <div class="save-row" style="margin-top:6px"><button id="eAddNote" class="btn" type="button">Добавить запись</button>
+      <span class="sep" style="flex:1"></span>
+      <button id="eOpen" class="btn primary" type="button">Открыть на мониторинге</button>
+      <button id="eExport" class="btn" type="button">Выгрузить эпизод</button>
+      ${item.where === "browser" ? `<button id="eDel" class="btn" type="button">Удалить</button>` : ""}</div>`;
+  $("mgLegend").innerHTML = GROUPS.map((g, k) => `<span><i style="border-color:var(--s${k + 1})"></i>${g.name}</span>`).join("");
+  miniChart($("mj"), e, "j", start, end); miniChart($("mg"), e, "g", start, end);
+  const author = () => localStorage.getItem("hmi-author") || "инженер";
+  $("eSave").onclick = async () => { try { await Store.update(item, {verdict: $("eVerdict").value, status: $("eStatus").value}, author()); toast("Заключение обновлено"); await refreshArchive(); selectItem(item); } catch (err) { toast("Не сохранено: " + err.message); } };
+  $("eAddNote").onclick = async () => { const text = $("eNote").value.trim(); if (!text) return; try { await Store.update(item, {note: text}, author()); await refreshArchive(); selectItem(item); } catch (err) { toast("Не сохранено: " + err.message); } };
+  $("eOpen").onclick = () => { openedArch = {label: `Архив агрегата: ${item.title}`, episode: got.episode}; liveUnit = null; fillSources(); $("source").value = "arch"; showView("mon");
+    loadEpisode(got.episode); setIdx(Math.max(0, ep.time.findIndex(t => t >= start)), false); setLink(live ? "on" : "", "Просмотр сохранённого эпизода"); $("player").hidden = false; };
+  $("eExport").onclick = () => { const blob = new Blob([JSON.stringify({meta, episodes: [Object.assign({}, got.episode, {label: item.title})], archive: [Object.assign({}, item, {rows: undefined, data: undefined})]})], {type: "application/json"});
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `эпизод_${item.start_dt.slice(0, 10)}.json`; a.click(); URL.revokeObjectURL(a.href); };
+  if ($("eDel")) $("eDel").onclick = () => { if ($("eDel").dataset.armed) { Store.remove(item); archSel = null; $("dTitle").textContent = "Эпизод не выбран"; $("dMeta").textContent = ""; $("dBody").innerHTML = `<p class="empty">Эпизод удалён.</p>`; refreshArchive(); }
+    else { $("eDel").dataset.armed = "1"; $("eDel").textContent = "Точно удалить?"; setTimeout(() => { if ($("eDel")) { delete $("eDel").dataset.armed; $("eDel").textContent = "Удалить"; } }, 4000); } };
+  renderArchive();
+}
+$("archExport").onclick = async () => {
+  const items = []; for (const it of archItems) { try { const g = await Store.get(it); items.push(Object.assign({}, g.item, {rows: undefined, where: undefined, data: sliceEpisode(prepare(g.episode), 0, g.episode.cols.t.length - 1)})); } catch (e) {} }
+  const blob = new Blob([JSON.stringify({unit_archive: items, meta})], {type: "application/json"}); const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = `архив_агрегата_${dstr(new Date()).slice(0, 10)}.json`; a.click(); URL.revokeObjectURL(a.href); toast(`Выгружено эпизодов: ${items.length}`);
+};
+$("archImport").onclick = () => $("archFile").click();
+$("archFile").onchange = async e => { const f = e.target.files[0]; if (!f) return;
+  try { const d = JSON.parse(await f.text()); const add = d.unit_archive || []; if (!add.length) throw new Error("в файле нет эпизодов архива");
+    const items = Store.local(), have = new Set(items.map(x => x.unit + x.start_dt + x.title)); let n = 0;
+    add.forEach(x => { if (!x.data || have.has(x.unit + x.start_dt + x.title)) return; items.push(Object.assign({}, x, {id: "L" + Date.now() + "_" + n})); n++; });
+    Store.saveLocal(items); toast(`Загружено эпизодов: ${n}`); refreshArchive(); } catch (err) { toast("Файл не подходит: " + err.message); }
+  e.target.value = ""; };
+
+// ---------------------------------------------------------------- boot
+(async function boot() {
+  fillSources(); if (DATA.episodes.length) loadEpisode(DATA.episodes[0]); footer(); refreshArchiveCount();
+  if (location.protocol.startsWith("http")) { await pollStatus(); if (live) { setInterval(pollStatus, 3000); setInterval(() => { if (liveUnit) pollHistory(false); }, 5000); } }
+  if (!ep) setLink("", "Нет данных: откройте запись");
+})();
+</script>
+</body>
+</html>

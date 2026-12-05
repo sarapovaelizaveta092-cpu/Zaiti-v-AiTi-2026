@@ -1,0 +1,167 @@
+[start] 05.12.2026 20:28:36,02 
+[python] python 
+Python 3.14.7
+[step] pip torch 
+torch 2.14.1+cu126
+[step] pip requirements 
+Requirement already satisfied: numpy<3,>=1.26 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from -r requirements.txt (line 1)) (2.5.2)
+Requirement already satisfied: pandas<4,>=2.2 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from -r requirements.txt (line 2)) (3.0.5)
+Requirement already satisfied: scipy<2,>=1.11 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from -r requirements.txt (line 3)) (1.18.0)
+Requirement already satisfied: scikit-learn<2,>=1.4 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from -r requirements.txt (line 4)) (1.9.1)
+Requirement already satisfied: torch<3,>=2.2 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from -r requirements.txt (line 5)) (2.14.1+cu126)
+Requirement already satisfied: openpyxl<4,>=3.1 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from -r requirements.txt (line 6)) (3.1.5)
+Requirement already satisfied: xlsxwriter<4,>=3.2 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from -r requirements.txt (line 7)) (3.3.5)
+Requirement already satisfied: python-dateutil>=2.8.2 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from pandas<4,>=2.2->-r requirements.txt (line 2)) (2.9.0.post0)
+Requirement already satisfied: tzdata in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from pandas<4,>=2.2->-r requirements.txt (line 2)) (2026.3)
+Requirement already satisfied: joblib>=1.4.0 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from scikit-learn<2,>=1.4->-r requirements.txt (line 4)) (1.6.0)
+Requirement already satisfied: narwhals>=2.0.1 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from scikit-learn<2,>=1.4->-r requirements.txt (line 4)) (2.26.0)
+Requirement already satisfied: threadpoolctl>=3.5.0 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from scikit-learn<2,>=1.4->-r requirements.txt (line 4)) (3.7.0)
+Requirement already satisfied: filelock in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from torch<3,>=2.2->-r requirements.txt (line 5)) (3.32.3)
+Requirement already satisfied: typing-extensions>=4.10.0 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from torch<3,>=2.2->-r requirements.txt (line 5)) (4.16.0)
+Requirement already satisfied: setuptools>=77.0.3 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from torch<3,>=2.2->-r requirements.txt (line 5)) (78.1.0)
+Requirement already satisfied: sympy>=1.13.3 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from torch<3,>=2.2->-r requirements.txt (line 5)) (1.14.0)
+Requirement already satisfied: networkx>=2.5.1 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from torch<3,>=2.2->-r requirements.txt (line 5)) (3.6.1)
+Requirement already satisfied: jinja2 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from torch<3,>=2.2->-r requirements.txt (line 5)) (3.1.6)
+Requirement already satisfied: fsspec>=0.8.5 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from torch<3,>=2.2->-r requirements.txt (line 5)) (2026.7.0)
+Requirement already satisfied: et-xmlfile in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from openpyxl<4,>=3.1->-r requirements.txt (line 6)) (2.0.0)
+Requirement already satisfied: cloudpickle>=3.0 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from joblib>=1.4.0->scikit-learn<2,>=1.4->-r requirements.txt (line 4)) (3.1.2)
+Requirement already satisfied: six>=1.5 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from python-dateutil>=2.8.2->pandas<4,>=2.2->-r requirements.txt (line 2)) (1.17.0)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from sympy>=1.13.3->torch<3,>=2.2->-r requirements.txt (line 5)) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from jinja2->torch<3,>=2.2->-r requirements.txt (line 5)) (3.0.3)
+
+[notice] A new release of pip is available: 26.2.1 -> 26.3
+[notice] To update, run: C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\python.exe -m pip install --upgrade pip
+[step] tests 
+............................................
+----------------------------------------------------------------------
+Ran 44 tests in 119.561s
+
+OK
+[tests exit 0] 
+[step] drift 
+                 comparison  share_regime_unusual  share_vibration_unusual  share_temperature_unusual                                 unusual_channels max_ratio_channel  max_ratio                                                                                                                                                 verdict
+train месяц 01 vs остальные                   0.0                      0.0                   0.000000                                                               Fтк4   2.000000                                                                                             существенного сдвига относительно сезонной изменчивости нет
+train месяц 02 vs остальные                   0.0                      0.0                   0.000000                                                               VoГГ   1.435738                                                                                             существенного сдвига относительно сезонной изменчивости нет
+train месяц 04 vs остальные                   0.0                      0.0                   0.000000                                                               T606   1.648256                                                                                             существенного сдвига относительно сезонной изменчивости нет
+train месяц 05 vs остальные                   0.0                      0.0                   0.333333                                             T638              T638   2.678571                                                                              вибрация и режим в пределах сезонной изменчивости; отклоняются температуры
+train месяц 06 vs остальные                   0.0                      0.0                   0.333333                                             T600              T600   4.333333                                                                              вибрация и режим в пределах сезонной изменчивости; отклоняются температуры
+  март calibration vs train                   0.0                      0.0                   0.000000                                                               T606   1.737374                                                                                             существенного сдвига относительно сезонной изменчивости нет
+         март test vs train                   0.0                      0.0                   0.000000                                                                Fцс   2.000000                                                                                             существенного сдвига относительно сезонной изменчивости нет
+              КС-1 vs train                   0.0                      1.0                   1.000000 Fc2, Fc3, Fc4, Fтк4, Fцс, VoГГ, T606, T638, T600               Fцс  21.000000 уровень всех каналов вибрации сдвинут при обычном режиме: общий рост вибрации, другой агрегат или калибровка датчиков; сравнить с нормой этого агрегата
+              КС-2 vs train                   0.0                      0.0                   0.666667                                       T606, T600              T600   2.498182                                                                              вибрация и режим в пределах сезонной изменчивости; отклоняются температуры
+[step] train 
+NN fold0 {'epoch': 1, 'loss': 1.1325907052153408, 'windows': 3232, 'val_loss': 1.0861675404012203, 'val_auc': 0.7596468374583876}
+NN fold0 {'epoch': 2, 'loss': 1.0405720743802513, 'windows': 3232, 'val_loss': 0.9492849409580231, 'val_auc': 0.7761470545665075}
+NN fold0 {'epoch': 3, 'loss': 0.896811036190184, 'windows': 3232, 'val_loss': 0.8925084546208382, 'val_auc': 0.7541395281516863}
+NN fold0 {'epoch': 4, 'loss': 0.8566525398504616, 'windows': 3232, 'val_loss': 0.8662246614694595, 'val_auc': 0.7510927775365466}
+NN fold0 {'epoch': 5, 'loss': 0.8270013504984355, 'windows': 3232, 'val_loss': 0.8378061093389988, 'val_auc': 0.7756187581415545}
+NN fold0 {'epoch': 6, 'loss': 0.7756068265379066, 'windows': 3232, 'val_loss': 0.7582341581583023, 'val_auc': 0.8486394557823129}
+NN fold0 {'epoch': 7, 'loss': 0.6439123876614146, 'windows': 3232, 'val_loss': 0.6415195316076279, 'val_auc': 0.8864090316977855}
+NN fold0 {'epoch': 8, 'loss': 0.5601745222759719, 'windows': 3232, 'val_loss': 0.5874116159975529, 'val_auc': 0.891858445505862}
+NN fold0 {'epoch': 9, 'loss': 0.5204277718716329, 'windows': 3232, 'val_loss': 0.5650258921086788, 'val_auc': 0.9039151830945145}
+NN fold0 {'epoch': 10, 'loss': 0.4978106289290556, 'windows': 3232, 'val_loss': 0.5533897429704666, 'val_auc': 0.9075047040092633}
+NN fold0 {'epoch': 11, 'loss': 0.4794124888975431, 'windows': 3232, 'val_loss': 0.5394881702959538, 'val_auc': 0.9100448690114343}
+NN fold0 {'epoch': 12, 'loss': 0.46140996942130647, 'windows': 3232, 'val_loss': 0.524538267403841, 'val_auc': 0.9097119698943408}
+NN fold1 {'epoch': 1, 'loss': 1.1334539787604077, 'windows': 3232, 'val_loss': 1.093958243727684, 'val_auc': 0.8127029121604167}
+NN fold1 {'epoch': 2, 'loss': 0.9938771326353054, 'windows': 3232, 'val_loss': 0.9163194075226784, 'val_auc': 0.8211929315003457}
+NN fold1 {'epoch': 3, 'loss': 0.878494528555634, 'windows': 3232, 'val_loss': 0.8708711788058281, 'val_auc': 0.8325106299789844}
+NN fold1 {'epoch': 4, 'loss': 0.7966670532627861, 'windows': 3232, 'val_loss': 0.7660612910985947, 'val_auc': 0.8685024471642917}
+NN fold1 {'epoch': 5, 'loss': 0.6655425972277575, 'windows': 3232, 'val_loss': 0.6292922124266624, 'val_auc': 0.8974774309313189}
+NN fold1 {'epoch': 6, 'loss': 0.577768471866551, 'windows': 3232, 'val_loss': 0.5750360377132893, 'val_auc': 0.9099750745320364}
+NN fold1 {'epoch': 7, 'loss': 0.5257347828828463, 'windows': 3232, 'val_loss': 0.5525869205594063, 'val_auc': 0.9107919596165527}
+NN fold1 {'epoch': 8, 'loss': 0.5000760922632596, 'windows': 3232, 'val_loss': 0.5180418808013201, 'val_auc': 0.9140664818784169}
+NN fold1 {'epoch': 9, 'loss': 0.4798427733159301, 'windows': 3232, 'val_loss': 0.49959612637758255, 'val_auc': 0.9136196387552625}
+NN fold1 {'epoch': 10, 'loss': 0.4581368902679717, 'windows': 3232, 'val_loss': 0.47123173624277115, 'val_auc': 0.9156513785808543}
+NN fold1 {'epoch': 11, 'loss': 0.44244098323996706, 'windows': 3232, 'val_loss': 0.45577481016516685, 'val_auc': 0.919316888575478}
+NN fold1 {'epoch': 12, 'loss': 0.42948592402557334, 'windows': 3232, 'val_loss': 0.447752358391881, 'val_auc': 0.9201198098123957}
+NN fold2 {'epoch': 1, 'loss': 1.1240685590926338, 'windows': 3264, 'val_loss': 1.0670062899589539, 'val_auc': 0.8081464605854851}
+NN fold2 {'epoch': 2, 'loss': 0.9889223224976483, 'windows': 3264, 'val_loss': 0.8988565653562546, 'val_auc': 0.800507757824831}
+NN fold2 {'epoch': 3, 'loss': 0.8627163589585061, 'windows': 3264, 'val_loss': 0.7932567670941353, 'val_auc': 0.8297150004467078}
+NN fold2 {'epoch': 4, 'loss': 0.7096156496919838, 'windows': 3264, 'val_loss': 0.6542171686887741, 'val_auc': 0.8803046546948987}
+NN fold2 {'epoch': 5, 'loss': 0.5869879664159289, 'windows': 3264, 'val_loss': 0.569033220410347, 'val_auc': 0.904933142738021}
+NN fold2 {'epoch': 6, 'loss': 0.5287768346275769, 'windows': 3264, 'val_loss': 0.5416953526437283, 'val_auc': 0.9073751451800233}
+NN fold2 {'epoch': 7, 'loss': 0.49637657878737823, 'windows': 3264, 'val_loss': 0.5124956723302603, 'val_auc': 0.9087822746359331}
+NN fold2 {'epoch': 8, 'loss': 0.4671388413099682, 'windows': 3264, 'val_loss': 0.4891682341694832, 'val_auc': 0.9097724768456477}
+NN fold2 {'epoch': 9, 'loss': 0.4366820894327818, 'windows': 3264, 'val_loss': 0.46144479885697365, 'val_auc': 0.9141799934482862}
+NN fold2 {'epoch': 10, 'loss': 0.4204506899284966, 'windows': 3264, 'val_loss': 0.44079359993338585, 'val_auc': 0.9193766937669376}
+NN fold2 {'epoch': 11, 'loss': 0.40396232829958784, 'windows': 3264, 'val_loss': 0.44985250756144524, 'val_auc': 0.917016587748295}
+NN fold2 {'epoch': 12, 'loss': 0.3917255137919211, 'windows': 3264, 'val_loss': 0.4416787903755903, 'val_auc': 0.9197787307543406}
+JUDGE judge_cf0 {'epoch': 1, 'loss': 0.6851858254706505, 'windows': 3232, 'val_loss': 0.6339151859283447, 'val_auc': 0.9111224489795917}
+JUDGE judge_cf0 {'epoch': 2, 'loss': 0.5856022409873434, 'windows': 3232, 'val_loss': 0.5500478744506836, 'val_auc': 0.9262301587301586}
+JUDGE judge_cf0 {'epoch': 3, 'loss': 0.4958660171763732, 'windows': 3232, 'val_loss': 0.46944373846054077, 'val_auc': 0.92432350718065}
+JUDGE judge_cf0 {'epoch': 4, 'loss': 0.41413148972067504, 'windows': 3232, 'val_loss': 0.4007814824581146, 'val_auc': 0.9183881330309902}
+JUDGE judge_cf0 {'epoch': 5, 'loss': 0.3681561787529747, 'windows': 3232, 'val_loss': 0.3798438310623169, 'val_auc': 0.9228231292517008}
+JUDGE judge_cf0 {'epoch': 6, 'loss': 0.3507996166106498, 'windows': 3232, 'val_loss': 0.3692178428173065, 'val_auc': 0.9272940287226}
+JUDGE judge_cf0 {'epoch': 7, 'loss': 0.3393030774475324, 'windows': 3232, 'val_loss': 0.36116552352905273, 'val_auc': 0.9290306122448979}
+JUDGE judge_cf0 {'epoch': 8, 'loss': 0.33056506130955005, 'windows': 3232, 'val_loss': 0.35585638880729675, 'val_auc': 0.9315721844293272}
+JUDGE judge_cf0 {'epoch': 9, 'loss': 0.32402294608626037, 'windows': 3232, 'val_loss': 0.3507858216762543, 'val_auc': 0.9324527588813303}
+JUDGE judge_cf0 {'epoch': 10, 'loss': 0.31874179279450143, 'windows': 3232, 'val_loss': 0.34616750478744507, 'val_auc': 0.9343518518518518}
+JUDGE judge_cf0 {'epoch': 11, 'loss': 0.31536605423039726, 'windows': 3232, 'val_loss': 0.343268483877182, 'val_auc': 0.9354213907785337}
+JUDGE judge_cf0 {'epoch': 12, 'loss': 0.3124410344822572, 'windows': 3232, 'val_loss': 0.340223491191864, 'val_auc': 0.9362830687830689}
+JUDGE judge_cf1 {'epoch': 1, 'loss': 0.6755587311074285, 'windows': 3232, 'val_loss': 0.6356273889541626, 'val_auc': 0.896743419093562}
+JUDGE judge_cf1 {'epoch': 2, 'loss': 0.6021449406548302, 'windows': 3232, 'val_loss': 0.5609719753265381, 'val_auc': 0.9104803168364004}
+JUDGE judge_cf1 {'epoch': 3, 'loss': 0.5198939259689633, 'windows': 3232, 'val_loss': 0.4703967571258545, 'val_auc': 0.9135753528676076}
+JUDGE judge_cf1 {'epoch': 4, 'loss': 0.4322564466164844, 'windows': 3232, 'val_loss': 0.40536871552467346, 'val_auc': 0.9134562414388661}
+JUDGE judge_cf1 {'epoch': 5, 'loss': 0.38607919186648754, 'windows': 3232, 'val_loss': 0.3820074200630188, 'val_auc': 0.9239994639985707}
+JUDGE judge_cf1 {'epoch': 6, 'loss': 0.36456116945436684, 'windows': 3232, 'val_loss': 0.3654671907424927, 'val_auc': 0.9290412274432731}
+JUDGE judge_cf1 {'epoch': 7, 'loss': 0.35040928998796067, 'windows': 3232, 'val_loss': 0.3524656891822815, 'val_auc': 0.9302881752129117}
+JUDGE judge_cf1 {'epoch': 8, 'loss': 0.3409453801589437, 'windows': 3232, 'val_loss': 0.3524795174598694, 'val_auc': 0.9305840926686916}
+JUDGE judge_cf1 {'epoch': 9, 'loss': 0.3341038855585721, 'windows': 3232, 'val_loss': 0.34524261951446533, 'val_auc': 0.9317640402596628}
+JUDGE judge_cf1 {'epoch': 10, 'loss': 0.32910291245668244, 'windows': 3232, 'val_loss': 0.3357292115688324, 'val_auc': 0.9322870138764815}
+JUDGE judge_cf1 {'epoch': 11, 'loss': 0.32471484417962554, 'windows': 3232, 'val_loss': 0.33108824491500854, 'val_auc': 0.933321794413674}
+JUDGE judge_cf1 {'epoch': 12, 'loss': 0.32251877418839103, 'windows': 3232, 'val_loss': 0.3273083567619324, 'val_auc': 0.9334651003513786}
+JUDGE judge_cf2 {'epoch': 1, 'loss': 0.6645175148459042, 'windows': 3264, 'val_loss': 0.6417742371559143, 'val_auc': 0.9114129905540949}
+JUDGE judge_cf2 {'epoch': 2, 'loss': 0.6173018649512646, 'windows': 3264, 'val_loss': 0.5886991024017334, 'val_auc': 0.9288674651864836}
+JUDGE judge_cf2 {'epoch': 3, 'loss': 0.5634150879055846, 'windows': 3264, 'val_loss': 0.5312250852584839, 'val_auc': 0.9159626059012562}
+JUDGE judge_cf2 {'epoch': 4, 'loss': 0.5070396468919867, 'windows': 3264, 'val_loss': 0.4709731638431549, 'val_auc': 0.8800194760930957}
+JUDGE judge_cf2 {'epoch': 5, 'loss': 0.44533345220135706, 'windows': 3264, 'val_loss': 0.41305023431777954, 'val_auc': 0.8838153666374525}
+JUDGE judge_cf2 {'epoch': 6, 'loss': 0.3972783883412679, 'windows': 3264, 'val_loss': 0.3706870377063751, 'val_auc': 0.9121881390593047}
+JUDGE judge_cf2 {'epoch': 7, 'loss': 0.36695578928087275, 'windows': 3264, 'val_loss': 0.34807732701301575, 'val_auc': 0.9285305287759276}
+JUDGE judge_cf2 {'epoch': 8, 'loss': 0.3484798114673764, 'windows': 3264, 'val_loss': 0.3371048867702484, 'val_auc': 0.9334686921803487}
+JUDGE judge_cf2 {'epoch': 9, 'loss': 0.33733763589578514, 'windows': 3264, 'val_loss': 0.329438179731369, 'val_auc': 0.938410750803389}
+JUDGE judge_cf2 {'epoch': 10, 'loss': 0.33114078757809656, 'windows': 3264, 'val_loss': 0.3238127827644348, 'val_auc': 0.9398208199435193}
+JUDGE judge_cf2 {'epoch': 11, 'loss': 0.326531636948679, 'windows': 3264, 'val_loss': 0.32150858640670776, 'val_auc': 0.9407926769889958}
+JUDGE judge_cf2 {'epoch': 12, 'loss': 0.3232497064506306, 'windows': 3264, 'val_loss': 0.31786346435546875, 'val_auc': 0.941895023858214}
+JUDGE judge_final {'epoch': 1, 'loss': 0.6581465978371469, 'windows': 4864}
+JUDGE judge_final {'epoch': 2, 'loss': 0.5265233830401772, 'windows': 4864}
+JUDGE judge_final {'epoch': 3, 'loss': 0.41293222888519887, 'windows': 4864}
+JUDGE judge_final {'epoch': 4, 'loss': 0.3613853274207366, 'windows': 4864}
+JUDGE judge_final {'epoch': 5, 'loss': 0.3453078026834287, 'windows': 4864}
+JUDGE judge_final {'epoch': 6, 'loss': 0.33538036832683965, 'windows': 4864}
+JUDGE judge_final {'epoch': 7, 'loss': 0.32795269395175736, 'windows': 4864}
+JUDGE judge_final {'epoch': 8, 'loss': 0.3238162923800318, 'windows': 4864}
+JUDGE judge_final {'epoch': 9, 'loss': 0.3201622813940048, 'windows': 4864}
+JUDGE judge_final {'epoch': 10, 'loss': 0.3170766563791978, 'windows': 4864}
+JUDGE judge_final {'epoch': 11, 'loss': 0.31538354174086924, 'windows': 4864}
+JUDGE judge_final {'epoch': 12, 'loss': 0.31504783034324646, 'windows': 4864}
+NN final_net {'epoch': 1, 'loss': 1.0970890935706465, 'windows': 4864}
+NN final_net {'epoch': 2, 'loss': 0.8864234979999693, 'windows': 4864}
+NN final_net {'epoch': 3, 'loss': 0.7455598496292767, 'windows': 4864}
+NN final_net {'epoch': 4, 'loss': 0.6472944702560964, 'windows': 4864}
+NN final_net {'epoch': 5, 'loss': 0.5715413949893493, 'windows': 4864}
+NN final_net {'epoch': 6, 'loss': 0.49270017180395753, 'windows': 4864}
+NN final_net {'epoch': 7, 'loss': 0.4511259394746862, 'windows': 4864}
+NN final_net {'epoch': 8, 'loss': 0.43151634431591157, 'windows': 4864}
+NN final_net {'epoch': 9, 'loss': 0.41499186003286587, 'windows': 4864}
+NN final_net {'epoch': 10, 'loss': 0.40006929991374673, 'windows': 4864}
+NN final_net {'epoch': 11, 'loss': 0.38441790711428775, 'windows': 4864}
+NN final_net {'epoch': 12, 'loss': 0.3757999338405697, 'windows': 4864}
+Training finished. Next: python src/calibrate_and_eval_v6.py --output outputs_v6
+[step] calibrate 
+Traceback (most recent call last):
+  File "C:\Users\Liza\Desktop\нейроооо\hybrid_v6\src\calibrate_and_eval_v6.py", line 310, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Liza\Desktop\нейроооо\hybrid_v6\src\calibrate_and_eval_v6.py", line 276, in main
+    first = where.dt if where is not None else pd.NaT
+            ^^^^^^^^
+  File "C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\generic.py", line 6194, in __getattr__
+    return object.__getattribute__(self, name)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\accessor.py", line 230, in __get__
+    return self._accessor(obj)
+           ~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Liza\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pandas\core\indexes\accessors.py", line 698, in __new__
+    raise AttributeError("Can only use .dt accessor with datetimelike values")
+AttributeError: Can only use .dt accessor with datetimelike values. Did you mean: 'at'?
+[failed] 05.12.2026 21:23:26,95 

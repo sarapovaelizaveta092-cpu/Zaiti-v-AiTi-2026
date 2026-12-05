@@ -1,0 +1,152 @@
+{
+  "thresholds": {
+    "thr_local_warn": 5.011351113626729,
+    "thr_judge_warn": -0.11307652294635773,
+    "thr_judge_alarm": 0.07320967316627502
+  },
+  "method": "max_evt_conformal",
+  "budgets_per_100h": {
+    "alarm": 1.0,
+    "warning": 2.0
+  },
+  "block_minutes": 360,
+  "calibration_period": [
+    "2024-03-01",
+    "2024-03-18"
+  ],
+  "test_period": [
+    "2024-03-18",
+    "2024-04-01"
+  ],
+  "normal_file_sha256": "623a1ffd8596af5e4fa37818ff0c4ec0d799958f0df26a08b52edb929afcf9f8",
+  "policy_file": "frozen_policy_v5.json",
+  "policy_sha256": "5a6ecd6903803798ea98c4ad0c17a511b404d8e70368ad0fb019ab7e04d73382",
+  "calibration_hours": 248.05,
+  "test": [
+    {
+      "policy": "block policy (v5/v6)",
+      "level": "alarm",
+      "test_hours": 228.8,
+      "events": 3,
+      "events_per_100h": 1.3109023377758358,
+      "poisson95_upper": 3.3880954895926263,
+      "budget": 1.0
+    },
+    {
+      "policy": "block policy (v5/v6)",
+      "level": "warning",
+      "test_hours": 228.8,
+      "events": 3,
+      "events_per_100h": 1.3109023377758358,
+      "poisson95_upper": 3.3880954895926263,
+      "budget": 2.0
+    },
+    {
+      "policy": "streaming policy",
+      "level": "alarm",
+      "test_hours": 228.8,
+      "events": 0,
+      "events_per_100h": 0.0,
+      "poisson95_upper": 1.3090374802508147,
+      "budget": 1.0
+    },
+    {
+      "policy": "streaming policy",
+      "level": "warning",
+      "test_hours": 228.8,
+      "events": 0,
+      "events_per_100h": 0.0,
+      "poisson95_upper": 1.3090374802508147,
+      "budget": 2.0
+    }
+  ],
+  "alarm_threshold_report": [
+    {
+      "level": "alarm",
+      "method": "empirical",
+      "threshold": -0.11307652294635773,
+      "hours": 248.05,
+      "u": NaN,
+      "base_quantile": NaN,
+      "n_peaks": NaN,
+      "lambda_u_per_100h": NaN,
+      "xi": NaN,
+      "sigma": NaN,
+      "status": NaN,
+      "ks_pvalue": NaN,
+      "alpha_per_block": NaN,
+      "n_blocks": NaN,
+      "k": NaN,
+      "min_blocks_needed": NaN,
+      "observed_events": NaN,
+      "observed_rate_per_100h": NaN,
+      "poisson95_upper_per_100h": NaN
+    },
+    {
+      "level": "alarm",
+      "method": "evt",
+      "threshold": -0.3936198447471244,
+      "hours": 248.05,
+      "u": -1.8875947284698493,
+      "base_quantile": 0.97,
+      "n_peaks": 39.0,
+      "lambda_u_per_100h": 15.722636565208624,
+      "xi": 0.0,
+      "sigma": 0.5422576581361974,
+      "status": "OK",
+      "ks_pvalue": 0.45085929843003947,
+      "alpha_per_block": NaN,
+      "n_blocks": NaN,
+      "k": NaN,
+      "min_blocks_needed": NaN,
+      "observed_events": NaN,
+      "observed_rate_per_100h": NaN,
+      "poisson95_upper_per_100h": NaN
+    },
+    {
+      "level": "alarm",
+      "method": "conformal",
+      "threshold": 0.07320967316627502,
+      "hours": NaN,
+      "u": NaN,
+      "base_quantile": NaN,
+      "n_peaks": NaN,
+      "lambda_u_per_100h": NaN,
+      "xi": NaN,
+      "sigma": NaN,
+      "status": "OK",
+      "ks_pvalue": NaN,
+      "alpha_per_block": 0.08858928571428573,
+      "n_blocks": 28.0,
+      "k": 27.0,
+      "min_blocks_needed": 11.0,
+      "observed_events": NaN,
+      "observed_rate_per_100h": NaN,
+      "poisson95_upper_per_100h": NaN
+    },
+    {
+      "level": "alarm",
+      "method": "max_evt_conformal",
+      "threshold": 0.07320967316627502,
+      "hours": 248.05,
+      "u": NaN,
+      "base_quantile": NaN,
+      "n_peaks": NaN,
+      "lambda_u_per_100h": NaN,
+      "xi": NaN,
+      "sigma": NaN,
+      "status": NaN,
+      "ks_pvalue": NaN,
+      "alpha_per_block": NaN,
+      "n_blocks": NaN,
+      "k": NaN,
+      "min_blocks_needed": NaN,
+      "observed_events": 1.0,
+      "observed_rate_per_100h": 0.40314452731304173,
+      "poisson95_upper_per_100h": 1.9124630189036793
+    }
+  ],
+  "note": "Calibrated on assumed-normal data with the final model; test period untouched.",
+  "judge_normal_median": -3.35,
+  "judge_normal_median_note": "median judge score on assumed-normal March 1-17 2024 (streaming replay); 0% point of the HMI proximity scale"
+}

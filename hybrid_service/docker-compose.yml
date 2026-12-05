@@ -1,0 +1,16 @@
+# Demo: SCADA simulator + diagnostics service.  docker compose up --build
+# HMI: http://localhost:8080   OPC UA results: opc.tcp://localhost:4841/hybrid-diagnostics/
+services:
+  scada-sim:
+    build: .
+    image: hybrid-diag:1.0
+    command: ["python", "simulator/scada_sim.py", "--unit", "ГПА-1=data/КС-2.csv.gz",
+              "--unit", "ГПА-2=data/норма_март_демо.csv.gz", "--speed", "0.2", "--loop"]
+    ports: ["4840:4840"]
+    healthcheck: {disable: true}
+  hybrid:
+    image: hybrid-diag:1.0
+    depends_on: [scada-sim]
+    restart: unless-stopped
+    ports: ["8080:8080", "4841:4841"]
+    volumes: ["./journal:/app/journal"]

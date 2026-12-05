@@ -1,0 +1,5 @@
+split,level,monitoring_hours,events,events_per_100h,bootstrap90_low,bootstrap90_high,poisson95_upper_per_100h,active_minutes,within_budget,status
+calibration,warning,188.8,0,0.0,0.0,0.0,1.586722602518003,0,True,ASSUMED_NORMAL
+calibration,alarm,165.2,0,0.0,0.0,0.0,1.8133972600205748,0,True,ASSUMED_NORMAL
+test,warning,180.93333333333334,0,0.0,0.0,0.0,1.655710541757916,0,True,ASSUMED_NORMAL
+test,alarm,158.31666666666666,0,0.0,0.0,0.0,1.8922406191519043,0,True,ASSUMED_NORMAL

@@ -1,0 +1,17 @@
+{
+  "python": "3.13.11",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0+cpu",
+    "openpyxl": "3.1.5",
+    "xlsxwriter": "3.3.4"
+  },
+  "device": "CPU",
+  "torch_threads": 1,
+  "effective_batch": 128,
+  "microbatch_remaining_network_fits": 16,
+  "fold0_microbatch": 128
+}

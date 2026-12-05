@@ -1,0 +1,43 @@
+{
+  "normal_path": "/home/runner/workspace/gtd_benchmark/vendor/обучение/data/Обучающая выборка.csv.gz",
+  "ks1_path": "/home/runner/workspace/gtd_benchmark/vendor/обучение/data/КС-1.csv.gz",
+  "ks2_path": "/home/runner/workspace/gtd_benchmark/vendor/обучение/data/КС-2.csv.gz",
+  "vendor_dir": "/home/runner/workspace/gtd_benchmark/vendor",
+  "output_dir": "/home/runner/workspace/hybrid_v5/outputs_v5_run_20261126",
+  "train_range": [
+    "2024-01-01",
+    "2025-01-01"
+  ],
+  "cal_range": [
+    "2024-03-01",
+    "2024-03-18"
+  ],
+  "test_range": [
+    "2024-03-18",
+    "2024-04-01"
+  ],
+  "exclude_train_month": 3,
+  "window_rows": 600,
+  "baseline_rows": 60,
+  "start_minute": 120,
+  "nn_min_window": 60,
+  "nn_max_window": 180,
+  "judge_window": 60,
+  "warning_local_hold": 10,
+  "judge_hold": 10,
+  "event_merge_minutes": 30,
+  "budgets_events_per_100h": {
+    "warning": 2.0,
+    "alarm": 1.0
+  },
+  "seed": 20261122,
+  "nn_epochs": 12,
+  "judge_epochs": 12,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "samples_per_case": 8,
+  "calibration_grid": 201,
+  "warning_grid": 41,
+  "bootstrap_repeats": 500,
+  "torch_threads": 1
+}

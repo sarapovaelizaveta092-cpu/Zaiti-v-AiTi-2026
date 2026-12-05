@@ -1,0 +1,60 @@
+# ======================= Hybrid diagnostics service =======================
+# Demo setup: SCADA simulator (simulator/scada_sim.py) on opc.tcp://localhost:4840
+# For a real plant change `source`, the node ids in `units[].tags`, and `mode`.
+
+mode: shadow          # shadow  = results to journal/HMI/OPC UA "Shadow" folder, no alarm tags
+                      # advisory = also publishes AlarmActive/AlarmText tags for the SCADA alarm list
+                      # The service NEVER writes to control loops in any mode.
+
+model:
+  dir: models/v5                # v5 or v6 output folder (weights + frozen_policy_v*.json)
+  backend: numpy                # numpy (no ML deps) | onnx (needs net.onnx/judge.onnx)
+  threads: 1
+  verify_sha256: true
+  use_streaming_thresholds: true   # models/<dir>/streaming_thresholds.json from tools/calibrate_streaming.py
+
+engine:
+  block_minutes: 360            # sliding virtual block, 188..600 (>=310 for onnx)
+  freeze_on_warning: true
+  unfreeze_after: 30
+  max_gap_minutes: 1
+  n2_min: 11000
+  t600_min: 30
+  frozen_sensor_minutes: 30
+
+source:
+  type: opcua                   # opcua | csv
+  endpoint: opc.tcp://scada-sim:4840/hybrid-sim/
+  username: null                # or a string; password from env HYBRID_OPCUA_PASSWORD
+  security: null                # null (demo) | "Basic256Sha256,SignAndEncrypt,certs/client.der,certs/client.pem"
+  time_source: tag              # tag   = one row per change of the unit's `dt` tag (replay/historian)
+                                # clock = sample every sample_seconds, 1-minute averages by wall clock
+  poll_seconds: 0.2
+  sample_seconds: 5
+  min_good_share: 0.5           # clock mode: minute is Bad if fewer good samples
+  reconnect_seconds: 5
+
+output:
+  opcua_server:
+    enabled: true
+    endpoint: opc.tcp://0.0.0.0:4841/hybrid-diagnostics/
+    namespace: urn:hybrid:diagnostics
+    security: null              # same format as source.security, for the output server
+  journal: journal/hybrid.sqlite
+  http:
+    enabled: true
+    host: 0.0.0.0                # container: published port only
+    port: 8080
+  stale_after_seconds: 180      # no new minute for this long -> state "no_data"
+
+units:
+  - name: ГПА-1
+    # node ids of the source tags. {unit} and {code} are substituted.
+    # The simulator publishes ns=2;s=<unit>.<code>. Real SCADA: list every code explicitly.
+    node_template: "ns=2;s={unit}.{code}"
+    dt_node: "ns=2;s={unit}.dt"
+    tags: {}                    # explicit overrides, e.g.  Fc2: "ns=3;s=GPA1.VIB.FC2.PV"
+  - name: ГПА-2
+    node_template: "ns=2;s={unit}.{code}"
+    dt_node: "ns=2;s={unit}.dt"
+    tags: {}

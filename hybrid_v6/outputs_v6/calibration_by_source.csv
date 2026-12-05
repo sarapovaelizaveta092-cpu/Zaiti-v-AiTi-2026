@@ -1,0 +1,17 @@
+group_by,group,level,blocks,events,hours,rate_per_100h,poisson95_upper_per_100h,note
+month,1,alarm,46,2,316.6333333333333,0.6316454363617223,1.9883546547653401,IN-SAMPLE for calibration pool
+month,1,warning_local,46,4,361.8666666666667,1.105379513633014,2.529528102423795,IN-SAMPLE for calibration pool
+month,2,alarm,23,0,158.31666666666666,0.0,1.8922406191519043,IN-SAMPLE for calibration pool
+month,2,warning_local,23,4,180.93333333333334,2.210759027266028,5.05905620484759,IN-SAMPLE for calibration pool
+month,3,alarm,24,0,165.2,0.0,1.8133972600205748,IN-SAMPLE for calibration pool
+month,3,warning_local,24,0,188.8,0.0,1.586722602518003,IN-SAMPLE for calibration pool
+month,4,alarm,32,4,220.26666666666668,1.8159806295399514,4.155653311124806,IN-SAMPLE for calibration pool
+month,4,warning_local,32,0,251.73333333333332,0.0,1.1900419518885021,IN-SAMPLE for calibration pool
+month,5,alarm,50,8,344.1666666666667,2.324455205811138,4.194087084318541,IN-SAMPLE for calibration pool
+month,5,warning_local,50,0,393.3333333333333,0.0,0.7616268492086414,IN-SAMPLE for calibration pool
+month,6,alarm,1,0,6.883333333333334,0.0,43.52153424049379,IN-SAMPLE for calibration pool
+month,6,warning_local,1,0,7.866666666666666,0.0,38.08134246043207,IN-SAMPLE for calibration pool
+source,march_final,alarm,24,0,165.2,0.0,1.8133972600205748,IN-SAMPLE for calibration pool
+source,march_final,warning_local,24,0,188.8,0.0,1.586722602518003,IN-SAMPLE for calibration pool
+source,oof_train,alarm,152,14,1046.2666666666667,1.3380909901873328,2.091864971919628,IN-SAMPLE for calibration pool
+source,oof_train,warning_local,152,8,1195.7333333333333,0.6690454950936664,1.2071796706508957,IN-SAMPLE for calibration pool

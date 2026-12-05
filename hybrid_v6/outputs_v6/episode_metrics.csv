@@ -1,0 +1,5 @@
+source,level,first,local_group,nn_group,lead_to_UNCONFIRMED_reference_min,active_minutes,ready_minutes,share_alarm_under_unseen_regime,share_rows_regime_outside_envelope,status
+КС-1,warning,2021-01-05 09:08:00,КВД передняя,КНД задняя,300.0,316,316,0.0,0.006711409395973154,NO_CONFIRMED_ONSET_LABEL_PREVIOUSLY_INSPECTED
+КС-1,alarm,2021-01-05 10:26:00,КВД передняя,КНД задняя,222.0,238,257,0.0,0.006711409395973154,NO_CONFIRMED_ONSET_LABEL_PREVIOUSLY_INSPECTED
+КС-2,warning,,,,,0,874,,0.018627450980392157,NO_CONFIRMED_ONSET_LABEL_PREVIOUSLY_INSPECTED
+КС-2,alarm,,,,,0,815,,0.018627450980392157,NO_CONFIRMED_ONSET_LABEL_PREVIOUSLY_INSPECTED

@@ -1,0 +1,5 @@
+# Optional. Code works without them and falls back to sklearn/scipy equivalents.
+mlflow>=2.10        # experiment tracking: mlflow ui --backend-store-uri outputs_v6/mlruns
+lightgbm>=4.0       # stronger gradient-boosting baseline (fallback: sklearn HistGradientBoosting)
+pyod>=1.1           # adds ECOD baseline
+evidently>=0.4      # HTML drift reports next to drift_v6 CSV tables

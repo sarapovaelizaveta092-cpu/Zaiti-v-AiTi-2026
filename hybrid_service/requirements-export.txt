@@ -1,0 +1,6 @@
+# Engineering PC only: ONNX export and streaming calibration (tools/)
+torch>=2.2
+onnx>=1.15
+onnxruntime>=1.17
+numpy
+scipy>=1.11           # tools/calibrate_streaming.py

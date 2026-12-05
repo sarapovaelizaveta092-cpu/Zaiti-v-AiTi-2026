@@ -1,0 +1,6 @@
+# Plant PC / container: no PyTorch, no CUDA.
+numpy>=1.26,<3
+pandas>=2.2,<4
+pyyaml>=6
+asyncua>=1.1          # OPC UA client + server
+onnxruntime>=1.17     # optional: only for model.backend = onnx

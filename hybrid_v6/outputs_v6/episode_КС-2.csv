@@ -1,0 +1,1021 @@
+dt,quality,local_score,judge_score,nn_score,nn_history_ratio,top_group_duration,nn_group_idx,local_group_idx,warning,alarm,warning_ready,alarm_ready,state,local_group,nn_group,regime_out_of_train_envelope,vibration_out_of_train_envelope,alarm_under_unseen_regime
+2022-01-16 06:00:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:01:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:02:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:03:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:04:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:05:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:06:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:07:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:08:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:09:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:10:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:11:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:12:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:13:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:14:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:15:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:16:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:17:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:18:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:19:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:20:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:21:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:22:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:23:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:24:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:25:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:26:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:27:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:28:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:29:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:30:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:31:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:32:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:33:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:34:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:35:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:36:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:37:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:38:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:39:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:40:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:41:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:42:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:43:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:44:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:45:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:46:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:47:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:48:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:49:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:50:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:51:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:52:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:53:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:54:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:55:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:56:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:57:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:58:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 06:59:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:00:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:01:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:02:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:03:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:04:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:05:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:06:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:07:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:08:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:09:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:10:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:11:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:12:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:13:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:14:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:15:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:16:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:17:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:18:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:19:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:20:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:21:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:22:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:23:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:24:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:25:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:26:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:27:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:28:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:29:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:30:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:31:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:32:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:33:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:34:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:35:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:36:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:37:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:38:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:39:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:40:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:41:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:42:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:43:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:44:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:45:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:46:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:47:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:48:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:49:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:50:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:51:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:52:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:53:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:54:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:55:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:56:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:57:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:58:00,ok,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,False,False,False
+2022-01-16 07:59:00,ok,,,-3.471055269241333,0.3333333333333333,1.0,0,2,False,False,False,False,unavailable,КВД передняя,КНД задняя,False,False,False
+2022-01-16 08:00:00,ok,,,-3.466031074523926,0.3388888888888889,2.0,0,2,False,False,False,False,unavailable,КВД передняя,КНД задняя,False,False,False
+2022-01-16 08:01:00,ok,,,-3.436974287033081,0.34444444444444444,3.0,0,2,False,False,False,False,unavailable,КВД передняя,КНД задняя,False,False,False
+2022-01-16 08:02:00,ok,,,-3.4251832962036133,0.35,4.0,0,2,False,False,False,False,unavailable,КВД передняя,КНД задняя,False,False,False
+2022-01-16 08:03:00,ok,,,-3.4018805027008057,0.35555555555555557,5.0,0,2,False,False,False,False,unavailable,КВД передняя,КНД задняя,False,False,False
+2022-01-16 08:04:00,ok,,,-3.352466106414795,0.3611111111111111,6.0,0,2,False,False,False,False,unavailable,КВД передняя,КНД задняя,False,False,False
+2022-01-16 08:05:00,ok,,,-3.303151845932007,0.36666666666666664,7.0,2,2,False,False,False,False,unavailable,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:06:00,ok,,,-3.2834830284118652,0.37222222222222223,8.0,2,2,False,False,False,False,unavailable,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:07:00,ok,,,-3.2703964710235596,0.37777777777777777,9.0,2,2,False,False,False,False,unavailable,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:08:00,ok,2.7505030092178737,,-3.260561943054199,0.38333333333333336,10.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:09:00,ok,2.7505030092178737,,-3.250763416290283,0.3888888888888889,11.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:10:00,ok,2.876235144648609,,-3.2298583984375,0.39444444444444443,12.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:11:00,ok,2.876235144648609,,-3.1959328651428223,0.4,13.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:12:00,ok,2.876235144648609,,-3.1438469886779785,0.40555555555555556,14.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:13:00,ok,2.876235144648609,,-3.0858347415924072,0.4111111111111111,15.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:14:00,ok,3.1380721572823016,,-3.028085231781006,0.4166666666666667,16.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:15:00,ok,3.3297630452072844,,-2.9699740409851074,0.4222222222222222,17.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:16:00,ok,3.4831157555472707,,-2.926807165145874,0.42777777777777776,18.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:17:00,ok,3.5276159375678886,,-2.8888158798217773,0.43333333333333335,19.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:18:00,ok,3.2059940668053075,,-2.8704681396484375,0.4388888888888889,20.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:19:00,ok,3.2059940668053075,,-2.861459255218506,0.4444444444444444,21.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:20:00,ok,3.2059940668053075,,-2.877892017364502,0.45,22.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:21:00,ok,3.2059940668053075,,-2.8770620822906494,0.45555555555555555,23.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:22:00,ok,3.2059940668053075,,-2.8926796913146973,0.46111111111111114,24.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:23:00,ok,3.2059940668053075,,-2.8732829093933105,0.4666666666666667,25.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:24:00,ok,3.2059940668053075,,-2.8264997005462646,0.4722222222222222,26.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:25:00,ok,3.2059940668053075,,-2.7519731521606445,0.4777777777777778,27.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:26:00,ok,3.2059940668053075,,-2.669064521789551,0.48333333333333334,28.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:27:00,ok,3.2059940668053075,,-2.5933260917663574,0.4888888888888889,29.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:28:00,ok,3.210129028439982,,-2.5041234493255615,0.49444444444444446,30.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:29:00,ok,3.043456204671335,,-2.4393179416656494,0.5,31.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:30:00,ok,2.926938122474749,,-2.3758296966552734,0.5055555555555555,32.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:31:00,ok,2.926938122474749,,-2.3296010494232178,0.5111111111111111,33.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:32:00,ok,2.926938122474749,,-2.3146731853485107,0.5166666666666667,34.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:33:00,ok,2.926938122474749,,-2.324089765548706,0.5222222222222223,35.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:34:00,ok,2.926938122474749,,-2.3677866458892822,0.5277777777777778,36.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:35:00,ok,2.926938122474749,,-2.413012742996216,0.5333333333333333,37.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:36:00,ok,2.926938122474749,,-2.4593873023986816,0.5388888888888889,38.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:37:00,ok,2.926938122474749,,-2.5128228664398193,0.5444444444444444,39.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:38:00,ok,2.926938122474749,,-2.5357508659362793,0.55,40.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:39:00,ok,2.926938122474749,,-2.5542798042297363,0.5555555555555556,41.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:40:00,ok,3.164262457747189,,-2.562842845916748,0.5611111111111111,42.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:41:00,ok,2.9818145961672022,,-2.570258617401123,0.5666666666666667,43.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:42:00,ok,2.4991732535173363,,-2.5895462036132812,0.5722222222222222,44.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:43:00,ok,2.4991732535173363,,-2.601496696472168,0.5777777777777777,45.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:44:00,ok,2.4991732535173363,,-2.5983097553253174,0.5833333333333334,46.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:45:00,ok,2.4991732535173363,,-2.5724143981933594,0.5888888888888889,47.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:46:00,ok,2.4991732535173363,,-2.528810977935791,0.5944444444444444,48.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:47:00,ok,2.4238059965257155,,-2.472991943359375,0.6,49.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:48:00,ok,1.9971083405263248,,-2.4133448600769043,0.6055555555555555,50.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:49:00,ok,1.6551168299887784,,-2.377983331680298,0.6111111111111112,51.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:50:00,ok,1.3881954232358635,,-2.3751063346862793,0.6166666666666667,52.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:51:00,ok,1.1552772758096082,,-2.4010653495788574,0.6222222222222222,53.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:52:00,ok,0.9660055167070382,,-2.458683967590332,0.6277777777777778,54.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:53:00,ok,0.7097498535678597,,-2.559750556945801,0.6333333333333333,55.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:54:00,ok,0.5040263010485609,,-2.670809507369995,0.6388888888888888,56.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:55:00,ok,0.5040263010485609,,-2.7846546173095703,0.6444444444444445,57.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:56:00,ok,0.5040263010485609,,-2.8970983028411865,0.65,58.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:57:00,ok,0.5040263010485609,,-3.0027401447296143,0.6555555555555556,59.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:58:00,ok,0.5040263010485609,,-3.0883028507232666,0.6611111111111111,60.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 08:59:00,ok,0.5040263010485609,,-3.1552021503448486,0.6666666666666666,61.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:00:00,ok,0.5040263010485609,,-3.1875948905944824,0.6722222222222223,62.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:01:00,ok,0.5040263010485609,,-3.194962501525879,0.6777777777777778,63.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:02:00,ok,0.5040263010485609,,-3.193161725997925,0.6833333333333333,64.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:03:00,ok,0.5040263010485609,,-3.171255588531494,0.6888888888888889,65.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:04:00,ok,0.7089012563196877,,-3.1519253253936768,0.6944444444444444,66.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:05:00,ok,0.8696511483333255,,-3.1049671173095703,0.7,67.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:06:00,ok,1.314688860216478,,-3.0410804748535156,0.7055555555555556,68.0,2,2,False,False,True,False,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:07:00,ok,1.7812141172038825,-2.354328155517578,-2.965066909790039,0.7111111111111111,69.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:08:00,ok,2.1746786369591318,-2.081608295440674,-2.895442008972168,0.7166666666666667,70.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:09:00,ok,2.4927445951000387,-1.91098153591156,-2.8436057567596436,0.7222222222222222,71.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:10:00,ok,2.7413447743089727,-1.7874157428741455,-2.7811989784240723,0.7277777777777777,72.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:11:00,ok,2.9822446897511394,-1.6734755039215088,-2.736240863800049,0.7333333333333333,73.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:12:00,ok,3.0872327615933255,-1.5753587484359741,-2.6785755157470703,0.7388888888888889,74.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:13:00,ok,3.172130588976546,-1.4959105253219604,-2.6753153800964355,0.7444444444444445,75.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:14:00,ok,3.4752086903527135,-1.4320285320281982,-2.6803531646728516,0.75,76.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:15:00,ok,3.0988870058116222,-1.3785908222198486,-2.719273805618286,0.7555555555555555,77.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:16:00,ok,2.797829658178749,-1.3278825283050537,-2.7611308097839355,0.7611111111111111,78.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:17:00,ok,2.1907142745671155,-1.2807031869888306,-2.8165197372436523,0.7666666666666667,79.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:18:00,ok,1.761061866006552,-1.2604972124099731,-2.849515914916992,0.7722222222222223,80.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:19:00,ok,1.361300040829358,-1.3834222555160522,-2.850679874420166,0.7777777777777778,81.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:20:00,ok,1.0991984294356252,-1.5951842069625854,-2.8451149463653564,0.7833333333333333,82.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:21:00,ok,1.0991984294356252,-1.6632072925567627,-2.837757110595703,0.7888888888888889,83.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:22:00,ok,1.0991984294356252,-1.6632072925567627,-2.830350399017334,0.7944444444444444,84.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:23:00,ok,1.0991984294356252,-1.6632072925567627,-2.813323497772217,0.8,85.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:24:00,ok,1.0991984294356252,-1.6632072925567627,-2.7884340286254883,0.8055555555555556,86.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:25:00,ok,1.0991984294356252,-1.6632072925567627,-2.759653091430664,0.8111111111111111,87.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:26:00,ok,1.0991984294356252,-1.6632072925567627,-2.709444522857666,0.8166666666666667,88.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:27:00,ok,1.0991984294356252,-1.6632072925567627,-2.675328016281128,0.8222222222222222,89.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:28:00,ok,1.0991984294356252,-1.6632072925567627,-2.6440329551696777,0.8277777777777777,90.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:29:00,ok,1.0991984294356252,-1.6632072925567627,-2.6282448768615723,0.8333333333333334,91.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:30:00,ok,1.5624616135630645,-1.6632072925567627,-2.6209540367126465,0.8388888888888889,92.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:31:00,ok,1.9816161288498435,-1.6335432529449463,-2.5936007499694824,0.8444444444444444,93.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:32:00,ok,2.269936528741945,-1.5789986848831177,-2.570758581161499,0.85,94.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:33:00,ok,2.0484538270415613,-1.5237582921981812,-2.5250601768493652,0.8555555555555555,95.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:34:00,ok,1.6257147570109407,-1.4649897813796997,-2.4982948303222656,0.8611111111111112,96.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:35:00,ok,1.287523500986444,-1.4076130390167236,-2.4869492053985596,0.8666666666666667,97.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:36:00,ok,1.287523500986444,-1.3455647230148315,-2.480196952819824,0.8722222222222222,98.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:37:00,ok,1.287523500986444,-1.2832682132720947,-2.5135278701782227,0.8777777777777778,99.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:38:00,ok,1.287523500986444,-1.2217050790786743,-2.561866521835327,0.8833333333333333,100.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:39:00,ok,1.287523500986444,-1.161483883857727,-2.630749225616455,0.8888888888888888,101.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:40:00,ok,1.287523500986444,-1.1061925888061523,-2.6913418769836426,0.8944444444444445,102.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:41:00,ok,1.287523500986444,-1.0550800561904907,-2.7382564544677734,0.9,103.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:42:00,ok,1.287523500986444,-1.0145728588104248,-2.757643938064575,0.9055555555555556,104.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:43:00,ok,1.287523500986444,-1.0054324865341187,-2.7624423503875732,0.9111111111111111,105.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:44:00,ok,1.287523500986444,-1.0054324865341187,-2.7594802379608154,0.9166666666666666,106.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:45:00,ok,1.3816551682566092,-0.9934788346290588,-2.7811660766601562,0.9222222222222223,107.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:46:00,ok,1.7651762254573358,-0.976420521736145,-2.811413526535034,0.9277777777777778,108.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:47:00,ok,2.3390558564669615,-0.9656486511230469,-2.8654909133911133,0.9333333333333333,109.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:48:00,ok,2.6397836036585183,-0.9656486511230469,-2.9304676055908203,0.9388888888888889,110.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:49:00,ok,2.4329655403406254,-0.9656486511230469,-2.9940602779388428,0.9444444444444444,111.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:50:00,ok,1.904621562787605,-0.9656486511230469,-3.056309700012207,0.95,112.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:51:00,ok,1.5110450860185543,-1.0229490995407104,-3.1142022609710693,0.9555555555555556,113.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:52:00,ok,1.1961839046033134,-1.184905767440796,-3.169851779937744,0.9611111111111111,114.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:53:00,ok,0.9442949594711206,-1.4216424226760864,-3.2114169597625732,0.9666666666666667,115.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:54:00,ok,0.7697249964207442,-1.653800368309021,-3.2450952529907227,0.9722222222222222,116.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:55:00,ok,0.7697249964207442,-1.797495722770691,-3.275053024291992,0.9777777777777777,117.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:56:00,ok,0.7697249964207442,-1.8550419807434082,-3.3044273853302,0.9833333333333333,118.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:57:00,ok,0.7697249964207442,-1.8565376996994019,-3.32926344871521,0.9888888888888889,119.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:58:00,ok,0.7697249964207442,-1.8565376996994019,-3.3538362979888916,0.9944444444444445,120.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 09:59:00,ok,0.7697249964207442,-1.8565376996994019,-3.3783183097839355,1.0,121.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:00:00,ok,0.7697249964207442,-1.8565376996994019,-3.3902933597564697,1.0,122.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:01:00,ok,0.7697249964207442,-1.8565376996994019,-3.3968822956085205,1.0,123.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:02:00,ok,0.7697249964207442,-1.8565376996994019,-3.388855457305908,1.0,124.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:03:00,ok,0.7697249964207442,-1.8565376996994019,-3.358915090560913,1.0,125.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:04:00,ok,0.994712139568352,-1.8565376996994019,-3.3205885887145996,1.0,126.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:05:00,ok,1.1747018540864382,-1.8565376996994019,-3.261902332305908,1.0,127.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:06:00,ok,1.3169400390117045,-1.8565376996994019,-3.199739933013916,1.0,128.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:07:00,ok,1.4307305869519176,-1.8236616849899292,-3.108438491821289,1.0,129.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:08:00,ok,1.5923048941434437,-1.7717251777648926,-2.9996337890625,1.0,130.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:09:00,ok,1.7214812228929581,-1.7140356302261353,-2.8716726303100586,1.0,131.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:10:00,ok,1.8247807273907164,-1.6587446928024292,-2.7390217781066895,1.0,132.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:11:00,ok,1.901600570612941,-1.5934621095657349,-2.6066792011260986,1.0,133.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:12:00,ok,1.901600570612941,-1.5285229682922363,-2.508286714553833,1.0,134.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:13:00,ok,1.901600570612941,-1.4735110998153687,-2.447406768798828,1.0,135.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:14:00,ok,2.010724705101878,-1.397559642791748,-2.4337961673736572,1.0,136.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:15:00,ok,2.6733881575965888,-1.3098360300064087,-2.4538869857788086,1.0,137.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:16:00,ok,2.948232916001806,-1.231645941734314,-2.5139527320861816,1.0,138.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:17:00,ok,2.7356792522740765,-1.1657660007476807,-2.5828185081481934,1.0,139.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:18:00,ok,2.565636321291893,-1.1139533519744873,-2.662719249725342,1.0,140.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:19:00,ok,2.4290101492699647,-1.0812374353408813,-2.72748064994812,1.0,141.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:20:00,ok,2.3197507701542754,-1.055720329284668,-2.7782318592071533,1.0,142.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:21:00,ok,2.2567915318038514,-1.0312097072601318,-2.830190420150757,1.0,143.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:22:00,ok,2.2567915318038514,-1.0080533027648926,-2.8500616550445557,1.0,144.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:23:00,ok,2.2567915318038514,-1.0440998077392578,-2.877856969833374,1.0,145.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:24:00,ok,2.2567915318038514,-1.0670607089996338,-2.8714962005615234,1.0,146.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:25:00,ok,2.2567915318038514,-1.084023118019104,-2.8564958572387695,1.0,147.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:26:00,ok,2.2567915318038514,-1.0890228748321533,-2.844301700592041,1.0,148.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:27:00,ok,2.2567915318038514,-1.0929853916168213,-2.8435888290405273,1.0,149.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:28:00,ok,2.2567915318038514,-1.0976028442382812,-2.849161386489868,1.0,150.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:29:00,ok,2.2567915318038514,-1.106775164604187,-2.8588528633117676,1.0,151.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:30:00,ok,2.2567915318038514,-1.106775164604187,-2.873929977416992,1.0,152.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:31:00,ok,2.273178694533222,-1.106775164604187,-2.8938300609588623,1.0,153.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:32:00,ok,2.2696553956443553,-1.106775164604187,-2.9005942344665527,1.0,154.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:33:00,ok,2.2696553956443553,-1.106775164604187,-2.898801803588867,1.0,155.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:34:00,ok,2.2696553956443553,-1.106775164604187,-2.8603646755218506,1.0,156.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:35:00,ok,2.2696553956443553,-1.106775164604187,-2.7953085899353027,1.0,157.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:36:00,ok,2.2696553956443553,-1.106775164604187,-2.714138984680176,1.0,158.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:37:00,ok,2.2696553956443553,-1.106775164604187,-2.6533260345458984,1.0,159.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:38:00,ok,2.2696553956443553,-1.106775164604187,-2.5850329399108887,1.0,160.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:39:00,ok,2.141620703302696,-1.1062313318252563,-2.549386978149414,1.0,161.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:40:00,ok,2.0041922042749167,-1.101630449295044,-2.534417152404785,1.0,162.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:41:00,ok,1.9258399400674366,-1.090652585029602,-2.5519211292266846,1.0,163.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:42:00,ok,1.865503542626838,-1.0697920322418213,-2.584136962890625,1.0,164.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:43:00,ok,1.8178262519105395,-1.042041540145874,-2.634222984313965,1.0,165.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:44:00,ok,1.7780164689182199,-1.0125534534454346,-2.6893210411071777,1.0,166.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:45:00,ok,1.7461686425243643,-0.9890046119689941,-2.768242359161377,1.0,167.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:46:00,ok,1.356047267821371,-1.0395545959472656,-2.835134506225586,1.0,168.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:47:00,ok,1.356047267821371,-1.0551401376724243,-2.902218818664551,1.0,169.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:48:00,ok,1.356047267821371,-1.0750327110290527,-2.9482004642486572,1.0,170.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:49:00,ok,1.356047267821371,-1.086071491241455,-2.976923704147339,1.0,171.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:50:00,ok,1.356047267821371,-1.095268726348877,-2.982631206512451,1.0,172.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:51:00,ok,1.356047267821371,-1.095268726348877,-2.966365098953247,1.0,173.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:52:00,ok,1.356047267821371,-1.095268726348877,-2.9324965476989746,1.0,174.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:53:00,ok,1.356047267821371,-1.095268726348877,-2.8789854049682617,1.0,175.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:54:00,ok,1.356047267821371,-1.095268726348877,-2.768890857696533,1.0,176.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:55:00,ok,1.356047267821371,-1.095268726348877,-2.6509628295898438,1.0,177.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:56:00,ok,1.7695986387915825,-1.095268726348877,-2.4977402687072754,1.0,178.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:57:00,ok,1.8173472213651727,-1.095268726348877,-2.366611957550049,1.0,179.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:58:00,ok,2.1320145658621024,-1.095268726348877,-2.261096477508545,1.0,180.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 10:59:00,ok,2.1320145658621024,-1.095268726348877,-2.182253837585449,1.0,181.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:00:00,ok,2.7050743798147856,-1.0875375270843506,-2.1317951679229736,1.0,182.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:01:00,ok,3.1635222309769326,-1.0668413639068604,-2.099652051925659,1.0,183.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:02:00,ok,3.465009009161675,-1.0219321250915527,-2.0931568145751953,1.0,184.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:03:00,ok,2.7839117141575405,-0.9781359434127808,-2.110311985015869,1.0,185.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:04:00,ok,2.2120926850988547,-0.9396911859512329,-2.1472859382629395,1.0,186.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:05:00,ok,1.754637461851906,-0.9016692638397217,-2.2152116298675537,1.0,187.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:06:00,ok,1.754637461851906,-0.8660122752189636,-2.292133331298828,1.0,188.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:07:00,ok,1.754637461851906,-0.8270077109336853,-2.3711471557617188,1.0,189.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:08:00,ok,1.754637461851906,-0.8026397824287415,-2.4578466415405273,1.0,190.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:09:00,ok,1.754637461851906,-0.856080949306488,-2.5447161197662354,1.0,191.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:10:00,ok,1.754637461851906,-0.9227038025856018,-2.6202492713928223,1.0,192.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:11:00,ok,1.5170856520009275,-1.016780972480774,-2.6678197383880615,1.0,193.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:12:00,ok,1.250441848067405,-1.140295386314392,-2.6937050819396973,1.0,194.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:13:00,ok,1.250441848067405,-1.2137444019317627,-2.7068214416503906,1.0,195.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:14:00,ok,1.250441848067405,-1.2137444019317627,-2.7252368927001953,1.0,196.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:15:00,ok,1.250441848067405,-1.2137444019317627,-2.7333884239196777,1.0,197.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:16:00,ok,1.250441848067405,-1.2137444019317627,-2.7507667541503906,1.0,198.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:17:00,ok,1.250441848067405,-1.2137444019317627,-2.775644063949585,1.0,199.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:18:00,ok,1.250441848067405,-1.2137444019317627,-2.79121994972229,1.0,200.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:19:00,ok,1.250441848067405,-1.2137444019317627,-2.8078224658966064,1.0,201.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:20:00,ok,1.250441848067405,-1.2137444019317627,-2.80698823928833,1.0,202.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:21:00,ok,1.250441848067405,-1.2137444019317627,-2.802149772644043,1.0,203.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:22:00,ok,1.4016842822385738,-1.2137444019317627,-2.788478136062622,1.0,204.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:23:00,ok,1.8326475396493067,-1.2090404033660889,-2.7465567588806152,1.0,205.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:24:00,ok,2.123727351423072,-1.1844451427459717,-2.6919050216674805,1.0,206.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:25:00,ok,2.3582175927595133,-1.1584664583206177,-2.6343042850494385,1.0,207.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:26:00,ok,2.545217958592484,-1.135637640953064,-2.5926315784454346,1.0,208.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:27:00,ok,2.9624728637440874,-1.0914922952651978,-2.5784952640533447,1.0,209.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:28:00,ok,3.159729716604661,-1.0466691255569458,-2.561030387878418,1.0,210.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:29:00,ok,3.159729716604661,-1.006134033203125,-2.5532448291778564,1.0,211.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:30:00,ok,3.159729716604661,-0.9850660562515259,-2.55247163772583,1.0,212.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:31:00,ok,3.481065021711059,-0.975895881652832,-2.5224056243896484,1.0,213.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:32:00,ok,3.5799391946759975,-0.9674935340881348,-2.475363254547119,1.0,214.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:33:00,ok,3.5799391946759975,-0.9455196857452393,-2.411489486694336,1.0,215.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:34:00,ok,3.5799391946759975,-0.9161954522132874,-2.3400158882141113,1.0,216.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:35:00,ok,3.390667358248751,-0.8853950500488281,-2.2627220153808594,1.0,217.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:36:00,ok,3.03278973840903,-0.860527515411377,-2.1870059967041016,1.0,218.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:37:00,ok,2.7464876425372537,-0.860527515411377,-2.1223549842834473,1.0,219.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 11:38:00,ok,2.7464876425372537,-0.860527515411377,-2.0851776599884033,1.0,220.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 11:39:00,ok,2.7464876425372537,-0.8666900992393494,-2.071950674057007,1.0,221.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 11:40:00,ok,2.7464876425372537,-0.8698548078536987,-2.098945140838623,1.0,222.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 11:41:00,ok,2.7464876425372537,-0.893667459487915,-2.164388418197632,1.0,223.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 11:42:00,ok,2.7464876425372537,-0.9312636256217957,-2.2536497116088867,1.0,224.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 11:43:00,ok,2.7464876425372537,-0.9680936336517334,-2.382960081100464,1.0,225.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 11:44:00,ok,2.7464876425372537,-1.0137485265731812,-2.519324541091919,1.0,226.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 11:45:00,ok,2.7464876425372537,-1.0219322443008423,-2.6615841388702393,1.0,227.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:46:00,ok,2.640457284795542,-1.0598206520080566,-2.7943825721740723,1.0,228.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:47:00,ok,2.4902413728583492,-1.1024048328399658,-2.890507459640503,1.0,229.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:48:00,ok,2.4902413728583492,-1.1288074254989624,-2.9286446571350098,1.0,230.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:49:00,ok,2.4902413728583492,-1.1288074254989624,-2.943472385406494,1.0,231.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:50:00,ok,2.4902413728583492,-1.1288074254989624,-2.9363620281219482,1.0,232.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:51:00,ok,2.4902413728583492,-1.1288074254989624,-2.904448986053467,1.0,233.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:52:00,ok,2.4902413728583492,-1.1288074254989624,-2.8032829761505127,1.0,234.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:53:00,ok,2.4902413728583492,-1.1288074254989624,-2.6821558475494385,1.0,235.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:54:00,ok,2.366785307688346,-1.1288074254989624,-2.5500383377075195,1.0,236.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:55:00,ok,2.366785307688346,-1.1288074254989624,-2.4333574771881104,1.0,237.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:56:00,ok,2.366785307688346,-1.1288074254989624,-2.3273611068725586,1.0,238.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:57:00,ok,2.366785307688346,-1.1288074254989624,-2.2608017921447754,1.0,239.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:58:00,ok,1.9386062832386566,-1.1231894493103027,-2.2132275104522705,1.0,240.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 11:59:00,ok,1.5031593447082694,-1.0985383987426758,-2.242685079574585,1.0,241.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:00:00,ok,1.1833086719211434,-1.0657483339309692,-2.287858486175537,1.0,242.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:01:00,ok,0.927469692193296,-1.0217852592468262,-2.362640142440796,1.0,243.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:02:00,ok,0.7497397014663959,-1.1504064798355103,-2.4518356323242188,1.0,244.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:03:00,ok,0.7497397014663959,-1.2529900074005127,-2.5679330825805664,1.0,245.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:04:00,ok,0.7497397014663959,-1.448185682296753,-2.6883506774902344,1.0,246.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:05:00,ok,0.6203840471645895,-1.7480639219284058,-2.8189141750335693,1.0,247.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:06:00,ok,0.4777218196242342,-2.0472412109375,-2.913369655609131,1.0,248.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:07:00,ok,0.4777218196242342,-2.0599730014801025,-2.9761831760406494,1.0,249.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:08:00,ok,0.4777218196242342,-2.1349034309387207,-3.02703857421875,1.0,250.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:09:00,ok,0.4777218196242342,-2.1349034309387207,-3.081350803375244,1.0,251.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:10:00,ok,0.4777218196242342,-2.1349034309387207,-3.149522304534912,1.0,252.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:11:00,ok,0.4777218196242342,-2.1349034309387207,-3.220989227294922,1.0,253.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:12:00,ok,0.4777218196242342,-2.1349034309387207,-3.2868378162384033,1.0,254.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:13:00,ok,0.4777218196242342,-2.1349034309387207,-3.3368208408355713,1.0,255.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:14:00,ok,0.4777218196242342,-2.1349034309387207,-3.3770856857299805,1.0,256.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:15:00,ok,0.4777218196242342,-2.1349034309387207,-3.4089696407318115,1.0,257.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:16:00,ok,0.5640027028364497,-2.1349034309387207,-3.4296345710754395,1.0,258.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:17:00,ok,0.5640027028364497,-2.1349034309387207,-3.442902088165283,1.0,259.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:18:00,ok,0.7972182992477781,-2.107651710510254,-3.451958179473877,1.0,260.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:19:00,ok,0.9264374369272925,-2.0512475967407227,-3.459484338760376,1.0,261.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:20:00,ok,1.0614448405875008,-1.9851115942001343,-3.46547794342041,1.0,262.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:21:00,ok,1.1694507635156675,-1.9218860864639282,-3.4713449478149414,1.0,263.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:22:00,ok,1.3387437663045612,-1.7803083658218384,-3.4780430793762207,1.0,264.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:23:00,ok,1.3387437663045612,-1.6411728858947754,-3.4787769317626953,1.0,265.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:24:00,ok,1.3387437663045612,-1.5463230609893799,-3.477602958679199,1.0,266.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:25:00,ok,1.3387437663045612,-1.4798009395599365,-3.462161064147949,1.0,267.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:26:00,ok,1.3387437663045612,-1.4751485586166382,-3.4435858726501465,1.0,268.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:27:00,ok,1.3387437663045612,-1.4751485586166382,-3.4160337448120117,1.0,269.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:28:00,ok,1.4972042142749098,-1.4489222764968872,-3.389256715774536,1.0,270.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:29:00,ok,1.8831381370846976,-1.3837913274765015,-3.3815417289733887,1.0,271.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:30:00,ok,1.5542984064000644,-1.3255740404129028,-3.3706717491149902,1.0,272.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:31:00,ok,1.1730321236812686,-1.483911395072937,-3.375913381576538,1.0,273.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:32:00,ok,1.1730321236812686,-1.5415842533111572,-3.3720145225524902,1.0,274.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:33:00,ok,1.1730321236812686,-1.5424201488494873,-3.3724184036254883,1.0,275.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:34:00,ok,1.1730321236812686,-1.5424201488494873,-3.375208616256714,1.0,276.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:35:00,ok,1.1730321236812686,-1.5424201488494873,-3.3744630813598633,1.0,277.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:36:00,ok,1.1730321236812686,-1.5424201488494873,-3.3879048824310303,1.0,278.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:37:00,ok,1.1730321236812686,-1.5424201488494873,-3.3985979557037354,1.0,279.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:38:00,ok,1.032967707081506,-1.5939828157424927,-3.425128936767578,1.0,280.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:39:00,ok,1.032967707081506,-1.700014591217041,-3.4487192630767822,1.0,281.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:40:00,ok,1.032967707081506,-1.822391390800476,-3.4747061729431152,1.0,282.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 12:41:00,ok,1.032967707081506,-1.878797173500061,-3.497169256210327,1.0,283.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 12:42:00,ok,1.032967707081506,-1.8979339599609375,-3.5138168334960938,1.0,284.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 12:43:00,ok,1.032967707081506,-1.8979339599609375,-3.522637367248535,1.0,285.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 12:44:00,ok,1.032967707081506,-1.8979339599609375,-3.5248074531555176,1.0,286.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 12:45:00,ok,1.032967707081506,-1.8979339599609375,-3.5125694274902344,1.0,287.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 12:46:00,ok,1.032967707081506,-1.8979339599609375,-3.4909892082214355,1.0,288.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 12:47:00,ok,1.032967707081506,-1.8979339599609375,-3.469050407409668,1.0,289.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 12:48:00,ok,1.1173138162114054,-1.8979339599609375,-3.4359920024871826,1.0,290.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 12:49:00,ok,1.2718708681244841,-1.8979339599609375,-3.410252094268799,1.0,291.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 12:50:00,ok,1.4200063330989279,-1.8979339599609375,-3.3947911262512207,1.0,292.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 12:51:00,ok,1.5385147050784829,-1.8979339599609375,-3.383209705352783,1.0,293.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 12:52:00,ok,1.9414955675448682,-1.8351271152496338,-3.379034996032715,1.0,294.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 12:53:00,ok,1.9444700948949736,-1.7267563343048096,-3.358963966369629,1.0,295.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 12:54:00,ok,1.9444700948949736,-1.6277638673782349,-3.358163356781006,1.0,296.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 12:55:00,ok,1.9444700948949736,-1.5431838035583496,-3.351097345352173,1.0,297.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 12:56:00,ok,1.9444700948949736,-1.483771562576294,-3.356483221054077,1.0,298.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 12:57:00,ok,1.9444700948949736,-1.4557310342788696,-3.3493294715881348,1.0,299.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:58:00,ok,1.9444700948949736,-1.4429749250411987,-3.352908134460449,1.0,300.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 12:59:00,ok,1.9444700948949736,-1.4429749250411987,-3.350756883621216,1.0,301.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:00:00,ok,2.02809192474245,-1.4135292768478394,-3.348327398300171,1.0,302.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:01:00,ok,2.002574521141048,-1.375817894935608,-3.3248913288116455,1.0,303.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:02:00,ok,1.9552194052045486,-1.3277863264083862,-3.299884557723999,1.0,304.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:03:00,ok,1.8882366071819838,-1.2973601818084717,-3.254685401916504,1.0,305.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:04:00,ok,1.469415427939842,-1.2956990003585815,-3.213965892791748,1.0,306.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:05:00,ok,1.469415427939842,-1.2956990003585815,-3.1727614402770996,1.0,307.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:06:00,ok,1.469415427939842,-1.2679105997085571,-3.1277904510498047,1.0,308.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:07:00,ok,1.469415427939842,-1.2679105997085571,-3.1012911796569824,1.0,309.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:08:00,ok,1.469415427939842,-1.2679105997085571,-3.077629566192627,1.0,310.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:09:00,ok,1.469415427939842,-1.2679105997085571,-3.082071304321289,1.0,311.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:10:00,ok,1.469415427939842,-1.2679105997085571,-3.0796098709106445,1.0,312.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:11:00,ok,1.469415427939842,-1.2679105997085571,-3.028489351272583,1.0,313.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:12:00,ok,1.469415427939842,-1.2679105997085571,-2.9529242515563965,1.0,314.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:13:00,ok,1.469415427939842,-1.2679105997085571,-2.847993850708008,1.0,315.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:14:00,ok,1.8095627354440167,-1.2312883138656616,-2.7415013313293457,1.0,316.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:15:00,ok,2.348743366696401,-1.1886842250823975,-2.6485652923583984,1.0,317.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:16:00,ok,2.8628773711264945,-1.1591131687164307,-2.5765607357025146,1.0,318.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:17:00,ok,3.0648329728546075,-1.1364637613296509,-2.5171637535095215,1.0,319.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:18:00,ok,2.9437414176289396,-1.116114616394043,-2.4722676277160645,1.0,320.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:19:00,ok,2.7825986302415218,-1.096191644668579,-2.4293603897094727,1.0,321.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:20:00,ok,2.6536844003315876,-1.0564558506011963,-2.3960132598876953,1.0,322.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:21:00,ok,2.5549650404253006,-1.026123285293579,-2.3677563667297363,1.0,323.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:22:00,ok,2.475989552500271,-0.9980906844139099,-2.3637888431549072,1.0,324.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:23:00,ok,2.0211965578892674,-0.9724371433258057,-2.3596091270446777,1.0,325.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:24:00,ok,1.6339484619395828,-0.9446681141853333,-2.380011558532715,1.0,326.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:25:00,ok,1.3241499851798353,-1.0321600437164307,-2.418855905532837,1.0,327.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:26:00,ok,1.0796471046105975,-1.3247888088226318,-2.462667465209961,1.0,328.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:27:00,ok,1.0796471046105975,-1.5863949060440063,-2.5241215229034424,1.0,329.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:28:00,ok,1.0796471046105975,-1.7546442747116089,-2.5835318565368652,1.0,330.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:29:00,ok,1.0796471046105975,-1.8068262338638306,-2.6378555297851562,1.0,331.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:30:00,ok,1.0796471046105975,-1.8068262338638306,-2.672720432281494,1.0,332.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:31:00,ok,1.0796471046105975,-1.8068262338638306,-2.6723721027374268,1.0,333.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:32:00,ok,1.0796471046105975,-1.8068262338638306,-2.6741533279418945,1.0,334.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:33:00,ok,1.0796471046105975,-1.8068262338638306,-2.6338868141174316,1.0,335.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:34:00,ok,1.0796471046105975,-1.8068262338638306,-2.609797239303589,1.0,336.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:35:00,ok,1.0796471046105975,-1.8068262338638306,-2.585009813308716,1.0,337.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:36:00,ok,1.1254997658833785,-1.8068262338638306,-2.586277484893799,1.0,338.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:37:00,ok,1.1254997658833785,-1.8068262338638306,-2.562256336212158,1.0,339.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:38:00,ok,1.1254997658833785,-1.8068262338638306,-2.57717227935791,1.0,340.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 13:39:00,ok,1.1254997658833785,-1.781410813331604,-2.5926127433776855,1.0,341.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 13:40:00,ok,1.1254997658833785,-1.764471173286438,-2.6280019283294678,1.0,342.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 13:41:00,ok,1.1254997658833785,-1.764471173286438,-2.647162914276123,1.0,343.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 13:42:00,ok,1.1254997658833785,-1.764471173286438,-2.675863265991211,1.0,344.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:43:00,ok,1.1254997658833785,-1.764471173286438,-2.7114813327789307,1.0,345.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:44:00,ok,1.617525252000961,-1.6604206562042236,-2.750229835510254,1.0,346.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:45:00,ok,2.0322209857724545,-1.5187619924545288,-2.8084864616394043,1.0,347.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:46:00,ok,2.147509398290395,-1.404761791229248,-2.8591132164001465,1.0,348.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:47:00,ok,2.147509398290395,-1.3757027387619019,-2.924166679382324,1.0,349.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:48:00,ok,2.147509398290395,-1.3309965133666992,-2.968428134918213,1.0,350.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:49:00,ok,2.147509398290395,-1.2847057580947876,-3.0134403705596924,1.0,351.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:50:00,ok,2.147509398290395,-1.244038701057434,-3.0497336387634277,1.0,352.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:51:00,ok,2.441041659827671,-1.1478197574615479,-3.076915979385376,1.0,353.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:52:00,ok,2.0150325491224184,-1.105433702468872,-3.1001405715942383,1.0,354.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:53:00,ok,2.0150325491224184,-1.1070749759674072,-3.1300148963928223,1.0,355.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:54:00,ok,2.0150325491224184,-1.1100938320159912,-3.1412417888641357,1.0,356.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:55:00,ok,2.0150325491224184,-1.1100938320159912,-3.1429598331451416,1.0,357.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:56:00,ok,2.0150325491224184,-1.1100938320159912,-3.139867067337036,1.0,358.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:57:00,ok,2.0150325491224184,-1.1100938320159912,-3.1398820877075195,1.0,359.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:58:00,ok,2.0150325491224184,-1.1100938320159912,-3.1360061168670654,1.0,360.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 13:59:00,ok,2.0150325491224184,-1.1100938320159912,-3.1062421798706055,1.0,361.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:00:00,ok,2.0150325491224184,-1.1100938320159912,-3.074115753173828,1.0,362.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:01:00,ok,2.0150325491224184,-1.1100938320159912,-3.0096073150634766,1.0,363.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:02:00,ok,2.277906359582759,-1.1100938320159912,-2.932173252105713,1.0,364.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:03:00,ok,2.515696869740738,-1.1100938320159912,-2.820627212524414,1.0,365.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:04:00,ok,2.706963842548367,-1.1063919067382812,-2.681405544281006,1.0,366.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:05:00,ok,2.7723469874509843,-1.09676194190979,-2.538530111312866,1.0,367.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:06:00,ok,2.824653503373078,-1.09676194190979,-2.408313751220703,1.0,368.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:07:00,ok,3.131976667944223,-1.09676194190979,-2.2874791622161865,1.0,369.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:08:00,ok,3.221801142224888,-1.0948309898376465,-2.193880081176758,1.0,370.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:09:00,ok,3.221801142224888,-1.0883123874664307,-2.1476526260375977,1.0,371.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:10:00,ok,3.221801142224888,-1.072405457496643,-2.1161506175994873,1.0,372.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:11:00,ok,3.4168770486086912,-1.0546529293060303,-2.110670804977417,1.0,373.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:12:00,ok,3.0907430929700035,-1.0320683717727661,-2.105727195739746,1.0,374.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:13:00,ok,3.0907430929700035,-0.9995033740997314,-2.137596845626831,1.0,375.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:14:00,ok,3.0907430929700035,-0.9628962278366089,-2.161440372467041,1.0,376.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:15:00,ok,2.514231290682236,-0.9113422632217407,-2.209238290786743,1.0,377.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:16:00,ok,2.422317280783661,-0.8568300008773804,-2.274941921234131,1.0,378.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:17:00,ok,2.2984311795485413,-0.8142701983451843,-2.3607492446899414,1.0,379.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:18:00,ok,2.1385058635005603,-0.8517804741859436,-2.445298194885254,1.0,380.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:19:00,ok,1.975875014011973,-0.9449023604393005,-2.534127712249756,1.0,381.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:20:00,ok,1.8457703344211034,-1.0514020919799805,-2.617072105407715,1.0,382.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:21:00,ok,1.7417281492502612,-1.1820285320281982,-2.690653085708618,1.0,383.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:22:00,ok,1.6584944011135871,-1.2918338775634766,-2.7506396770477295,1.0,384.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:23:00,ok,1.6584944011135871,-1.3498505353927612,-2.805879592895508,1.0,385.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:24:00,ok,1.6584944011135871,-1.3833750486373901,-2.859790802001953,1.0,386.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:25:00,ok,1.6584944011135871,-1.3950504064559937,-2.9185495376586914,1.0,387.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:26:00,ok,1.6584944011135871,-1.3950504064559937,-2.959085464477539,1.0,388.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:27:00,ok,1.6584944011135871,-1.3950504064559937,-3.002124309539795,1.0,389.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:28:00,ok,1.6584944011135871,-1.3950504064559937,-3.028984785079956,1.0,390.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:29:00,ok,1.6584944011135871,-1.3950504064559937,-3.055126667022705,1.0,391.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:30:00,ok,1.6584944011135871,-1.3950504064559937,-3.082777500152588,1.0,392.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:31:00,ok,1.6584944011135871,-1.3950504064559937,-3.1108896732330322,1.0,393.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:32:00,ok,1.68561928912328,-1.3950504064559937,-3.1478710174560547,1.0,394.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:33:00,ok,1.707319199531034,-1.3950504064559937,-3.1820380687713623,1.0,395.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:34:00,ok,1.7246375693553835,-1.3950504064559937,-3.2171859741210938,1.0,396.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:35:00,ok,1.8139774262550685,-1.3867132663726807,-3.2354724407196045,1.0,397.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:36:00,ok,1.8695522949605305,-1.3596539497375488,-3.250074863433838,1.0,398.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:37:00,ok,1.8494201944411381,-1.3329524993896484,-3.258444309234619,1.0,399.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:38:00,ok,1.8355742916810862,-1.323720932006836,-3.2643234729766846,1.0,400.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:39:00,ok,1.8355742916810862,-1.2912276983261108,-3.262315273284912,1.0,401.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:40:00,ok,1.8355742916810862,-1.2664997577667236,-3.2591910362243652,1.0,402.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:41:00,ok,1.8355742916810862,-1.2506036758422852,-3.2509524822235107,1.0,403.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:42:00,ok,1.8355742916810862,-1.2396823167800903,-3.252102851867676,1.0,404.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:43:00,ok,1.8355742916810862,-1.2396823167800903,-3.2586629390716553,1.0,405.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:44:00,ok,1.8285825430103517,-1.2374811172485352,-3.2787973880767822,1.0,406.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:45:00,ok,1.8285825430103517,-1.2330100536346436,-3.297391176223755,1.0,407.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:46:00,ok,1.8285825430103517,-1.2280995845794678,-3.3306877613067627,1.0,408.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:47:00,ok,1.8285825430103517,-1.2280995845794678,-3.3541243076324463,1.0,409.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:48:00,ok,1.8285825430103517,-1.2280995845794678,-3.381678819656372,1.0,410.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:49:00,ok,1.8285825430103517,-1.2280995845794678,-3.404324531555176,1.0,411.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:50:00,ok,1.5321044040763832,-1.3041982650756836,-3.4260356426239014,1.0,412.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:51:00,ok,1.1905136023549059,-1.4873578548431396,-3.442983627319336,1.0,413.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:52:00,ok,1.1905136023549059,-1.5869088172912598,-3.462843894958496,1.0,414.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:53:00,ok,1.1905136023549059,-1.6466196775436401,-3.4736015796661377,1.0,415.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:54:00,ok,1.1905136023549059,-1.657505989074707,-3.4910855293273926,1.0,416.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:55:00,ok,1.1905136023549059,-1.657505989074707,-3.5048270225524902,1.0,417.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:56:00,ok,1.1905136023549059,-1.657505989074707,-3.5313053131103516,1.0,418.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:57:00,ok,1.1905136023549059,-1.657505989074707,-3.5514273643493652,1.0,419.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:58:00,ok,1.1905136023549059,-1.657505989074707,-3.568152904510498,1.0,420.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 14:59:00,ok,1.1905136023549059,-1.657505989074707,-3.582932710647583,1.0,421.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:00:00,ok,1.1905136023549059,-1.657505989074707,-3.5938544273376465,1.0,422.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:01:00,ok,1.2818840745656328,-1.657505989074707,-3.601015090942383,1.0,423.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:02:00,ok,1.3566484027534949,-1.657505989074707,-3.6059563159942627,1.0,424.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:03:00,ok,1.4147919148845038,-1.657505989074707,-3.604775905609131,1.0,425.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:04:00,ok,1.4629746750085915,-1.6495624780654907,-3.606090784072876,1.0,426.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:05:00,ok,1.501606519377784,-1.6347695589065552,-3.604470729827881,1.0,427.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:06:00,ok,1.5885518932018816,-1.607224702835083,-3.6027653217315674,1.0,428.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:07:00,ok,1.6581081922611591,-1.574557900428772,-3.5993800163269043,1.0,429.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:08:00,ok,1.659466919869042,-1.5500973463058472,-3.5969860553741455,1.0,430.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:09:00,ok,1.660553901955348,-1.5431225299835205,-3.5925562381744385,1.0,431.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:10:00,ok,1.9680568968596306,-1.5115898847579956,-3.58748459815979,1.0,432.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:11:00,ok,1.9892692585853182,-1.4650920629501343,-3.5866050720214844,1.0,433.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:12:00,ok,1.9892692585853182,-1.4222899675369263,-3.591350793838501,1.0,434.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:13:00,ok,1.9892692585853182,-1.3828237056732178,-3.5996952056884766,1.0,435.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:14:00,ok,1.9892692585853182,-1.33607017993927,-3.6086015701293945,1.0,436.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:15:00,ok,1.9892692585853182,-1.297751545906067,-3.6142237186431885,1.0,437.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:16:00,ok,1.9892692585853182,-1.2884976863861084,-3.611295223236084,1.0,438.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:17:00,ok,1.9892692585853182,-1.2884976863861084,-3.5998892784118652,1.0,439.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:18:00,ok,1.9892692585853182,-1.2884976863861084,-3.5777359008789062,1.0,440.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:19:00,ok,1.9892692585853182,-1.2884976863861084,-3.550590753555298,1.0,441.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:20:00,ok,2.0236186868089545,-1.2859623432159424,-3.52174711227417,1.0,442.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:21:00,ok,2.051225424159641,-1.2826600074768066,-3.499887466430664,1.0,443.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:22:00,ok,2.1527413053150326,-1.269126296043396,-3.4932847023010254,1.0,444.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:23:00,ok,2.1527413053150326,-1.2440717220306396,-3.4952585697174072,1.0,445.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:24:00,ok,2.1527413053150326,-1.2397847175598145,-3.5038115978240967,1.0,446.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:25:00,ok,2.1527413053150326,-1.2397847175598145,-3.5048413276672363,1.0,447.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:26:00,ok,2.1527413053150326,-1.2397847175598145,-3.508087158203125,1.0,448.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:27:00,ok,2.1527413053150326,-1.2397847175598145,-3.4946908950805664,1.0,449.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:28:00,ok,2.1527413053150326,-1.2397847175598145,-3.477768659591675,1.0,450.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:29:00,ok,2.1527413053150326,-1.2397847175598145,-3.4473297595977783,1.0,451.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:30:00,ok,2.1527413053150326,-1.2397847175598145,-3.426494836807251,1.0,452.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:31:00,ok,2.1527413053150326,-1.2385084629058838,-3.397562026977539,1.0,453.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:32:00,ok,2.438670541712799,-1.222567081451416,-3.374270439147949,1.0,454.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:33:00,ok,2.6673308138273057,-1.196405053138733,-3.3383352756500244,1.0,455.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:34:00,ok,2.8719677621343735,-1.171494483947754,-3.295199155807495,1.0,456.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:35:00,ok,3.0372205956937472,-1.1542667150497437,-3.2135868072509766,1.0,457.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:36:00,ok,3.169422862541246,-1.1383122205734253,-3.110200881958008,1.0,458.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:37:00,ok,3.273345453060119,-1.1303008794784546,-2.99727725982666,1.0,459.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:38:00,ok,3.3581514758944992,-1.1233357191085815,-2.905541181564331,1.0,460.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:39:00,ok,3.5134275819375427,-1.1180753707885742,-2.8236637115478516,1.0,461.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:40:00,ok,3.5134275819375427,-1.1107895374298096,-2.766554832458496,1.0,462.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:41:00,ok,3.5134275819375427,-1.1013623476028442,-2.722385883331299,1.0,463.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:42:00,ok,3.5134275819375427,-1.0887019634246826,-2.692805290222168,1.0,464.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:43:00,ok,3.5134275819375427,-1.0665733814239502,-2.687371253967285,1.0,465.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:44:00,ok,3.5134275819375427,-1.0411676168441772,-2.7047975063323975,1.0,466.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:45:00,ok,3.5134275819375427,-1.0142481327056885,-2.733090877532959,1.0,467.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:46:00,ok,3.5134275819375427,-0.9914201498031616,-2.771711826324463,1.0,468.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:47:00,ok,3.5134275819375427,-0.9746890068054199,-2.8003909587860107,1.0,469.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:48:00,ok,3.5134275819375427,-0.9497805237770081,-2.8147566318511963,1.0,470.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:49:00,ok,3.5429578348225936,-0.9323639273643494,-2.811138391494751,1.0,471.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:50:00,ok,3.1892917608337306,-0.9142585396766663,-2.7958874702453613,1.0,472.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:51:00,ok,2.9064004601444937,-0.9138877391815186,-2.7861759662628174,1.0,473.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:52:00,ok,2.650947155817886,-0.9170534610748291,-2.776566982269287,1.0,474.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:53:00,ok,2.379711553455473,-0.9276571273803711,-2.7796645164489746,1.0,475.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:54:00,ok,2.379711553455473,-0.9447329640388489,-2.8021507263183594,1.0,476.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:55:00,ok,2.379711553455473,-0.9690501689910889,-2.8427605628967285,1.0,477.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:56:00,ok,2.379711553455473,-0.9967851638793945,-2.8864314556121826,1.0,478.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:57:00,ok,2.379711553455473,-1.0182561874389648,-2.92989444732666,1.0,479.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:58:00,ok,2.379711553455473,-1.0360615253448486,-2.9678807258605957,1.0,480.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 15:59:00,ok,2.379711553455473,-1.053612470626831,-2.9992408752441406,1.0,481.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:00:00,ok,2.379711553455473,-1.0692051649093628,-3.0131630897521973,1.0,482.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:01:00,ok,2.379711553455473,-1.083536982536316,-3.0161595344543457,1.0,483.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:02:00,ok,2.379711553455473,-1.0887296199798584,-2.9974288940429688,1.0,484.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:03:00,ok,2.539015071806138,-1.0887296199798584,-2.9497153759002686,1.0,485.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:04:00,ok,2.66645788648667,-1.0887296199798584,-2.904343366622925,1.0,486.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:05:00,ok,2.770080088650376,-1.0887296199798584,-2.8529648780822754,1.0,487.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:06:00,ok,2.852977850381341,-1.0887296199798584,-2.807816982269287,1.0,488.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:07:00,ok,2.5698758869794203,-1.0887296199798584,-2.7803289890289307,1.0,489.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:08:00,ok,2.323930387850729,-1.0887296199798584,-2.7720704078674316,1.0,490.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:09:00,ok,2.323930387850729,-1.0887296199798584,-2.7724595069885254,1.0,491.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:10:00,ok,2.323930387850729,-1.0887296199798584,-2.771676778793335,1.0,492.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:11:00,ok,2.323930387850729,-1.0887296199798584,-2.768444061279297,1.0,493.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:12:00,ok,2.323930387850729,-1.0770750045776367,-2.764526605606079,1.0,494.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:13:00,ok,2.323930387850729,-1.049804449081421,-2.7646613121032715,1.0,495.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:14:00,ok,2.323930387850729,-1.0191913843154907,-2.782088279724121,1.0,496.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:15:00,ok,2.323930387850729,-0.9794044494628906,-2.8157236576080322,1.0,497.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:16:00,ok,2.323930387850729,-0.9417982697486877,-2.875016450881958,1.0,498.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:17:00,ok,2.323930387850729,-0.9346718192100525,-2.929870128631592,1.0,499.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:18:00,ok,2.4683707996614395,-0.9617043137550354,-3.005005359649658,1.0,500.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:19:00,ok,2.557631260657524,-0.999851644039154,-3.0671279430389404,1.0,501.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:20:00,ok,2.4344918183222166,-1.0370824337005615,-3.111884593963623,1.0,502.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:21:00,ok,2.4344918183222166,-1.0526642799377441,-3.141852378845215,1.0,503.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:22:00,ok,2.4344918183222166,-1.0536537170410156,-3.15779972076416,1.0,504.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:23:00,ok,2.4344918183222166,-1.0536537170410156,-3.1647591590881348,1.0,505.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:24:00,ok,2.4344918183222166,-1.0536537170410156,-3.164884567260742,1.0,506.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:25:00,ok,2.4344918183222166,-1.0536537170410156,-3.1485776901245117,1.0,507.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:26:00,ok,2.4344918183222166,-1.0536537170410156,-3.108025550842285,1.0,508.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:27:00,ok,2.4344918183222166,-1.0536537170410156,-3.037703275680542,1.0,509.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:28:00,ok,2.4344918183222166,-1.0536537170410156,-2.954580783843994,1.0,510.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:29:00,ok,2.4344918183222166,-1.0536537170410156,-2.8733859062194824,1.0,511.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:30:00,ok,2.671116861477853,-1.0536537170410156,-2.7879722118377686,1.0,512.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:31:00,ok,2.389479450379103,-1.0536537170410156,-2.742034435272217,1.0,513.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:32:00,ok,1.9333218683996596,-1.0460591316223145,-2.713881254196167,1.0,514.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:33:00,ok,1.5690291885541385,-1.0444153547286987,-2.7235260009765625,1.0,515.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:34:00,ok,1.304344645777165,-1.0970498323440552,-2.737529993057251,1.0,516.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:35:00,ok,1.304344645777165,-1.0970498323440552,-2.7884984016418457,1.0,517.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:36:00,ok,1.304344645777165,-1.0970498323440552,-2.8264448642730713,1.0,518.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:37:00,ok,1.304344645777165,-1.0970498323440552,-2.872343063354492,1.0,519.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:38:00,ok,1.304344645777165,-1.0970498323440552,-2.9154880046844482,1.0,520.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:39:00,ok,1.304344645777165,-1.0970498323440552,-2.939720630645752,1.0,521.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:40:00,ok,1.304344645777165,-1.0970498323440552,-2.9388504028320312,1.0,522.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:41:00,ok,1.304344645777165,-1.0970498323440552,-2.9092259407043457,1.0,523.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:42:00,ok,1.304344645777165,-1.0970498323440552,-2.8874216079711914,1.0,524.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:43:00,ok,1.304344645777165,-1.0970498323440552,-2.8626489639282227,1.0,525.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:44:00,ok,2.007522619366895,-1.0835992097854614,-2.8394031524658203,1.0,526.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:45:00,ok,2.5700649982386787,-1.071624517440796,-2.8225083351135254,1.0,527.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:46:00,ok,2.993157708280728,-1.0710783004760742,-2.8067259788513184,1.0,528.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:47:00,ok,3.3316318763143675,-1.0710783004760742,-2.7768361568450928,1.0,529.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:48:00,ok,3.3929856459764607,-1.0710783004760742,-2.738556146621704,1.0,530.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:49:00,ok,3.3929856459764607,-1.0710783004760742,-2.6945104598999023,1.0,531.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:50:00,ok,3.3929856459764607,-1.0651180744171143,-2.6676065921783447,1.0,532.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:51:00,ok,3.3929856459764607,-1.0641469955444336,-2.6391775608062744,1.0,533.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:52:00,ok,3.3929856459764607,-1.0504555702209473,-2.6408913135528564,1.0,534.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:53:00,ok,3.3929856459764607,-1.032759189605713,-2.6722335815429688,1.0,535.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:54:00,ok,3.3929856459764607,-0.9971219301223755,-2.72025203704834,1.0,536.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:55:00,ok,3.489383784331345,-0.9597926139831543,-2.7768375873565674,1.0,537.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:56:00,ok,3.243409391369207,-0.9266840815544128,-2.8347277641296387,1.0,538.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:57:00,ok,3.0449619265802155,-0.9492110013961792,-2.886439800262451,1.0,539.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:58:00,ok,2.8641229368907872,-0.9809907674789429,-2.936164140701294,1.0,540.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 16:59:00,ok,2.8641229368907872,-1.0069729089736938,-2.9668426513671875,1.0,541.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:00:00,ok,2.8641229368907872,-1.0221669673919678,-2.970799684524536,1.0,542.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:01:00,ok,2.8641229368907872,-1.037718415260315,-2.9844493865966797,1.0,543.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:02:00,ok,2.8641229368907872,-1.0493320226669312,-2.983625888824463,1.0,544.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:03:00,ok,2.8641229368907872,-1.06016206741333,-2.991894006729126,1.0,545.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:04:00,ok,2.8641229368907872,-1.074099063873291,-2.989150285720825,1.0,546.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:05:00,ok,2.8641229368907872,-1.0954630374908447,-2.9941370487213135,1.0,547.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:06:00,ok,2.4059341556956766,-1.1175203323364258,-2.9698257446289062,1.0,548.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:07:00,ok,2.4059341556956766,-1.1365774869918823,-2.940782070159912,1.0,549.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:08:00,ok,2.4059341556956766,-1.1373317241668701,-2.893000602722168,1.0,550.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:09:00,ok,2.4059341556956766,-1.1373317241668701,-2.8237175941467285,1.0,551.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:10:00,ok,2.4059341556956766,-1.1373317241668701,-2.757960557937622,1.0,552.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:11:00,ok,2.266966802121618,-1.1373317241668701,-2.7092809677124023,1.0,553.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:12:00,ok,2.198653872327546,-1.1373317241668701,-2.6900887489318848,1.0,554.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:13:00,ok,2.143961969990435,-1.1373317241668701,-2.682673931121826,1.0,555.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:14:00,ok,2.143961969990435,-1.1373317241668701,-2.669794797897339,1.0,556.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:15:00,ok,2.143961969990435,-1.1373317241668701,-2.671224594116211,1.0,557.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:16:00,ok,2.143961969990435,-1.1373317241668701,-2.6516215801239014,1.0,558.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:17:00,ok,2.143961969990435,-1.1373317241668701,-2.649177312850952,1.0,559.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:18:00,ok,2.143961969990435,-1.126146912574768,-2.63413143157959,1.0,560.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:19:00,ok,2.143961969990435,-1.108576774597168,-2.6532812118530273,1.0,561.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:20:00,ok,2.143961969990435,-1.0908037424087524,-2.657758951187134,1.0,562.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:21:00,ok,2.143961969990435,-1.0791339874267578,-2.7010278701782227,1.0,563.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:22:00,ok,2.143961969990435,-1.073056697845459,-2.7326550483703613,1.0,564.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:23:00,ok,2.35246990944652,-1.059862732887268,-2.7716224193573,1.0,565.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:24:00,ok,2.5191049884715433,-1.059862732887268,-2.809330940246582,1.0,566.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:25:00,ok,2.620806889360632,-1.059862732887268,-2.842108726501465,1.0,567.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:26:00,ok,2.3945626605058923,-1.0557019710540771,-2.8925905227661133,1.0,568.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:27:00,ok,2.2726301257927832,-1.037431001663208,-2.9383692741394043,1.0,569.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:28:00,ok,2.1461100682544902,-1.0234843492507935,-2.982943534851074,1.0,570.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:29:00,ok,2.044894022223856,-1.0159497261047363,-3.030169725418091,1.0,571.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:30:00,ok,2.044894022223856,-1.0542192459106445,-3.072781801223755,1.0,572.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:31:00,ok,2.044894022223856,-1.0924994945526123,-3.110875129699707,1.0,573.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:32:00,ok,2.044894022223856,-1.1311068534851074,-3.134239673614502,1.0,574.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:33:00,ok,2.044894022223856,-1.1468238830566406,-3.1552963256835938,1.0,575.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:34:00,ok,2.044894022223856,-1.1489124298095703,-3.1520440578460693,1.0,576.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:35:00,ok,2.044894022223856,-1.151193618774414,-3.138629913330078,1.0,577.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:36:00,ok,2.044894022223856,-1.151193618774414,-3.0838570594787598,1.0,578.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:37:00,ok,2.044894022223856,-1.151193618774414,-3.010298728942871,1.0,579.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:38:00,ok,2.044894022223856,-1.151193618774414,-2.894967555999756,1.0,580.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:39:00,ok,2.0576770920693583,-1.151193618774414,-2.807518482208252,1.0,581.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:40:00,ok,2.0576770920693583,-1.151193618774414,-2.7306723594665527,1.0,582.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:41:00,ok,2.0576770920693583,-1.151193618774414,-2.7132978439331055,1.0,583.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:42:00,ok,1.8098395571075598,-1.151193618774414,-2.7131173610687256,1.0,584.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:43:00,ok,1.8098395571075598,-1.151193618774414,-2.7379770278930664,1.0,585.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:44:00,ok,1.8098395571075598,-1.151193618774414,-2.776101589202881,1.0,586.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:45:00,ok,1.8098395571075598,-1.134386420249939,-2.8068454265594482,1.0,587.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:46:00,ok,1.8098395571075598,-1.1113219261169434,-2.8225810527801514,1.0,588.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:47:00,ok,1.8098395571075598,-1.0759317874908447,-2.846453905105591,1.0,589.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:48:00,ok,1.8098395571075598,-1.040313482284546,-2.856919765472412,1.0,590.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:49:00,ok,1.8098395571075598,-1.0038254261016846,-2.8592371940612793,1.0,591.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:50:00,ok,1.8098395571075598,-0.9984707832336426,-2.838582992553711,1.0,592.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:51:00,ok,1.8098395571075598,-1.0200644731521606,-2.838350772857666,1.0,593.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:52:00,ok,1.829134467651664,-1.0411136150360107,-2.8376245498657227,1.0,594.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:53:00,ok,2.060955055391531,-1.0411136150360107,-2.8387746810913086,1.0,595.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:54:00,ok,2.060955055391531,-1.0411136150360107,-2.82363224029541,1.0,596.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:55:00,ok,2.060955055391531,-1.0411136150360107,-2.808671474456787,1.0,597.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:56:00,ok,2.060955055391531,-1.0411136150360107,-2.778491497039795,1.0,598.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:57:00,ok,1.8900624012122094,-1.0411136150360107,-2.731966018676758,1.0,599.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:58:00,ok,1.5996345721493832,-1.0411136150360107,-2.680065631866455,1.0,600.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 17:59:00,ok,1.3688771423146975,-1.0411136150360107,-2.6311569213867188,1.0,601.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:00:00,ok,1.1387278632840494,-1.125167727470398,-2.6055068969726562,1.0,602.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:01:00,ok,0.9295267893793691,-1.329972267150879,-2.576361656188965,1.0,603.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:02:00,ok,0.9295267893793691,-1.3947147130966187,-2.573652982711792,1.0,604.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:03:00,ok,0.9295267893793691,-1.3947147130966187,-2.5900321006774902,1.0,605.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:04:00,ok,0.9295267893793691,-1.51658034324646,-2.6252822875976562,1.0,606.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:05:00,ok,0.8541056321079327,-1.6857889890670776,-2.6750898361206055,1.0,607.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:06:00,ok,0.7261916331106786,-1.894808053970337,-2.731215715408325,1.0,608.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:07:00,ok,0.7097555907315143,-2.0888094902038574,-2.7936222553253174,1.0,609.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:08:00,ok,0.6971570255625111,-2.261929512023926,-2.8220062255859375,1.0,610.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:09:00,ok,0.6870781734273085,-2.389411449432373,-2.8520350456237793,1.0,611.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:10:00,ok,0.6870781734273085,-2.389411449432373,-2.904369831085205,1.0,612.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:11:00,ok,0.6870781734273085,-2.389411449432373,-2.9592883586883545,1.0,613.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:12:00,ok,0.6870781734273085,-2.389411449432373,-3.0197689533233643,1.0,614.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:13:00,ok,0.6870781734273085,-2.389411449432373,-3.0488219261169434,1.0,615.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:14:00,ok,0.6870781734273085,-2.389411449432373,-3.053607225418091,1.0,616.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:15:00,ok,0.6870781734273085,-2.389411449432373,-3.0054121017456055,1.0,617.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:16:00,ok,0.6870781734273085,-2.389411449432373,-2.956141233444214,1.0,618.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:17:00,ok,0.6870781734273085,-2.389411449432373,-2.8975298404693604,1.0,619.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:18:00,ok,0.6870781734273085,-2.389411449432373,-2.844973564147949,1.0,620.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:19:00,ok,1.0436582053070553,-2.2894697189331055,-2.807016611099243,1.0,621.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:20:00,ok,1.2682429779860824,-2.116311550140381,-2.787644624710083,1.0,622.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:21:00,ok,1.3255018062682102,-1.9378966093063354,-2.794482469558716,1.0,623.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:22:00,ok,1.3255018062682102,-1.7827829122543335,-2.8112409114837646,1.0,624.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:23:00,ok,1.3255018062682102,-1.642033338546753,-2.8302688598632812,1.0,625.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:24:00,ok,1.3255018062682102,-1.5926400423049927,-2.860090732574463,1.0,626.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:25:00,ok,1.3875491590258633,-1.532873511314392,-2.897618293762207,1.0,627.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:26:00,ok,1.8015282992152462,-1.4233208894729614,-2.9439806938171387,1.0,628.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:27:00,ok,2.044839006009348,-1.3335412740707397,-3.0055418014526367,1.0,629.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:28:00,ok,1.9595583424746525,-1.2536190748214722,-3.0710954666137695,1.0,630.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:29:00,ok,1.8913338116468958,-1.1959952116012573,-3.14963436126709,1.0,631.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:30:00,ok,1.86819830618344,-1.1774983406066895,-3.216107130050659,1.0,632.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:31:00,ok,1.86819830618344,-1.1897540092468262,-3.2777960300445557,1.0,633.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:32:00,ok,1.86819830618344,-1.2122693061828613,-3.312605381011963,1.0,634.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:33:00,ok,1.86819830618344,-1.2443346977233887,-3.3329901695251465,1.0,635.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:34:00,ok,1.86819830618344,-1.2592806816101074,-3.3426008224487305,1.0,636.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:35:00,ok,1.86819830618344,-1.2833441495895386,-3.3447818756103516,1.0,637.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:36:00,ok,1.86819830618344,-1.3121850490570068,-3.3410868644714355,1.0,638.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:37:00,ok,1.86819830618344,-1.4111346006393433,-3.3436198234558105,1.0,639.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:38:00,ok,1.8400003165461079,-1.487035870552063,-3.3340611457824707,1.0,640.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:39:00,ok,1.7971254349199732,-1.5298590660095215,-3.2960329055786133,1.0,641.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,True,False
+2022-01-16 18:40:00,ok,1.762825529619065,-1.5490325689315796,-3.1561970710754395,1.0,642.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:41:00,ok,1.735427163880192,-1.5507184267044067,-3.0009756088256836,1.0,643.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:42:00,ok,1.7129166440529118,-1.5507184267044067,-2.76664400100708,1.0,644.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:43:00,ok,1.6949082281910879,-1.5507184267044067,-2.530437707901001,1.0,645.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:44:00,ok,1.681264595277656,-1.5507184267044067,-2.253848075866699,1.0,646.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:45:00,ok,1.681264595277656,-1.5507184267044067,-2.063281774520874,1.0,647.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:46:00,ok,1.681264595277656,-1.5507184267044067,-1.9234215021133423,1.0,648.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:47:00,ok,1.681264595277656,-1.5507184267044067,-1.8162881135940552,1.0,649.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:48:00,ok,1.681264595277656,-1.5507184267044067,-1.740599513053894,1.0,650.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:49:00,ok,1.681264595277656,-1.5507184267044067,-1.6810604333877563,1.0,651.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:50:00,ok,1.681264595277656,-1.5507184267044067,-1.6315232515335083,1.0,652.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:51:00,ok,1.681264595277656,-1.514103889465332,-1.5816258192062378,1.0,653.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:52:00,ok,1.681264595277656,-1.4468307495117188,-1.5549784898757935,1.0,654.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:53:00,ok,1.681264595277656,-1.3483606576919556,-1.5233714580535889,1.0,655.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:54:00,ok,1.6994483942202758,-1.245828628540039,-1.5268665552139282,1.0,656.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:55:00,ok,1.9932396462573767,-1.118613600730896,-1.5656797885894775,1.0,657.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 18:56:00,ok,2.2572882361567164,-1.0099847316741943,-1.6190780401229858,1.0,658.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:57:00,ok,2.5660517284727744,-0.9251025319099426,-1.7094405889511108,1.0,659.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:58:00,ok,2.813062522325621,-0.858985424041748,-1.7913480997085571,1.0,660.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 18:59:00,ok,2.9886316980515164,-0.7993133068084717,-1.8828473091125488,1.0,661.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:00:00,ok,3.1274190882129522,-0.7422823309898376,-1.9451700448989868,1.0,662.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:01:00,ok,3.742831443593115,-0.7042534947395325,-1.990968108177185,1.0,663.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:02:00,ok,3.8875285818906824,-0.6609185934066772,-2.0310044288635254,1.0,664.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:03:00,ok,3.513048853308516,-0.6478577852249146,-2.058474540710449,1.0,665.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:04:00,ok,3.213506628944636,-0.6478577852249146,-2.088442325592041,1.0,666.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:05:00,ok,3.019374626114579,-0.6478577852249146,-2.115100145339966,1.0,667.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:06:00,ok,2.8640690238505333,-0.6478577852249146,-2.1521573066711426,1.0,668.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:07:00,ok,2.739824542039296,-0.678713321685791,-2.1564252376556396,1.0,669.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:08:00,ok,2.618303860964003,-0.7369707822799683,-2.168973445892334,1.0,670.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:09:00,ok,2.521087316103768,-0.7999154925346375,-2.1456117630004883,1.0,671.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:10:00,ok,2.521087316103768,-0.8612301349639893,-2.1194427013397217,1.0,672.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:11:00,ok,2.521087316103768,-0.8856720924377441,-2.0641164779663086,1.0,673.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:12:00,ok,2.521087316103768,-0.8856720924377441,-2.0124144554138184,1.0,674.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:13:00,ok,2.521087316103768,-0.8856720924377441,-1.9509867429733276,1.0,675.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:14:00,ok,2.521087316103768,-0.8856720924377441,-1.8819416761398315,1.0,676.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:15:00,ok,2.521087316103768,-0.8856720924377441,-1.7877942323684692,1.0,677.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:16:00,ok,2.521087316103768,-0.8856720924377441,-1.718732237815857,1.0,678.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:17:00,ok,2.521087316103768,-0.8856720924377441,-1.697096347808838,1.0,679.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:18:00,ok,2.521087316103768,-0.8856720924377441,-1.6899908781051636,1.0,680.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:19:00,ok,3.2300629571192876,-0.8856720924377441,-1.694797158241272,1.0,681.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:20:00,ok,4.201920761694567,-0.8856720924377441,-1.6832057237625122,1.0,682.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:21:00,ok,4.979238252081163,-0.8787404298782349,-1.659682035446167,1.0,683.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:22:00,ok,5.823478816606299,-0.8302386403083801,-1.617451786994934,1.0,684.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:23:00,ok,6.559560508514518,-0.7500737905502319,-1.5663834810256958,1.0,685.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:24:00,ok,6.642225409543604,-0.6603476405143738,-1.5108004808425903,1.0,686.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:25:00,ok,6.059458062408791,-0.5751758813858032,-1.4602595567703247,1.0,687.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:26:00,ok,5.567350817200968,-0.5056691765785217,-1.4148118495941162,1.0,688.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:27:00,ok,5.151919271193109,-0.4835197627544403,-1.382006049156189,1.0,689.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:28:00,ok,4.144875974455193,-0.4835197627544403,-1.336319088935852,1.0,690.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:29:00,ok,3.335142336450272,-0.4835197627544403,-1.2951537370681763,1.0,691.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:30:00,ok,2.69056413211312,-0.4835197627544403,-1.2380775213241577,1.0,692.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:31:00,ok,2.69056413211312,-0.4835197627544403,-1.1832354068756104,1.0,693.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:32:00,ok,2.69056413211312,-0.4835197627544403,-1.1144657135009766,1.0,694.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:33:00,ok,2.69056413211312,-0.4835197627544403,-1.0573252439498901,1.0,695.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:34:00,ok,2.69056413211312,-0.4835197627544403,-0.9795400500297546,1.0,696.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:35:00,ok,2.69056413211312,-0.4835197627544403,-0.9214038848876953,1.0,697.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:36:00,ok,2.69056413211312,-0.4495639204978943,-0.8599971532821655,1.0,698.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:37:00,ok,2.69056413211312,-0.40168997645378113,-0.8226232528686523,1.0,699.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:38:00,ok,2.69056413211312,-0.40168997645378113,-0.7762576341629028,1.0,700.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:39:00,ok,2.69056413211312,-0.40168997645378113,-0.7432900667190552,1.0,701.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:40:00,ok,2.8478876003876783,-0.40168997645378113,-0.7154518961906433,1.0,702.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:41:00,ok,3.240809160256369,-0.40168997645378113,-0.7024464011192322,1.0,703.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:42:00,ok,3.8152023029080695,-0.36724936962127686,-0.7116807699203491,1.0,704.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:43:00,ok,4.27471681702943,-0.32262131571769714,-0.7206642627716064,1.0,705.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:44:00,ok,4.111463612768145,-0.2731296420097351,-0.7293972373008728,1.0,706.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:45:00,ok,4.111463612768145,-0.2234562337398529,-0.7326868176460266,1.0,707.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:46:00,ok,4.111463612768145,-0.17761634290218353,-0.7556034922599792,1.0,708.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:47:00,ok,4.111463612768145,-0.12999585270881653,-0.7715128064155579,1.0,709.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:48:00,ok,4.111463612768145,-0.08728526532649994,-0.7756944894790649,1.0,710.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:49:00,ok,4.111463612768145,-0.0526324063539505,-0.7881723046302795,1.0,711.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:50:00,ok,4.111463612768145,-0.013745903968811035,-0.7967187762260437,1.0,712.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:51:00,ok,4.111463612768145,0.006939440965652466,-0.8180692791938782,1.0,713.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:52:00,ok,4.111463612768145,-0.01886039972305298,-0.8367910385131836,1.0,714.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:53:00,ok,4.111463612768145,-0.04903461039066315,-0.8573883175849915,1.0,715.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:54:00,ok,4.224136949869183,-0.06966902315616608,-0.8833819031715393,1.0,716.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:55:00,ok,4.836047883218638,-0.06966902315616608,-0.8924243450164795,1.0,717.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:56:00,ok,5.323864601710853,-0.06966902315616608,-0.9020696878433228,1.0,718.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:57:00,ok,5.714032340234702,-0.06966902315616608,-0.9056997895240784,1.0,719.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:58:00,ok,5.608596884702136,-0.06966902315616608,-0.922569990158081,1.0,720.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 19:59:00,ok,5.496653715362067,-0.06966902315616608,-0.9676400423049927,1.0,721.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:00:00,ok,5.383636862585347,-0.06966902315616608,-1.0174236297607422,1.0,722.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:01:00,ok,5.29489133078325,-0.06966902315616608,-1.076278805732727,1.0,723.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:02:00,ok,5.29489133078325,-0.06966902315616608,-1.1076048612594604,1.0,724.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:03:00,ok,5.29489133078325,-0.07511863112449646,-1.1190385818481445,1.0,725.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:04:00,ok,5.29489133078325,-0.08471210300922394,-1.079423189163208,1.0,726.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:05:00,ok,5.29489133078325,-0.08471210300922394,-1.0304921865463257,1.0,727.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:06:00,ok,5.29489133078325,-0.08471210300922394,-0.9700815081596375,1.0,728.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:07:00,ok,5.29489133078325,-0.08471210300922394,-0.9431843757629395,1.0,729.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:08:00,ok,5.29489133078325,-0.08471210300922394,-0.9542444348335266,1.0,730.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:09:00,ok,5.29489133078325,-0.08471210300922394,-0.9881045818328857,1.0,731.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:10:00,ok,5.29489133078325,-0.08471210300922394,-1.0496858358383179,1.0,732.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:11:00,ok,6.2183728542096395,-0.08471210300922394,-1.1198031902313232,1.0,733.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:12:00,ok,6.955614798037031,-0.08471210300922394,-1.2112278938293457,1.0,734.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:13:00,ok,7.696011269833626,-0.10411578416824341,-1.2856860160827637,1.0,735.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:14:00,ok,8.60098165494022,-0.14757564663887024,-1.3685775995254517,1.0,736.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:15:00,ok,8.124738525129755,-0.17905128002166748,-1.4471169710159302,1.0,737.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:16:00,ok,7.722035290665923,-0.20656411349773407,-1.5287668704986572,1.0,738.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:17:00,ok,7.722035290665923,-0.2791164517402649,-1.5922999382019043,1.0,739.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:18:00,ok,7.722035290665923,-0.32653847336769104,-1.6277074813842773,1.0,740.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:19:00,ok,7.722035290665923,-0.3618409335613251,-1.641775369644165,1.0,741.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:20:00,ok,7.722035290665923,-0.4015429615974426,-1.6447017192840576,1.0,742.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:21:00,ok,7.722035290665923,-0.421527624130249,-1.605625033378601,1.0,743.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:22:00,ok,7.722035290665923,-0.43907618522644043,-1.577974796295166,1.0,744.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:23:00,ok,7.722035290665923,-0.4551827311515808,-1.5862860679626465,1.0,745.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:24:00,ok,7.722035290665923,-0.45943838357925415,-1.6063917875289917,1.0,746.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:25:00,ok,7.722035290665923,-0.45943838357925415,-1.6387182474136353,1.0,747.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:26:00,ok,7.8012140940191586,-0.45943838357925415,-1.663394808769226,1.0,748.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:27:00,ok,7.862803550012544,-0.45943838357925415,-1.6739249229431152,1.0,749.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:28:00,ok,7.912116673309106,-0.46430400013923645,-1.6751102209091187,1.0,750.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:29:00,ok,8.369028420265028,-0.46430400013923645,-1.6709905862808228,1.0,751.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:30:00,ok,8.369028420265028,-0.46430400013923645,-1.673677921295166,1.0,752.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:31:00,ok,8.511994392190818,-0.46430400013923645,-1.6781073808670044,1.0,753.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:32:00,ok,8.511994392190818,-0.4946579337120056,-1.6864720582962036,1.0,754.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:33:00,ok,8.511994392190818,-0.5321173667907715,-1.6791982650756836,1.0,755.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:34:00,ok,8.511994392190818,-0.5666846632957458,-1.6632674932479858,1.0,756.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:35:00,ok,8.511994392190818,-0.6228094100952148,-1.6354525089263916,1.0,757.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:36:00,ok,8.511994392190818,-0.6585499048233032,-1.6128665208816528,1.0,758.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:37:00,ok,8.606795611351234,-0.7092755436897278,-1.5834342241287231,1.0,759.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:38:00,ok,8.66021589259808,-0.7520329356193542,-1.5502874851226807,1.0,760.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:39:00,ok,8.702020264545899,-0.7550212740898132,-1.514670491218567,1.0,761.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:40:00,ok,8.896197119284716,-0.7550212740898132,-1.4615908861160278,1.0,762.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:41:00,ok,9.055779354557584,-0.7550212740898132,-1.405696988105774,1.0,763.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:42:00,ok,9.060694644856316,-0.7550212740898132,-1.334143042564392,1.0,764.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:43:00,ok,9.060694644856316,-0.7550212740898132,-1.271009087562561,1.0,765.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:44:00,ok,9.060694644856316,-0.7584323883056641,-1.2160543203353882,1.0,766.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:45:00,ok,9.060694644856316,-0.7584323883056641,-1.1689943075180054,1.0,767.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:46:00,ok,9.060694644856316,-0.7584323883056641,-1.1421277523040771,1.0,768.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:47:00,ok,9.060694644856316,-0.7584323883056641,-1.1351654529571533,1.0,769.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:48:00,ok,9.186589792098655,-0.7584323883056641,-1.1538165807724,1.0,770.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:49:00,ok,9.43552185419997,-0.7649231553077698,-1.2023441791534424,1.0,771.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:50:00,ok,9.636335454300303,-0.7883621454238892,-1.2692476511001587,1.0,772.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:51:00,ok,9.796986334380568,-0.8237288594245911,-1.3559609651565552,1.0,773.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:52:00,ok,9.419302324998217,-0.8340829610824585,-1.4457427263259888,1.0,774.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:53:00,ok,8.767123910252586,-0.8400628566741943,-1.533479928970337,1.0,775.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:54:00,ok,7.956716140224673,-0.8470767140388489,-1.5886589288711548,1.0,776.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:55:00,ok,7.308389924202342,-0.8470767140388489,-1.63130521774292,1.0,777.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:56:00,ok,6.813334243601295,-0.8470767140388489,-1.6568026542663574,1.0,778.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:57:00,ok,6.652941406703145,-0.8583305478096008,-1.6573864221572876,1.0,779.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,True,False
+2022-01-16 20:58:00,ok,6.652941406703145,-0.8774300813674927,-1.6054810285568237,1.0,780.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 20:59:00,ok,6.652941406703145,-0.8774300813674927,-1.4935401678085327,1.0,781.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:00:00,ok,6.652941406703145,-0.8774300813674927,-1.3574403524398804,1.0,782.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:01:00,ok,6.652941406703145,-0.8774300813674927,-1.2220839262008667,1.0,783.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:02:00,ok,6.652941406703145,-0.8774300813674927,-1.1133975982666016,1.0,784.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:03:00,ok,6.652941406703145,-0.8774300813674927,-1.0498745441436768,1.0,785.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:04:00,ok,6.652941406703145,-0.8774300813674927,-1.002017855644226,1.0,786.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:05:00,ok,6.652941406703145,-0.8774300813674927,-0.9510930180549622,1.0,787.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:06:00,ok,6.652941406703145,-0.8774300813674927,-0.8904163241386414,1.0,788.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:07:00,ok,7.408334200244557,-0.8774300813674927,-0.8157199025154114,1.0,789.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:08:00,ok,7.152429499628437,-0.8696413040161133,-0.7260337471961975,1.0,790.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:09:00,ok,6.929632090434305,-0.8566303849220276,-0.6341999173164368,1.0,791.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:10:00,ok,6.777466300672339,-0.85222327709198,-0.5704590678215027,1.0,792.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:11:00,ok,6.655733668862767,-0.8219783306121826,-0.5075389742851257,1.0,793.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:12:00,ok,6.056794830036397,-0.7878826856613159,-0.46719875931739807,1.0,794.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:13:00,ok,5.355237556139423,-0.754082202911377,-0.45399513840675354,1.0,795.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:14:00,ok,4.812680446516775,-0.7119832038879395,-0.47355368733406067,1.0,796.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:15:00,ok,4.378634758818657,-0.673606276512146,-0.5004645586013794,1.0,797.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:16:00,ok,4.031398208660162,-0.6351764798164368,-0.5204479694366455,1.0,798.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:17:00,ok,4.031398208660162,-0.5922167301177979,-0.5543918013572693,1.0,799.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:18:00,ok,4.031398208660162,-0.5403933525085449,-0.5524654388427734,1.0,800.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:19:00,ok,4.031398208660162,-0.48744016885757446,-0.5293881893157959,1.0,801.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:20:00,ok,4.031398208660162,-0.4112066626548767,-0.4686759412288666,1.0,802.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:21:00,ok,4.031398208660162,-0.3318682909011841,-0.42391812801361084,1.0,803.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:22:00,ok,4.031398208660162,-0.2209877222776413,-0.39871644973754883,1.0,804.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:23:00,ok,4.031398208660162,-0.12038730084896088,-0.3759042024612427,1.0,805.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:24:00,ok,4.031398208660162,-0.08892428874969482,-0.3599415123462677,1.0,806.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:25:00,ok,4.031398208660162,-0.08892428874969482,-0.35639655590057373,1.0,807.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:26:00,ok,5.242109973302682,-0.08000476658344269,-0.36314868927001953,1.0,808.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:27:00,ok,5.436729878652782,-0.08000476658344269,-0.3957240581512451,1.0,809.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:28:00,ok,5.436729878652782,-0.08000476658344269,-0.4367679953575134,1.0,810.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:29:00,ok,5.436729878652782,-0.05936799943447113,-0.47420573234558105,1.0,811.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:30:00,ok,5.436729878652782,-0.025610074400901794,-0.4810885190963745,1.0,812.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:31:00,ok,5.436729878652782,0.015860140323638916,-0.46678411960601807,1.0,813.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:32:00,ok,5.436729878652782,0.05705639719963074,-0.4341754913330078,1.0,814.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:33:00,ok,6.645069852994638,0.053488314151763916,-0.3972122073173523,1.0,815.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:34:00,ok,6.445664463083854,0.053488314151763916,-0.3692370057106018,1.0,816.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:35:00,ok,6.286140151155227,0.053488314151763916,-0.3539130687713623,1.0,817.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:36:00,ok,6.12217794544098,0.053488314151763916,-0.36183691024780273,1.0,818.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:37:00,ok,5.991008180869583,0.053488314151763916,-0.36075353622436523,1.0,819.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:38:00,ok,5.8860723692124655,0.053488314151763916,-0.3712252974510193,1.0,820.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:39:00,ok,5.8860723692124655,0.053488314151763916,-0.40302789211273193,1.0,821.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:40:00,ok,5.8860723692124655,0.053488314151763916,-0.450289249420166,1.0,822.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:41:00,ok,5.8860723692124655,0.053488314151763916,-0.46939539909362793,1.0,823.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:42:00,ok,5.8860723692124655,0.053488314151763916,-0.4938080906867981,1.0,824.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:43:00,ok,5.8860723692124655,0.08342143893241882,-0.4914582371711731,1.0,825.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:44:00,ok,5.8860723692124655,0.16455477476119995,-0.4940531849861145,1.0,826.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:45:00,ok,5.8860723692124655,0.13530588150024414,-0.44953614473342896,1.0,827.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:46:00,ok,5.8860723692124655,0.10367843508720398,-0.42804110050201416,1.0,828.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:47:00,ok,5.8860723692124655,0.08182531595230103,-0.407304584980011,1.0,829.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:48:00,ok,6.037097963963357,0.08182531595230103,-0.40544426441192627,1.0,830.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:49:00,ok,6.138177219838602,0.07238534092903137,-0.4128543734550476,1.0,831.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:50:00,ok,6.239772331377441,0.07238534092903137,-0.43474435806274414,1.0,832.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:51:00,ok,6.319250756151241,0.06950604915618896,-0.4594436287879944,1.0,833.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:52:00,ok,6.784174886894584,0.032336413860321045,-0.4904497265815735,1.0,834.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:53:00,ok,7.1358667805975315,-0.0023711174726486206,-0.5314330458641052,1.0,835.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:54:00,ok,7.417261854061742,-0.03319181501865387,-0.5800657868385315,1.0,836.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:55:00,ok,7.37472100575914,-0.04423193633556366,-0.6475303173065186,1.0,837.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:56:00,ok,6.967717836388482,-0.04423193633556366,-0.7187124490737915,1.0,838.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:57:00,ok,6.967717836388482,-0.04423193633556366,-0.7913443446159363,1.0,839.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:58:00,ok,6.967717836388482,-0.059971705079078674,-0.8526736497879028,1.0,840.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 21:59:00,ok,6.967717836388482,-0.06916575133800507,-0.8970102667808533,1.0,841.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:00:00,ok,6.967717836388482,-0.0781187117099762,-0.9175967574119568,1.0,842.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:01:00,ok,6.967717836388482,-0.07946896553039551,-0.9151209592819214,1.0,843.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:02:00,ok,6.967717836388482,-0.10032472014427185,-0.8998158574104309,1.0,844.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:03:00,ok,6.967717836388482,-0.10480159521102905,-0.8802779912948608,1.0,845.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:04:00,ok,6.967717836388482,-0.10480159521102905,-0.8608322739601135,1.0,846.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:05:00,ok,6.967717836388482,-0.10480159521102905,-0.8316250443458557,1.0,847.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:06:00,ok,7.108057987175923,-0.10480159521102905,-0.8199189305305481,1.0,848.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:07:00,ok,7.429005791171422,-0.10480159521102905,-0.8125379085540771,1.0,849.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:08:00,ok,7.692597704547072,-0.10480159521102905,-0.8164533376693726,1.0,850.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:09:00,ok,7.692597704547072,-0.10480159521102905,-0.8183355331420898,1.0,851.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:10:00,ok,7.692597704547072,-0.10480159521102905,-0.830405056476593,1.0,852.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:11:00,ok,7.692597704547072,-0.10480159521102905,-0.8516573309898376,1.0,853.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:12:00,ok,7.692597704547072,-0.10480159521102905,-0.8608012795448303,1.0,854.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:13:00,ok,7.692597704547072,-0.08897385001182556,-0.8741321563720703,1.0,855.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:14:00,ok,7.692597704547072,-0.07122708857059479,-0.8831313848495483,1.0,856.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:15:00,ok,7.747482315418608,-0.06807339191436768,-0.8870347738265991,1.0,857.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:16:00,ok,7.8208433491181895,-0.10069945454597473,-0.8917584419250488,1.0,858.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:17:00,ok,7.8208433491181895,-0.13568103313446045,-0.892500102519989,1.0,859.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:18:00,ok,7.899698427698378,-0.15864309668540955,-0.8750956654548645,1.0,860.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:19:00,ok,7.899698427698378,-0.15864309668540955,-0.8562305569648743,1.0,861.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:20:00,ok,7.899698427698378,-0.15864309668540955,-0.8253376483917236,1.0,862.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:21:00,ok,7.899698427698378,-0.15864309668540955,-0.774154543876648,1.0,863.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:22:00,ok,7.899698427698378,-0.15864309668540955,-0.7206903696060181,1.0,864.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:23:00,ok,7.899698427698378,-0.15864309668540955,-0.6473983526229858,1.0,865.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:24:00,ok,8.368136436705358,-0.15864309668540955,-0.5842447876930237,1.0,866.0,2,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КВД передняя,False,False,False
+2022-01-16 22:25:00,ok,8.368275091343753,-0.15864309668540955,-0.5219817161560059,1.0,867.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,True,False
+2022-01-16 22:26:00,ok,8.368275091343753,-0.15864309668540955,-0.47341638803482056,1.0,868.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 22:27:00,ok,8.368275091343753,-0.15864309668540955,-0.44106173515319824,1.0,869.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 22:28:00,ok,8.368275091343753,-0.15819936990737915,-0.42018985748291016,1.0,870.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,True,False
+2022-01-16 22:29:00,ok,8.368275091343753,-0.15819936990737915,-0.39489179849624634,1.0,871.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 22:30:00,ok,8.368275091343753,-0.1808488517999649,-0.37185555696487427,1.0,872.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 22:31:00,ok,8.368275091343753,-0.21606990694999695,-0.33937782049179077,1.0,873.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 22:32:00,ok,8.368275091343753,-0.23238840699195862,-0.30522382259368896,1.0,874.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 22:33:00,ok,8.368275091343753,-0.23238840699195862,-0.2638736367225647,1.0,875.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 22:34:00,ok,8.676633879451138,-0.23238840699195862,-0.2324499487876892,1.0,876.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 22:35:00,ok,8.96793328494533,-0.23238840699195862,-0.2056552767753601,1.0,877.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 22:36:00,ok,9.265992179979092,-0.23238840699195862,-0.18135130405426025,1.0,878.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 22:37:00,ok,9.506107246425383,-0.23238840699195862,-0.16021347045898438,1.0,879.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 22:38:00,ok,9.698199299582416,-0.23238840699195862,-0.13294380903244019,1.0,880.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 22:39:00,ok,9.874601576536621,-0.23238840699195862,-0.11210346221923828,1.0,881.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 22:40:00,ok,10.29954253663672,-0.23238840699195862,-0.10042780637741089,1.0,882.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,False,False,False
+2022-01-16 22:41:00,ok,10.308616930422064,-0.23238840699195862,-0.08821600675582886,1.0,883.0,0,2,False,False,True,True,no_threshold_exceedance,КВД передняя,КНД задняя,True,False,False
+2022-01-16 22:42:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,False,False
+2022-01-16 22:43:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,False,False
+2022-01-16 22:44:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,False,False
+2022-01-16 22:45:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,False,False
+2022-01-16 22:46:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,False,False
+2022-01-16 22:47:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,False,False
+2022-01-16 22:48:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,True,False
+2022-01-16 22:49:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,True,False
+2022-01-16 22:50:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,False,False
+2022-01-16 22:51:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,True,False
+2022-01-16 22:52:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,False,False
+2022-01-16 22:53:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,False,False
+2022-01-16 22:54:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,False,False
+2022-01-16 22:55:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,False,False
+2022-01-16 22:56:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,True,False
+2022-01-16 22:57:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,True,False
+2022-01-16 22:58:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,True,False
+2022-01-16 22:59:00,outside_working_regime,,,,0.0,0.0,-1,-1,False,False,False,False,unavailable,,,True,True,False

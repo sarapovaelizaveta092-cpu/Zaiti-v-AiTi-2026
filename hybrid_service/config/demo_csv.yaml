@@ -1,0 +1,17 @@
+# Demo WITHOUT OPC UA: the service replays CSV files itself. Open http://127.0.0.1:8080/
+mode: shadow
+model: {dir: models/v5, backend: numpy, threads: 1, verify_sha256: true}
+engine: {block_minutes: 360, freeze_on_warning: true, unfreeze_after: 30}
+source:
+  type: csv
+  speed: 0.1            # seconds per data minute: 0.1 -> one hour of plant time in 6 s
+output:
+  opcua_server: {enabled: false}
+  journal: journal/demo_csv.sqlite
+  http: {enabled: true, host: 127.0.0.1, port: 8080}
+  stale_after_seconds: 600
+units:
+  - name: ГПА-1 (КС-2, 16.01.2022)
+    csv: data/КС-2.csv.gz
+  - name: ГПА-2 (норма, 20–22.03.2024)
+    csv: data/норма_март_демо.csv.gz

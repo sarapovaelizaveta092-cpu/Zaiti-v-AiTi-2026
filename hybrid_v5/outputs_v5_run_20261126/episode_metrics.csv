@@ -1,0 +1,5 @@
+source,level,first,local_group,nn_group,lead_to_UNCONFIRMED_reference_min,status
+КС-1,warning,2021-01-05 09:08:00,КВД передняя,КНД задняя,300.0,NO_CONFIRMED_ONSET_LABEL_PREVIOUSLY_INSPECTED
+КС-1,alarm,2021-01-05 10:07:00,КВД передняя,КНД задняя,241.0,NO_CONFIRMED_ONSET_LABEL_PREVIOUSLY_INSPECTED
+КС-2,warning,2022-01-16 11:07:00,КВД передняя,КВД передняя,694.0,NO_CONFIRMED_ONSET_LABEL_PREVIOUSLY_INSPECTED
+КС-2,alarm,2022-01-16 11:07:00,КВД передняя,КВД передняя,694.0,NO_CONFIRMED_ONSET_LABEL_PREVIOUSLY_INSPECTED

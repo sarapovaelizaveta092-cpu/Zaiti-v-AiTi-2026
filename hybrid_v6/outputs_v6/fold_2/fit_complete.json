@@ -1,0 +1,7 @@
+{
+  "fold": 2,
+  "artifacts": {
+    "net6.pt": "7cd314c8c29ab3205bf07fc8516582af1a93add80e494638d92277c11b0d9674",
+    "local_branch.npz": "938efb01377740876de001f19c91d3bb8bc711fc2b37603d6b534340602a77f1"
+  }
+}

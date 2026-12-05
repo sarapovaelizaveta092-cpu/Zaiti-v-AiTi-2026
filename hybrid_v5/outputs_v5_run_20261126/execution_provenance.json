@@ -1,0 +1,26 @@
+{
+  "normal_sha256": "c314957b43b45e95d52a6e4fab396a2b39d05528b39108a7a0a5932d95019b71",
+  "vendor": {
+    "status": "HASHED",
+    "files": {
+      "модель/config.json": "c431e7cd4de4655a219520801487fc3866b6d8f98114ce8190e8bbecca133e18",
+      "модель/detector_models.pkl": "459fbc46d876da535dffc5bd7f9ce406450cb1b9973517574ce91abc0c2d1504",
+      "модель/hybrid.py": "8278baf4318b2aebf2d6bcfe85549e80f273a2cf1d972c7a167104b0becc40e0",
+      "модель/judge.pt": "0d8b8c20b34d5b8ae847067c2ef44a6d07984931aefb2845ebefb9ec7768e851",
+      "модель/nn.pt": "52384979b44baae586bdfea70caf8eacc1aab5f2e445f88af135dfab6ffd6c1e",
+      "обучение/README.md": "800767e3e059cff7a0a17db228750cc19e9dcd154e385d6a0f5267a028f8ed0e",
+      "обучение/data/КС-1.csv.gz": "57524d4a933f81d3b0ff44c02b82d22cbfa263f5283ff287875d284286c08294",
+      "обучение/data/КС-2.csv.gz": "6a5fc393b26393936e3b06c2c6eb2509795259fc18fe57cf5107586106acc9b4",
+      "обучение/data/Обучающая выборка.csv.gz": "c314957b43b45e95d52a6e4fab396a2b39d05528b39108a7a0a5932d95019b71",
+      "обучение/exp_judge4.py": "c885595d6a015fe1a0e822aa42e0b17ff56ea1c4863a8517d17a8b600007f446",
+      "обучение/exp_nn3.py": "47dad285c1c67367bb40b006d6116a75b6456e2db0b1bd9ed4ee290521d748dd",
+      "обучение/exp_nn4.py": "5087955b0dbacd5dfad81b94762379e0a85688aa31109c8ad266497bb5843cd5",
+      "обучение/gtd_methods.py": "24f2f8e0a4b121ae134a506a75fa5cb59fd60b2899a6a86e88efa3a7c12d3d65",
+      "обучение/результаты/threshold_v4_форма_КС-1.json": "a6d27a28956f06459eedec4e6c7e18ef4e4f5eea311d05d956b8260a59bb5df5",
+      "обучение/результаты/v4_fold_КС-1_3.pt": "e78a16269f3e1733c745915b5bb3ee1c58ad4ff440f4204c2febc20ea5e4593c"
+    },
+    "aggregate_sha256": "d8f043d2df684df310f20a688010dd5c998ff294a2f7930a217107048be378f2"
+  },
+  "interrupted_attempt_exit_code": 137,
+  "epoch_and_batch_parameters_unchanged": true
+}

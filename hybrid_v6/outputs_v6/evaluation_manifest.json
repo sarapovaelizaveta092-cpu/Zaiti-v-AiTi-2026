@@ -1,0 +1,12 @@
+{
+  "frozen_policy_sha256": "0e3ed4e44e795fd22858a3896fab4ff938eceb39cfff17b02a5e82fccf3af50b",
+  "prefix_n300_checks": "passed for both KS",
+  "threshold_method": "max_evt_conformal",
+  "calibration_pool": "march_and_oof",
+  "limits": [
+    "Calibration pool mixes final-model (March) and fold-model (OOF) scores; see calibration_by_source.csv for each part.",
+    "Event metrics use synthetic faults; real fault labels are unavailable.",
+    "Conformal guarantee assumes exchangeable normal blocks; seasons break it, leave_one_month_out.csv shows by how much.",
+    "KS and March were already inspected; adaptive development comparison."
+  ]
+}

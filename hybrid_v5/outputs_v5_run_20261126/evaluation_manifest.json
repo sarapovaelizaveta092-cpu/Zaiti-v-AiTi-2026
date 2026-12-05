@@ -1,0 +1,13 @@
+{
+  "frozen_policy_sha256": "5a6ecd6903803798ea98c4ad0c17a511b404d8e70368ad0fb019ab7e04d73382",
+  "prefix_n300_checks": "passed for both KS",
+  "artifacts_verified": true,
+  "bootstrap_unit": "complete nonoverlapping blocks",
+  "bootstrap_confidence": 0.9,
+  "limits": [
+    "Bootstrap all-zero samples can produce [0,0]; this is not a rare-event upper bound.",
+    "Actual normal health and fault-onset labels are unavailable.",
+    "KS and March were already inspected; adaptive development comparison.",
+    "No claim of mechanical diagnosis, safety or deployment reliability."
+  ]
+}

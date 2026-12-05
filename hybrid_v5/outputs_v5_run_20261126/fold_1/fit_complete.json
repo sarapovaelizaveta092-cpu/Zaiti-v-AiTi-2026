@@ -1,0 +1,8 @@
+{
+  "fold": 1,
+  "adopted_original_fit": false,
+  "artifacts": {
+    "net5.pt": "372e11afff704f9effe2388c08b26a6c6a11ecca4475c8e3f62ceda0246e6d20",
+    "local_branch.npz": "9a4920096d7cf7eb70fa2abccdf67bae52aa2d929bb6050f4c965600b2d2acf9"
+  }
+}

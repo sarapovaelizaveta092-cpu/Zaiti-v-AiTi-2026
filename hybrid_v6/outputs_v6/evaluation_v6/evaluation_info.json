@@ -1,0 +1,13 @@
+{
+  "methods": [
+    "iforest",
+    "pca",
+    "gbm"
+  ],
+  "features": "f26",
+  "lightgbm": false,
+  "pyod": false,
+  "threshold_method": "max_evt_conformal",
+  "judge_oof_available": true,
+  "note": "Synthetic faults only. Thresholds come from other folds' normal blocks."
+}

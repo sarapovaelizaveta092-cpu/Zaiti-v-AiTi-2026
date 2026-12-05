@@ -1,0 +1,11 @@
+{
+  "evidently": {
+    "КС-1": "evidently not installed",
+    "КС-2": "evidently not installed"
+  },
+  "psi_levels": {
+    "умеренный": ">0.1",
+    "сильный": ">0.25"
+  },
+  "verdict_rule": "median shift (IQR units) / max shift of train months vs rest > 2"
+}

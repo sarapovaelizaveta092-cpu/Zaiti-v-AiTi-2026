@@ -1,0 +1,23 @@
+[start] 05.12.2026 21:32:40,27 
+[python] python 
+Python 3.14.7
+[step] calibrate 
+Calibration/evaluation finished. Next: evaluate_v6.py, drift_v6.py, export_v6.py
+[step] evaluate 
+Baselines: ['iforest', 'pca', 'gbm'] | features: f26
+evaluating hybrid_nn
+evaluating hybrid_local
+evaluating hybrid_judge
+evaluating baseline_iforest
+evaluating baseline_pca
+evaluating baseline_gbm
+           score  event_recall  delay_median_min  false_per_100h  false_poisson95_upper  mean_minute_auc
+    baseline_gbm      0.978070             103.0        1.502615               2.084971         0.970695
+       hybrid_nn      0.901316             110.5        1.213651               1.747683         0.946781
+    hybrid_judge      0.864035             125.0        1.559049               2.265456         0.953714
+baseline_iforest      0.370614             128.0        1.502615               2.084971         0.836053
+    hybrid_local      0.212719             147.0        1.098065               1.611222         0.900314
+    baseline_pca      0.182018             144.0        1.618201               2.218606         0.849207
+[step] export 
+Exported: outputs_v6\Результаты_Hybrid_v6.xlsx
+[done] 05.12.2026 21:51:49,20 

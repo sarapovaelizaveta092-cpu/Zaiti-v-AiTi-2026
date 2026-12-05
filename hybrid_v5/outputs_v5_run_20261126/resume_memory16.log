@@ -1,0 +1,60 @@
+Completed local-fold 1
+NN 20261123 1 {'epoch': 1, 'loss': 1.1334539775801178, 'windows': 3232}
+NN 20261123 2 {'epoch': 2, 'loss': 0.9938771299796529, 'windows': 3232}
+NN 20261123 3 {'epoch': 3, 'loss': 0.878494525604909, 'windows': 3232}
+NN 20261123 4 {'epoch': 4, 'loss': 0.7966670451482923, 'windows': 3232}
+NN 20261123 5 {'epoch': 5, 'loss': 0.6655422986143886, 'windows': 3232}
+NN 20261123 6 {'epoch': 6, 'loss': 0.5777781780550976, 'windows': 3232}
+NN 20261123 7 {'epoch': 7, 'loss': 0.525743404458655, 'windows': 3232}
+NN 20261123 8 {'epoch': 8, 'loss': 0.5000842806726399, 'windows': 3232}
+NN 20261123 9 {'epoch': 9, 'loss': 0.47980632699362125, 'windows': 3232}
+NN 20261123 10 {'epoch': 10, 'loss': 0.4581406922771199, 'windows': 3232}
+NN 20261123 11 {'epoch': 11, 'loss': 0.4424241736973866, 'windows': 3232}
+NN 20261123 12 {'epoch': 12, 'loss': 0.4294661357998848, 'windows': 3232}
+Completed fit-fold 1
+Completed oof-fold 1
+Completed local-fold 2
+NN 20261124 1 {'epoch': 1, 'loss': 1.1240686140224045, 'windows': 3264}
+NN 20261124 2 {'epoch': 2, 'loss': 0.9889205007576475, 'windows': 3264}
+NN 20261124 3 {'epoch': 3, 'loss': 0.8627100470019322, 'windows': 3264}
+NN 20261124 4 {'epoch': 4, 'loss': 0.709588337032234, 'windows': 3264}
+NN 20261124 5 {'epoch': 5, 'loss': 0.5869303597685169, 'windows': 3264}
+NN 20261124 6 {'epoch': 6, 'loss': 0.5287854960005657, 'windows': 3264}
+NN 20261124 7 {'epoch': 7, 'loss': 0.49632049687937196, 'windows': 3264}
+NN 20261124 8 {'epoch': 8, 'loss': 0.46709062370891663, 'windows': 3264}
+NN 20261124 9 {'epoch': 9, 'loss': 0.43659958068062277, 'windows': 3264}
+NN 20261124 10 {'epoch': 10, 'loss': 0.42051273219141305, 'windows': 3264}
+NN 20261124 11 {'epoch': 11, 'loss': 0.4042542080814932, 'windows': 3264}
+NN 20261124 12 {'epoch': 12, 'loss': 0.3918348533265731, 'windows': 3264}
+Completed fit-fold 2
+Completed oof-fold 2
+JUDGE 1 {'epoch': 1, 'loss': 0.6609721168091423, 'windows': 4864}
+JUDGE 2 {'epoch': 2, 'loss': 0.5290727082051729, 'windows': 4864}
+JUDGE 3 {'epoch': 3, 'loss': 0.4146107741092381, 'windows': 4864}
+JUDGE 4 {'epoch': 4, 'loss': 0.3624583247460817, 'windows': 4864}
+JUDGE 5 {'epoch': 5, 'loss': 0.34603704512119293, 'windows': 4864}
+JUDGE 6 {'epoch': 6, 'loss': 0.3362313226649636, 'windows': 4864}
+JUDGE 7 {'epoch': 7, 'loss': 0.3284984113354432, 'windows': 4864}
+JUDGE 8 {'epoch': 8, 'loss': 0.3241105785495357, 'windows': 4864}
+JUDGE 9 {'epoch': 9, 'loss': 0.3203674507768531, 'windows': 4864}
+JUDGE 10 {'epoch': 10, 'loss': 0.3169126926284087, 'windows': 4864}
+JUDGE 11 {'epoch': 11, 'loss': 0.31509161544473546, 'windows': 4864}
+JUDGE 12 {'epoch': 12, 'loss': 0.3149801249566831, 'windows': 4864}
+Completed judge
+NN 20266122 1 {'epoch': 1, 'loss': 1.0970890941588503, 'windows': 4864}
+NN 20266122 2 {'epoch': 2, 'loss': 0.8864235108424174, 'windows': 4864}
+NN 20266122 3 {'epoch': 3, 'loss': 0.7455601044195262, 'windows': 4864}
+NN 20266122 4 {'epoch': 4, 'loss': 0.6472943680556981, 'windows': 4864}
+NN 20266122 5 {'epoch': 5, 'loss': 0.5715586210748083, 'windows': 4864}
+NN 20266122 6 {'epoch': 6, 'loss': 0.49271683483139467, 'windows': 4864}
+NN 20266122 7 {'epoch': 7, 'loss': 0.45112254544112246, 'windows': 4864}
+NN 20266122 8 {'epoch': 8, 'loss': 0.43151705572381616, 'windows': 4864}
+NN 20266122 9 {'epoch': 9, 'loss': 0.41496929060667753, 'windows': 4864}
+NN 20266122 10 {'epoch': 10, 'loss': 0.39995882799848914, 'windows': 4864}
+NN 20266122 11 {'epoch': 11, 'loss': 0.3842936389785456, 'windows': 4864}
+NN 20266122 12 {'epoch': 12, 'loss': 0.3756270340006602, 'windows': 4864}
+Completed final refit
+Training manifest finalized
+START calibrate_and_eval.py
+START export_v5.py
+ALL THREE STAGES SUCCEEDED

@@ -1,0 +1,5 @@
+level,method,threshold,hours,u,base_quantile,n_peaks,lambda_u_per_100h,xi,sigma,status,ks_pvalue,alpha_per_block,n_blocks,k,min_blocks_needed,observed_events,observed_rate_per_100h,poisson95_upper_per_100h
+judge_alarm_march,empirical,-1.1816326379776,165.2,,,,,,,,,,,,,,,
+judge_alarm_march,evt,-0.8962174479779592,165.2,-1.8509738743305202,0.97,25.0,15.13317191283293,0.0,0.35141530394554094,OK,0.34736514349504877,,,,,,,
+judge_alarm_march,conformal,-0.8324069380760193,,,,,,,,OK,,0.06883333333333334,24.0,24.0,14.0,,,
+judge_alarm_march,max_evt_conformal,-0.8324069380760193,165.2,,,,,,,,,,,,,0.0,0.0,1.8133972600205748
