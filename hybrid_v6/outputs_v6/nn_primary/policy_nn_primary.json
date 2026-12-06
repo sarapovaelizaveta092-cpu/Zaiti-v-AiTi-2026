@@ -1,0 +1,15 @@
+{
+  "variant": "nn_primary_judge_filter",
+  "thresholds": {
+    "thr_nn_alarm": 0.9210546938136513,
+    "thr_nn_warn": 0.8052202952134461,
+    "thr_local_warn": 17.097556463580528,
+    "thr_judge_confirm": 0.7354459088207688
+  },
+  "alarm_rule": "nn_held > thr_nn_alarm AND judge > thr_judge_confirm",
+  "downgrade_rule": "nn_held > thr_nn_alarm AND NOT confirmed -> warning",
+  "warning_rule": "nn_held > thr_nn_warn OR local_held > thr_local_warn OR downgraded",
+  "calibration_pool_blocks": 176,
+  "base_policy_sha256": "0e3ed4e44e795fd22858a3896fab4ff938eceb39cfff17b02a5e82fccf3af50b",
+  "threshold_selection_uses_test_or_KS": false
+}

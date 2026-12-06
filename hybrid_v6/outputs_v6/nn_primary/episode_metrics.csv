@@ -1,0 +1,5 @@
+source,level,first,lead_to_UNCONFIRMED_reference_min,active_minutes,events,downgraded_minutes,local_group,nn_group
+КС-1,warning,2021-01-05 09:08:00,300.0,316,1,18,КВД передняя,КНД задняя
+КС-1,alarm,2021-01-05 10:07:00,241.0,257,1,18,КВД передняя,КНД задняя
+КС-2,warning,,,0,0,0,,
+КС-2,alarm,,,0,0,0,,
