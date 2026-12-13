@@ -1,0 +1,22 @@
+{
+  "variant": "cusum_over_judge",
+  "thresholds": {
+    "cusum_k": 1.0,
+    "cusum_m0": -2.551397919654846,
+    "cusum_s0": 0.41022184045314786,
+    "h_alarm": 1608.8830235028174,
+    "thr_judge_warn": 1.0522566555695092,
+    "thr_local_warn": 12.94240414758032,
+    "thr_judge_alarm_v6": 1.538295030593872
+  },
+  "alarm_rule": "S > h_alarm, S_t = max(0, S_{t-1} + (judge_t - m0)/s0 - k), S=0 при отсутствии оценки",
+  "warning_rule": "judge > thr_judge_warn OR local > thr_local_warn (как v6) OR alarm",
+  "calibration_method": "max_evt_conformal",
+  "budgets_events_per_100h": {
+    "warning": 2.0,
+    "alarm": 1.0
+  },
+  "calibration_pool_blocks": 176,
+  "base_policy_sha256": "0e3ed4e44e795fd22858a3896fab4ff938eceb39cfff17b02a5e82fccf3af50b",
+  "threshold_selection_uses_test_or_KS": false
+}

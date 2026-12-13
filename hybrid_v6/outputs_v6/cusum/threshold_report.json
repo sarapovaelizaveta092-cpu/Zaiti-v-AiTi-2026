@@ -1,0 +1,166 @@
+{
+  "alarm_cusum": {
+    "empirical": {
+      "method": "empirical",
+      "threshold": 1239.498429624114,
+      "hours": 1211.4666666666667
+    },
+    "evt": {
+      "method": "evt",
+      "hours": 1211.4666666666667,
+      "threshold": 1245.5305255112971,
+      "u": 693.3362922742372,
+      "base_quantile": 0.94,
+      "n_peaks": 22,
+      "lambda_u_per_100h": 1.8159806295399514,
+      "xi": 0.0,
+      "sigma": 925.528875526393,
+      "status": "OK",
+      "ks_pvalue": 0.4693518406914412
+    },
+    "conformal": {
+      "method": "conformal",
+      "threshold": 1608.8830235028174,
+      "alpha_per_block": 0.06883333333333334,
+      "n_blocks": 176,
+      "k": 165,
+      "min_blocks_needed": 14,
+      "status": "OK"
+    },
+    "chosen": {
+      "method": "max_evt_conformal",
+      "threshold": 1608.8830235028174,
+      "observed_events": 11,
+      "observed_rate_per_100h": 0.9079903147699757,
+      "hours": 1211.4666666666667,
+      "poisson95_upper_per_100h": 1.5029315087142574
+    }
+  },
+  "v6_thresholds": {
+    "alarm": {
+      "empirical": {
+        "method": "empirical",
+        "threshold": 1.6946736574172974,
+        "hours": 1211.4666666666667
+      },
+      "evt": {
+        "method": "evt",
+        "hours": 1211.4666666666667,
+        "threshold": 1.3511226744914782,
+        "u": 0.6727965414524071,
+        "base_quantile": 0.97,
+        "n_peaks": 26,
+        "lambda_u_per_100h": 2.1461589258199427,
+        "xi": 0.0,
+        "sigma": 0.8882338166236886,
+        "status": "OK",
+        "ks_pvalue": 0.20850052364592664
+      },
+      "conformal": {
+        "method": "conformal",
+        "threshold": 1.538295030593872,
+        "alpha_per_block": 0.06883333333333334,
+        "n_blocks": 176,
+        "k": 165,
+        "min_blocks_needed": 14,
+        "status": "OK"
+      },
+      "chosen": {
+        "method": "max_evt_conformal",
+        "threshold": 1.538295030593872,
+        "observed_events": 14,
+        "observed_rate_per_100h": 1.155624036979969,
+        "hours": 1211.4666666666667,
+        "poisson95_upper_per_100h": 1.8066106575669514
+      }
+    },
+    "warning_local": {
+      "empirical": {
+        "method": "empirical",
+        "threshold": 12.94240414758032,
+        "hours": 1384.5333333333333
+      },
+      "evt": {
+        "method": "evt",
+        "hours": 1384.5333333333333,
+        "threshold": 12.365435655537844,
+        "u": 6.748958811350565,
+        "base_quantile": 0.97,
+        "n_peaks": 26,
+        "lambda_u_per_100h": 1.87788906009245,
+        "xi": 0.0,
+        "sigma": 4.922528639430867,
+        "status": "OK",
+        "ks_pvalue": 0.5770079486313691
+      },
+      "conformal": {
+        "method": "conformal",
+        "threshold": 12.94240414758032,
+        "alpha_per_block": 0.04719999999999999,
+        "n_blocks": 176,
+        "k": 169,
+        "min_blocks_needed": 21,
+        "status": "OK"
+      },
+      "chosen": {
+        "method": "max_evt_conformal",
+        "threshold": 12.94240414758032,
+        "observed_events": 8,
+        "observed_rate_per_100h": 0.5778120184899845,
+        "hours": 1384.5333333333333,
+        "poisson95_upper_per_100h": 1.0425642610166828
+      }
+    },
+    "warning_judge": {
+      "empirical": {
+        "method": "empirical",
+        "threshold": 1.44477117061615,
+        "hours": 1211.4666666666667
+      },
+      "evt": {
+        "method": "evt",
+        "hours": 1211.4666666666667,
+        "threshold": 1.0522566555695092,
+        "u": 0.6727965414524071,
+        "base_quantile": 0.97,
+        "n_peaks": 26,
+        "lambda_u_per_100h": 2.1461589258199427,
+        "xi": 0.0,
+        "sigma": 0.8882338166236886,
+        "status": "OK",
+        "ks_pvalue": 0.20850052364592664
+      },
+      "conformal": {
+        "method": "conformal",
+        "threshold": 0.9267998933792114,
+        "alpha_per_block": 0.09636666666666668,
+        "n_blocks": 176,
+        "k": 160,
+        "min_blocks_needed": 10,
+        "status": "OK"
+      },
+      "chosen": {
+        "method": "max_evt_conformal",
+        "threshold": 1.0522566555695092,
+        "observed_events": 21,
+        "observed_rate_per_100h": 1.7334360554699537,
+        "hours": 1211.4666666666667,
+        "poisson95_upper_per_100h": 2.4961845111574035
+      }
+    },
+    "warning_union": {
+      "events": 25,
+      "hours": 1384.5333333333333,
+      "rate_per_100h": 1.805662557781202,
+      "poisson95_upper_per_100h": 2.521866345092744,
+      "budget_scale_steps": 0
+    }
+  },
+  "warning_union": {
+    "events": 28,
+    "hours": 1384.5333333333292,
+    "rate_per_100h": 2.022342064714952,
+    "poisson95_upper_per_100h": 2.7726960885519207,
+    "budget_per_100h": 2.0
+  }
+}

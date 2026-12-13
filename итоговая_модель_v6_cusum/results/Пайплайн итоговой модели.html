@@ -1,0 +1,82 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff;font-family:'DejaVu Sans',Arial,sans-serif;color:#1d2733}
+#w{width:1680px;padding:28px 30px 26px}
+h1{font-size:25px;font-weight:700;margin-bottom:4px}
+.sub{font-size:14px;color:#5a6672;margin-bottom:20px}
+.row{display:flex;align-items:stretch;gap:0}
+.col{display:flex;flex-direction:column;gap:12px}
+.box{border:1.5px solid #9aa7b4;border-radius:8px;background:#f6f8fa;padding:11px 13px}
+.box h3{font-size:15px;font-weight:700;margin-bottom:6px}
+.box p,.box li{font-size:12.5px;line-height:1.42;color:#2c3845}
+.box ul{padding-left:15px}
+.k{font-size:10.5px;font-weight:700;letter-spacing:.06em;color:#6b7783;text-transform:uppercase;margin-bottom:3px}
+.arrow{width:34px;display:flex;align-items:center;justify-content:center;color:#7d8996;font-size:24px;flex:none}
+.model{background:#eef4fb;border-color:#5b8fc7}
+.judge{background:#e8f0fb;border-color:#3f78b8}
+.dec{background:#fff7e6;border-color:#c48f00}
+.alarm{background:#fdecec;border-color:#c92a2a}
+.out{background:#eef7ef;border-color:#4f9a5a}
+.mono{font-family:'DejaVu Sans Mono',monospace;font-size:12px;background:#fff;border:1px solid #d5dbe1;border-radius:4px;padding:5px 7px;margin-top:6px;line-height:1.5}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;border-radius:3px;margin-right:4px}
+.tw{background:#f6e7b4;color:#7a5700}.ta{background:#f5d0d0;color:#8c1818}
+.fb{margin-top:10px;border:1.5px dashed #c48f00;border-radius:8px;padding:7px 12px;font-size:12.5px;color:#6b5000;background:#fffbf0}
+.metrics{display:flex;gap:10px;margin-top:16px}
+.m{flex:1;border:1.5px solid #c9d1d9;border-radius:8px;padding:9px 12px;background:#fafbfc}
+.m .v{font-size:21px;font-weight:700}
+.m .l{font-size:12px;color:#55616d;margin-top:2px;line-height:1.35}
+.note{font-size:11.5px;color:#6b7783;margin-top:10px}
+</style></head><body><div id="w">
+<h1>Итоговая модель: гибрид v6 + CUSUM с забыванием — пайплайн</h1>
+<div class="sub">Каждую минуту, в потоковом режиме (движок сервиса). Веса v6 не менялись; правило решения и пороги подобраны на непрерывной норме 2024 г.</div>
+
+<div class="row">
+ <div class="col" style="width:230px">
+  <div class="box"><div class="k">1 · вход</div><h3>Теги SCADA, раз в минуту</h3>
+   <ul><li>вибрация, 5 опор: Fc2 (КНД задн.), Fc3 (ТНД перед.), Fc4 + Fтк4 (КВД перед.), Fцс (суфлёр), VoГГ (корпус ГГ)</li>
+   <li>режим: N2, Qtg, T1, T4ср</li><li>V1, V2; масло T606, T638</li></ul></div>
+  <div class="box"><div class="k">2 · качество</div><h3>Контроль данных</h3>
+   <p>Сброс истории: разрыв, тег Bad, N2 ≤ 11 000, T600 вне диапазона, датчик «замёрз» 30 мин</p></div>
+ </div>
+ <div class="arrow">➜</div>
+ <div class="col" style="width:215px">
+  <div class="box"><div class="k">3 · окно</div><h3>Скользящее окно 360 мин</h3>
+   <ul><li>база — первые 60 мин окна</li><li>сдвиг каждую минуту</li><li>при сигнале база замораживается, окно растёт до 600 мин; отпуск после 30 мин нормы</li><li>прогрев 188 мин после сброса</li></ul></div>
+ </div>
+ <div class="arrow">➜</div>
+ <div class="col" style="width:300px">
+  <div class="box model"><div class="k">4а · ветвь</div><h3>Локальный детектор</h3>
+   <ul><li>6 каналов: изменение к базе окна минус ожидаемое по режиму (Ridge)</li><li>+ абсолютный уровень к норме 2024</li><li>→ отклонения 5 опор в σ, тренд τ за 90 мин, подозреваемая опора</li></ul></div>
+  <div class="box model"><div class="k">4б · ветвь</div><h3>Нейросеть</h3>
+   <ul><li>26 признаков × последние 60–180 мин</li><li>свёртки + внимание по каналам + GRU</li><li>→ «тяжесть» роста (обучена на синтетике: 0 — нет, 1 — рост ×2) и опора</li></ul></div>
+ </div>
+ <div class="arrow">➜</div>
+ <div class="col" style="width:250px">
+  <div class="box judge" style="flex:1"><div class="k">5 · объединение</div><h3>Мета-судья</h3>
+   <ul><li>9 признаков за последний час: два наибольших отклонения опор и разрыв между ними, тренд, оценка сети, согласие опор, длительность лидерства, скорость роста</li><li>GRU → <b>одна итоговая оценка</b></li><li>удержание 10 мин (минимум за 10 мин)</li><li>норма ≈ −3,2; выше — подозрительнее</li></ul></div>
+ </div>
+ <div class="arrow">➜</div>
+ <div class="col" style="width:330px">
+  <div class="box dec"><div class="k">6а · решение</div><h3><span class="tag tw">ПРЕДУПРЕЖДЕНИЕ</span> быстрый сигнал</h3>
+   <p>оценка судьи &gt; <b>0,36</b> ИЛИ тревога</p></div>
+  <div class="box alarm"><div class="k">6б · решение</div><h3><span class="tag ta">ТРЕВОГА</span> CUSUM с забыванием</h3>
+   <div class="mono">z = (оценка + 3,195) / 0,670<br>S = max(0; 0,99·S + z − 1)<br>тревога: S &gt; 254</div>
+   <p style="margin-top:6px">«Ведро с дыркой»: копит устойчивое превышение, мелкое и старое вытекает (полураспад ≈ 69 мин). Ровный уровень ниже −0,82 тревоги не даёт; при оценке ≈ 0 — тревога через ≈ 2 ч; гаснет сама.</p></div>
+ </div>
+ <div class="arrow">➜</div>
+ <div class="col" style="width:205px">
+  <div class="box out" style="flex:1"><div class="k">7 · выход</div><h3>Оператор и SCADA</h3>
+   <ul><li>состояние: норма / предупр. / тревога / прогрев / нет данных</li><li>подозреваемая опора: детектор + мнение сети, согласие</li><li>S/h — сколько до тревоги</li><li>окно тревоги: что выросло, что делать</li><li>журнал, теги OPC UA, заключение инженера</li></ul></div>
+ </div>
+</div>
+<div class="fb">⟲ Обратная связь: сигнал (предупреждение или тревога) замораживает базу окна (шаг 3), чтобы развивающийся дефект не «растворился» в базе.</div>
+
+<div class="metrics">
+ <div class="m"><div class="v">97,8 %</div><div class="l">найдено синтетических дефектов<br>(90 случаев, тест марта)</div></div>
+ <div class="m"><div class="v">93 / 138 мин</div><div class="l">задержка: предупреждение / тревога<br>(медиана от начала роста)</div></div>
+ <div class="m"><div class="v">0,76 / 100 ч</div><div class="l">ложных тревог на норме 2024;<br>тест марта — 0</div></div>
+ <div class="m"><div class="v">2,3–2,4 / 100 ч</div><div class="l">ложных тревог в апреле–мае<br>(цель 1 — сезонность остаётся)</div></div>
+ <div class="m"><div class="v">10:56 · 20:41</div><div class="l">тревога на КС-1 и КС-2<br>(за 3,2 и 2,0 ч до отметок)</div></div>
+</div>
+<div class="note">Метрики без заморозки базы окна; проверка с заморозкой выполняется. Дефекты для метрик синтетические, отметки КС не подтверждены.</div>
+</div></body></html>

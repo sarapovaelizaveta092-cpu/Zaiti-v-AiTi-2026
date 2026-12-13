@@ -1,0 +1,85 @@
+{
+  "name": "Итоговая модель: гибрид v6 + CUSUM с забыванием по оценке мета-судьи",
+  "parameters": {
+    "m0": -3.195307493209839,
+    "s0": 0.6697091131210327,
+    "k": 1.0,
+    "lambda": 0.99,
+    "h": 253.99809874051422,
+    "block_minutes": 360,
+    "thr_judge_warn": 0.3613739713115246
+  },
+  "rule": "S_t = max(0, lambda*S_(t-1) + (judge_t - m0)/s0 - k); S = 0 без оценки; тревога: S > h",
+  "silent_level_judge": -0.8245499656694233,
+  "calibration": {
+    "scores": "потоковые оценки v6: движок hybrid_service/service/engine.py, окно 360 мин, заморозка базы выключена",
+    "normal_period": "2024-01-09 … 2024-06-03 без теста марта (18–31.03.2024)",
+    "pool_hours": 1842.9,
+    "m0_s0": "медиана и 1.4826*MAD оценки судьи на пуле нормы",
+    "h": "max(EVT, conformal) по кускам 24 ч непрерывного ряда, бюджет 1 тревога / 100 ч",
+    "k_lambda": "k = 1 и lambda = 0.99 фиксированы; lambda выбрана из {1, 0.995, 0.99} в потоковом эксперименте"
+  },
+  "model_weights": {
+    "dir": "model",
+    "frozen_policy_v6_sha256": "0e3ed4e44e795fd22858a3896fab4ff938eceb39cfff17b02a5e82fccf3af50b",
+    "net6.pt": "781ee49839cef9d419c7cd87fa566df8950770734af288bd0951689f11cd3a60",
+    "judge6.pt": "9cc27bb3f4c27f16bdd4eb0b903795ca35681ed8088af1433a973cd6d4080b02",
+    "local_branch.npz": "1c8c25994e636677bcc64b6ab59afe9abd85acb81a7e984a33cd34109eee717b"
+  },
+  "validation_stream": {
+    "march_test_false_per_100h": 0.0,
+    "march_test_hours": 228.9,
+    "pool_false_per_100h": 0.76,
+    "median_alarm_minutes": 148,
+    "leave_one_month_out_false_per_100h": {
+      "01": 0.21,
+      "02": 0.0,
+      "03": 0.0,
+      "04": 2.27,
+      "05": 2.38,
+      "06": 0.0
+    },
+    "synthetic_march_test": {
+      "cases": 90,
+      "found": 0.978,
+      "delay_median_min": 138,
+      "delay_p90_min": 224
+    },
+    "KS": {
+      "КС-1": {
+        "ready": "10:07",
+        "alarm": "10:56",
+        "reference": "14:08"
+      },
+      "КС-2": {
+        "ready": "09:07",
+        "alarm": "20:41",
+        "reference": "22:41"
+      }
+    }
+  },
+  "threshold_selection_uses_test_or_KS": false,
+  "limitations": [
+    "дефекты синтетические, норма не размечена, отметки КС не подтверждены",
+    "апрель–май: 2,3–2,4 ложных тревоги / 100 ч при цели 1",
+    "параметры действительны при выключенной заморозке базы окна"
+  ],
+  "warning": {
+    "rule": "предупреждение: judge > thr_judge_warn ИЛИ тревога CUSUM",
+    "thr_judge_warn": 0.3613739713115246,
+    "calibration": "max(EVT, conformal) по кускам 24 ч потоковой нормы (пул без теста марта), бюджет 2 события / 100 ч вместе с тревогами (бюджет порога ужимается, пока объединение не уложится)",
+    "validation_stream": {
+      "pool_events_per_100h": 1.9,
+      "march_test_events_per_100h": 0.0,
+      "synthetic_found": 0.978,
+      "synthetic_delay_median_min": 93,
+      "KS-1": "10:07",
+      "KS-2": "20:41"
+    }
+  },
+  "base_freeze": {
+    "setting": "выключить",
+    "reason": "проверено в потоке: с заморозкой ложные тревоги на пуле 0,76 → 1,09 / 100 ч (апрель 1,23→1,53, май 1,73→2,69), медианная длительность 148 → 189 мин; находка синтетики, задержка и времена КС без изменений",
+    "synthetic_checked": "88 из 90 случаев"
+  }
+}

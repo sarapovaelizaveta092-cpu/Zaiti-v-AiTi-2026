@@ -1,0 +1,17 @@
+norm 17 590
+syn 0 722
+syn 6 852
+syn 12 978
+syn 18 1106
+syn 24 1231
+syn 30 1358
+syn 36 1460
+syn 42 1557
+syn 48 1649
+syn 54 1740
+syn 60 1832
+syn 66 1923
+syn 72 2018
+syn 78 2111
+syn 84 2204
+worker done 5

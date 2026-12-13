@@ -1,0 +1,5 @@
+split,level,monitoring_hours,events,events_per_100h,poisson95_upper_per_100h
+calibration (в пуле),warning,188.8,0,0.0,1.586722602518003
+calibration (в пуле),alarm,165.2,0,0.0,1.8133972600205748
+test,warning,180.93333333333334,0,0.0,1.655710541757916
+test,alarm,158.31666666666666,0,0.0,1.8922406191519043

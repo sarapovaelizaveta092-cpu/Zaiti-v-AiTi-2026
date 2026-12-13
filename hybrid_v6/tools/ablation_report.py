@@ -3,17 +3,27 @@
 (EVT + conformal, бюджет 1 тревога / 100 ч). Источники: evaluate_v6.py и calibrate_nn_primary.py."""
 import pandas as pd
 
-EV, NP = "outputs_v6/evaluation_v6", "outputs_v6/nn_primary"
+from pathlib import Path
+EV, NP, CU = "outputs_v6/evaluation_v6", "outputs_v6/nn_primary", "outputs_v6/cusum"
 NAMES = {"hybrid_local": "1. только детектор",
          "hybrid_nn": "2. только нейросеть",
          "hybrid_judge": "3. судья решает (было)",
-         "nn_primary": "4. сеть решает + судья-фильтр"}
+         "nn_primary": "4. сеть решает + судья-фильтр",
+         "cusum": "5. CUSUM по оценке судьи"}
 
 old = pd.read_csv(f"{EV}/event_metrics_crossfold.csv")
 new = pd.read_csv(f"{NP}/event_metrics_crossfold.csv")
 new = new[new.level == "alarm"].assign(score="nn_primary")
 cols = ["score", "kind", "event_recall", "delay_median_min", "false_per_100h"]
-allm = pd.concat([old[old.score.isin(NAMES)][cols], new[cols]], ignore_index=True)
+parts = [old[old.score.isin(NAMES)][cols], new[cols]]
+has_cusum = Path(f"{CU}/event_metrics_crossfold.csv").exists()
+if has_cusum:
+    cu = pd.read_csv(f"{CU}/event_metrics_crossfold.csv")
+    cu_alarm = cu[cu.variant == "cusum_alarm"].copy()  # итог «все дефекты» = строка kind -1
+    parts.append(cu_alarm.assign(score="cusum")[cols])
+else:
+    NAMES.pop("cusum")
+allm = pd.concat(parts, ignore_index=True)
 
 total = allm[allm.kind == -1].set_index("score").loc[list(NAMES)]
 table = pd.DataFrame({
@@ -37,3 +47,13 @@ anyw = pd.read_csv(f"{NP}/event_metrics_crossfold.csv")
 anyw = anyw[(anyw.level == "warning") & (anyw.kind == -1)].iloc[0]
 print(f"\nВариант 4, любой сигнал (тревога или предупреждение): "
       f"{anyw.event_recall*100:.1f} % при {anyw.false_per_100h:.2f} ложных/100 ч")
+if has_cusum:
+    w = cu[(cu.variant == "cusum_warning") & (cu.kind == -1)].iloc[0]
+    rec, fr = w.event_recall, w.false_per_100h
+    print(f"Вариант 5, любой сигнал (тревога CUSUM или предупреждение v6): {rec*100:.1f} % при {fr:.2f} ложных/100 ч")
+    st = pd.read_csv(f"{CU}/recall_by_strength.csv")
+    st = st[st.variant.isin(["judge_threshold_alarm", "cusum_alarm"])]
+    piv = (st.pivot(index="variant", columns="strength", values="event_recall")*100).round(1)
+    piv.index = [{"judge_threshold_alarm": "3. судья, порог", "cusum_alarm": "5. CUSUM"}[i] for i in piv.index]
+    print("\nНайдено по силе дефекта (тревога), %\n")
+    print(piv[[c for c in ["слабые (< 1,5×)", "средние (1,5–2×)", "сильные (≥ 2×)"] if c in piv]].to_string())

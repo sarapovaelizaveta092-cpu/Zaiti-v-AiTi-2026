@@ -1,0 +1,631 @@
+variant,case,kind,strength,detected,delay,false_before_onset,ready_before_onset
+v6_threshold,0,1,сильные (≥ 2×),True,94.0,0,True
+cusum_global,0,1,сильные (≥ 2×),True,219.0,0,True
+cusum_forget_0.995,0,1,сильные (≥ 2×),True,144.0,0,True
+cusum_forget_0.99,0,1,сильные (≥ 2×),True,126.0,0,True
+cusum_lag_6-3,0,1,сильные (≥ 2×),True,146.0,0,True
+cusum_lag_12-6,0,1,сильные (≥ 2×),True,183.0,0,True
+v6_threshold_frozen,0,1,сильные (≥ 2×),True,112.0,0,True
+v6_threshold,1,1,сильные (≥ 2×),True,86.0,0,True
+cusum_global,1,1,сильные (≥ 2×),True,180.0,0,True
+cusum_forget_0.995,1,1,сильные (≥ 2×),True,126.0,0,True
+cusum_forget_0.99,1,1,сильные (≥ 2×),True,111.0,0,True
+cusum_lag_6-3,1,1,сильные (≥ 2×),True,133.0,0,True
+cusum_lag_12-6,1,1,сильные (≥ 2×),True,153.0,0,True
+v6_threshold_frozen,1,1,сильные (≥ 2×),True,104.0,0,True
+v6_threshold,2,1,"средние (1,5–2×)",True,94.0,0,True
+cusum_global,2,1,"средние (1,5–2×)",True,264.0,0,True
+cusum_forget_0.995,2,1,"средние (1,5–2×)",True,175.0,0,True
+cusum_forget_0.99,2,1,"средние (1,5–2×)",True,141.0,0,True
+cusum_lag_6-3,2,1,"средние (1,5–2×)",True,172.0,0,True
+cusum_lag_12-6,2,1,"средние (1,5–2×)",True,316.0,0,True
+v6_threshold_frozen,2,1,"средние (1,5–2×)",True,275.0,0,True
+v6_threshold,3,1,сильные (≥ 2×),True,95.0,0,True
+cusum_global,3,1,сильные (≥ 2×),True,200.0,0,True
+cusum_forget_0.995,3,1,сильные (≥ 2×),True,140.0,0,True
+cusum_forget_0.99,3,1,сильные (≥ 2×),True,124.0,0,True
+cusum_lag_6-3,3,1,сильные (≥ 2×),True,166.0,0,True
+cusum_lag_12-6,3,1,сильные (≥ 2×),True,182.0,0,True
+v6_threshold_frozen,3,1,сильные (≥ 2×),True,132.0,0,True
+v6_threshold,4,1,сильные (≥ 2×),True,75.0,0,True
+cusum_global,4,1,сильные (≥ 2×),True,184.0,0,True
+cusum_forget_0.995,4,1,сильные (≥ 2×),True,122.0,0,True
+cusum_forget_0.99,4,1,сильные (≥ 2×),True,105.0,0,True
+cusum_lag_6-3,4,1,сильные (≥ 2×),True,130.0,0,True
+cusum_lag_12-6,4,1,сильные (≥ 2×),True,172.0,0,True
+v6_threshold_frozen,4,1,сильные (≥ 2×),True,90.0,0,True
+v6_threshold,5,1,сильные (≥ 2×),True,119.0,0,True
+cusum_global,5,1,сильные (≥ 2×),True,220.0,0,True
+cusum_forget_0.995,5,1,сильные (≥ 2×),True,159.0,0,True
+cusum_forget_0.99,5,1,сильные (≥ 2×),True,139.0,0,True
+cusum_lag_6-3,5,1,сильные (≥ 2×),True,157.0,0,True
+cusum_lag_12-6,5,1,сильные (≥ 2×),True,188.0,0,True
+v6_threshold_frozen,5,1,сильные (≥ 2×),True,147.0,0,True
+v6_threshold,6,1,сильные (≥ 2×),True,66.0,0,True
+cusum_global,6,1,сильные (≥ 2×),True,190.0,0,True
+cusum_forget_0.995,6,1,сильные (≥ 2×),True,120.0,0,True
+cusum_forget_0.99,6,1,сильные (≥ 2×),True,102.0,0,True
+cusum_lag_6-3,6,1,сильные (≥ 2×),True,138.0,0,True
+cusum_lag_12-6,6,1,сильные (≥ 2×),True,154.0,0,True
+v6_threshold_frozen,6,1,сильные (≥ 2×),True,83.0,0,True
+v6_threshold,7,1,сильные (≥ 2×),True,101.0,0,True
+cusum_global,7,1,сильные (≥ 2×),True,204.0,0,True
+cusum_forget_0.995,7,1,сильные (≥ 2×),True,146.0,0,True
+cusum_forget_0.99,7,1,сильные (≥ 2×),True,132.0,0,True
+cusum_lag_6-3,7,1,сильные (≥ 2×),True,156.0,0,True
+cusum_lag_12-6,7,1,сильные (≥ 2×),True,185.0,0,True
+v6_threshold_frozen,7,1,сильные (≥ 2×),True,108.0,0,True
+v6_threshold,8,1,"средние (1,5–2×)",True,122.0,0,True
+cusum_global,8,1,"средние (1,5–2×)",True,275.0,0,True
+cusum_forget_0.995,8,1,"средние (1,5–2×)",True,172.0,0,True
+cusum_forget_0.99,8,1,"средние (1,5–2×)",True,152.0,0,True
+cusum_lag_6-3,8,1,"средние (1,5–2×)",True,211.0,0,True
+cusum_lag_12-6,8,1,"средние (1,5–2×)",True,254.0,0,True
+v6_threshold_frozen,8,1,"средние (1,5–2×)",True,141.0,0,True
+v6_threshold,9,1,"средние (1,5–2×)",True,110.0,0,True
+cusum_global,9,1,"средние (1,5–2×)",True,226.0,0,True
+cusum_forget_0.995,9,1,"средние (1,5–2×)",True,161.0,0,True
+cusum_forget_0.99,9,1,"средние (1,5–2×)",True,144.0,0,True
+cusum_lag_6-3,9,1,"средние (1,5–2×)",True,168.0,0,True
+cusum_lag_12-6,9,1,"средние (1,5–2×)",True,223.0,0,True
+v6_threshold_frozen,9,1,"средние (1,5–2×)",True,155.0,0,True
+v6_threshold,10,1,"средние (1,5–2×)",True,148.0,0,True
+cusum_global,10,1,"средние (1,5–2×)",True,258.0,0,True
+cusum_forget_0.995,10,1,"средние (1,5–2×)",True,192.0,0,True
+cusum_forget_0.99,10,1,"средние (1,5–2×)",True,175.0,0,True
+cusum_lag_6-3,10,1,"средние (1,5–2×)",True,199.0,0,True
+cusum_lag_12-6,10,1,"средние (1,5–2×)",True,247.0,0,True
+v6_threshold_frozen,10,1,"средние (1,5–2×)",True,166.0,0,True
+v6_threshold,11,1,сильные (≥ 2×),True,84.0,0,True
+cusum_global,11,1,сильные (≥ 2×),True,192.0,0,True
+cusum_forget_0.995,11,1,сильные (≥ 2×),True,137.0,0,True
+cusum_forget_0.99,11,1,сильные (≥ 2×),True,121.0,0,True
+cusum_lag_6-3,11,1,сильные (≥ 2×),True,141.0,0,True
+cusum_lag_12-6,11,1,сильные (≥ 2×),True,166.0,0,True
+v6_threshold_frozen,11,1,сильные (≥ 2×),True,116.0,0,True
+v6_threshold,12,1,сильные (≥ 2×),True,56.0,0,True
+cusum_global,12,1,сильные (≥ 2×),True,149.0,0,True
+cusum_forget_0.995,12,1,сильные (≥ 2×),True,101.0,0,True
+cusum_forget_0.99,12,1,сильные (≥ 2×),True,88.0,0,True
+cusum_lag_6-3,12,1,сильные (≥ 2×),True,130.0,0,True
+cusum_lag_12-6,12,1,сильные (≥ 2×),True,132.0,0,True
+v6_threshold_frozen,12,1,сильные (≥ 2×),True,66.0,0,True
+v6_threshold,13,1,"средние (1,5–2×)",True,92.0,0,True
+cusum_global,13,1,"средние (1,5–2×)",True,229.0,0,True
+cusum_forget_0.995,13,1,"средние (1,5–2×)",True,148.0,0,True
+cusum_forget_0.99,13,1,"средние (1,5–2×)",True,131.0,0,True
+cusum_lag_6-3,13,1,"средние (1,5–2×)",True,150.0,0,True
+cusum_lag_12-6,13,1,"средние (1,5–2×)",True,188.0,0,True
+v6_threshold_frozen,13,1,"средние (1,5–2×)",True,128.0,0,True
+v6_threshold,14,1,сильные (≥ 2×),True,142.0,0,True
+cusum_global,14,1,сильные (≥ 2×),True,243.0,0,True
+cusum_forget_0.995,14,1,сильные (≥ 2×),True,174.0,0,True
+cusum_forget_0.99,14,1,сильные (≥ 2×),True,155.0,0,True
+cusum_lag_6-3,14,1,сильные (≥ 2×),True,177.0,0,True
+cusum_lag_12-6,14,1,сильные (≥ 2×),True,220.0,0,True
+v6_threshold_frozen,14,1,сильные (≥ 2×),True,194.0,0,True
+v6_threshold,15,1,сильные (≥ 2×),True,90.0,0,True
+cusum_global,15,1,сильные (≥ 2×),True,195.0,0,True
+cusum_forget_0.995,15,1,сильные (≥ 2×),True,135.0,0,True
+cusum_forget_0.99,15,1,сильные (≥ 2×),True,119.0,0,True
+cusum_lag_6-3,15,1,сильные (≥ 2×),True,152.0,0,True
+cusum_lag_12-6,15,1,сильные (≥ 2×),True,177.0,0,True
+v6_threshold_frozen,15,1,сильные (≥ 2×),True,94.0,0,True
+v6_threshold,16,1,"средние (1,5–2×)",True,112.0,0,True
+cusum_global,16,1,"средние (1,5–2×)",True,240.0,0,True
+cusum_forget_0.995,16,1,"средние (1,5–2×)",True,162.0,0,True
+cusum_forget_0.99,16,1,"средние (1,5–2×)",True,144.0,0,True
+cusum_lag_6-3,16,1,"средние (1,5–2×)",True,167.0,0,True
+cusum_lag_12-6,16,1,"средние (1,5–2×)",True,203.0,0,True
+v6_threshold_frozen,16,1,"средние (1,5–2×)",True,141.0,0,True
+v6_threshold,17,1,"средние (1,5–2×)",True,145.0,0,True
+cusum_global,17,1,"средние (1,5–2×)",True,307.0,0,True
+cusum_forget_0.995,17,1,"средние (1,5–2×)",True,211.0,0,True
+cusum_forget_0.99,17,1,"средние (1,5–2×)",True,183.0,0,True
+cusum_lag_6-3,17,1,"средние (1,5–2×)",True,219.0,0,True
+cusum_lag_12-6,17,1,"средние (1,5–2×)",True,260.0,0,True
+v6_threshold_frozen,17,1,"средние (1,5–2×)",True,161.0,0,True
+v6_threshold,18,1,сильные (≥ 2×),True,64.0,0,True
+cusum_global,18,1,сильные (≥ 2×),True,165.0,0,True
+cusum_forget_0.995,18,1,сильные (≥ 2×),True,107.0,0,True
+cusum_forget_0.99,18,1,сильные (≥ 2×),True,94.0,0,True
+cusum_lag_6-3,18,1,сильные (≥ 2×),True,113.0,0,True
+cusum_lag_12-6,18,1,сильные (≥ 2×),True,141.0,0,True
+v6_threshold_frozen,18,1,сильные (≥ 2×),True,74.0,0,True
+v6_threshold,19,1,сильные (≥ 2×),True,85.0,0,True
+cusum_global,19,1,сильные (≥ 2×),True,203.0,0,True
+cusum_forget_0.995,19,1,сильные (≥ 2×),True,135.0,0,True
+cusum_forget_0.99,19,1,сильные (≥ 2×),True,118.0,0,True
+cusum_lag_6-3,19,1,сильные (≥ 2×),True,166.0,0,True
+cusum_lag_12-6,19,1,сильные (≥ 2×),True,196.0,0,True
+v6_threshold_frozen,19,1,сильные (≥ 2×),True,118.0,0,True
+v6_threshold,20,1,"средние (1,5–2×)",True,156.0,0,True
+cusum_global,20,1,"средние (1,5–2×)",True,312.0,0,True
+cusum_forget_0.995,20,1,"средние (1,5–2×)",True,211.0,0,True
+cusum_forget_0.99,20,1,"средние (1,5–2×)",True,188.0,0,True
+cusum_lag_6-3,20,1,"средние (1,5–2×)",True,213.0,0,True
+cusum_lag_12-6,20,1,"средние (1,5–2×)",True,250.0,0,True
+v6_threshold_frozen,20,1,"средние (1,5–2×)",False,,0,True
+v6_threshold,21,1,"слабые (< 1,5×)",True,176.0,0,True
+cusum_global,21,1,"слабые (< 1,5×)",True,463.0,0,True
+cusum_forget_0.995,21,1,"слабые (< 1,5×)",True,254.0,0,True
+cusum_forget_0.99,21,1,"слабые (< 1,5×)",True,229.0,0,True
+cusum_lag_6-3,21,1,"слабые (< 1,5×)",True,247.0,0,True
+cusum_lag_12-6,21,1,"слабые (< 1,5×)",True,346.0,0,True
+v6_threshold_frozen,21,1,"слабые (< 1,5×)",False,,0,True
+v6_threshold,22,1,сильные (≥ 2×),True,89.0,0,True
+cusum_global,22,1,сильные (≥ 2×),True,202.0,0,True
+cusum_forget_0.995,22,1,сильные (≥ 2×),True,137.0,0,True
+cusum_forget_0.99,22,1,сильные (≥ 2×),True,122.0,0,True
+cusum_lag_6-3,22,1,сильные (≥ 2×),True,140.0,0,True
+cusum_lag_12-6,22,1,сильные (≥ 2×),True,174.0,0,True
+v6_threshold_frozen,22,1,сильные (≥ 2×),True,97.0,0,True
+v6_threshold,23,1,сильные (≥ 2×),True,91.0,0,True
+cusum_global,23,1,сильные (≥ 2×),True,215.0,0,True
+cusum_forget_0.995,23,1,сильные (≥ 2×),True,151.0,0,True
+cusum_forget_0.99,23,1,сильные (≥ 2×),True,134.0,0,True
+cusum_lag_6-3,23,1,сильные (≥ 2×),True,152.0,0,True
+cusum_lag_12-6,23,1,сильные (≥ 2×),True,179.0,0,True
+v6_threshold_frozen,23,1,сильные (≥ 2×),True,100.0,0,True
+v6_threshold,24,1,"средние (1,5–2×)",True,144.0,0,True
+cusum_global,24,1,"средние (1,5–2×)",True,286.0,0,True
+cusum_forget_0.995,24,1,"средние (1,5–2×)",True,209.0,0,True
+cusum_forget_0.99,24,1,"средние (1,5–2×)",True,190.0,0,True
+cusum_lag_6-3,24,1,"средние (1,5–2×)",True,207.0,0,True
+cusum_lag_12-6,24,1,"средние (1,5–2×)",True,243.0,0,True
+v6_threshold_frozen,24,1,"средние (1,5–2×)",True,192.0,0,True
+v6_threshold,25,1,сильные (≥ 2×),True,85.0,0,True
+cusum_global,25,1,сильные (≥ 2×),True,188.0,0,True
+cusum_forget_0.995,25,1,сильные (≥ 2×),True,132.0,0,True
+cusum_forget_0.99,25,1,сильные (≥ 2×),True,115.0,0,True
+cusum_lag_6-3,25,1,сильные (≥ 2×),True,143.0,0,True
+cusum_lag_12-6,25,1,сильные (≥ 2×),True,188.0,0,True
+v6_threshold_frozen,25,1,сильные (≥ 2×),True,121.0,0,True
+v6_threshold,26,1,"слабые (< 1,5×)",True,123.0,0,True
+cusum_global,26,1,"слабые (< 1,5×)",True,284.0,0,True
+cusum_forget_0.995,26,1,"слабые (< 1,5×)",True,191.0,0,True
+cusum_forget_0.99,26,1,"слабые (< 1,5×)",True,166.0,0,True
+cusum_lag_6-3,26,1,"слабые (< 1,5×)",True,227.0,0,True
+cusum_lag_12-6,26,1,"слабые (< 1,5×)",True,274.0,0,True
+v6_threshold_frozen,26,1,"слабые (< 1,5×)",True,315.0,0,True
+v6_threshold,27,1,"средние (1,5–2×)",True,103.0,0,True
+cusum_global,27,1,"средние (1,5–2×)",True,242.0,0,True
+cusum_forget_0.995,27,1,"средние (1,5–2×)",True,160.0,0,True
+cusum_forget_0.99,27,1,"средние (1,5–2×)",True,138.0,0,True
+cusum_lag_6-3,27,1,"средние (1,5–2×)",True,170.0,0,True
+cusum_lag_12-6,27,1,"средние (1,5–2×)",True,197.0,0,True
+v6_threshold_frozen,27,1,"средние (1,5–2×)",True,168.0,0,True
+v6_threshold,28,1,сильные (≥ 2×),True,80.0,0,True
+cusum_global,28,1,сильные (≥ 2×),True,185.0,0,True
+cusum_forget_0.995,28,1,сильные (≥ 2×),True,127.0,0,True
+cusum_forget_0.99,28,1,сильные (≥ 2×),True,111.0,0,True
+cusum_lag_6-3,28,1,сильные (≥ 2×),True,139.0,0,True
+cusum_lag_12-6,28,1,сильные (≥ 2×),True,166.0,0,True
+v6_threshold_frozen,28,1,сильные (≥ 2×),True,101.0,0,True
+v6_threshold,29,1,"средние (1,5–2×)",True,266.0,0,True
+cusum_global,29,1,"средние (1,5–2×)",False,,0,True
+cusum_forget_0.995,29,1,"средние (1,5–2×)",True,218.0,0,True
+cusum_forget_0.99,29,1,"средние (1,5–2×)",True,192.0,0,True
+cusum_lag_6-3,29,1,"средние (1,5–2×)",True,222.0,0,True
+cusum_lag_12-6,29,1,"средние (1,5–2×)",True,260.0,0,True
+v6_threshold_frozen,29,1,"средние (1,5–2×)",False,,0,True
+v6_threshold,30,2,сильные (≥ 2×),True,154.0,0,True
+cusum_global,30,2,сильные (≥ 2×),True,261.0,0,True
+cusum_forget_0.995,30,2,сильные (≥ 2×),True,196.0,0,True
+cusum_forget_0.99,30,2,сильные (≥ 2×),True,177.0,0,True
+cusum_lag_6-3,30,2,сильные (≥ 2×),True,199.0,0,True
+cusum_lag_12-6,30,2,сильные (≥ 2×),True,229.0,0,True
+v6_threshold_frozen,30,2,сильные (≥ 2×),True,193.0,0,True
+v6_threshold,31,2,сильные (≥ 2×),True,147.0,0,True
+cusum_global,31,2,сильные (≥ 2×),True,252.0,0,True
+cusum_forget_0.995,31,2,сильные (≥ 2×),True,183.0,0,True
+cusum_forget_0.99,31,2,сильные (≥ 2×),True,164.0,0,True
+cusum_lag_6-3,31,2,сильные (≥ 2×),True,192.0,0,True
+cusum_lag_12-6,31,2,сильные (≥ 2×),True,214.0,0,True
+v6_threshold_frozen,31,2,сильные (≥ 2×),True,177.0,0,True
+v6_threshold,32,2,сильные (≥ 2×),True,144.0,0,True
+cusum_global,32,2,сильные (≥ 2×),True,273.0,0,True
+cusum_forget_0.995,32,2,сильные (≥ 2×),True,194.0,0,True
+cusum_forget_0.99,32,2,сильные (≥ 2×),True,175.0,0,True
+cusum_lag_6-3,32,2,сильные (≥ 2×),True,207.0,0,True
+cusum_lag_12-6,32,2,сильные (≥ 2×),True,251.0,0,True
+v6_threshold_frozen,32,2,сильные (≥ 2×),True,221.0,0,True
+v6_threshold,33,2,"средние (1,5–2×)",False,,0,True
+cusum_global,33,2,"средние (1,5–2×)",False,,0,True
+cusum_forget_0.995,33,2,"средние (1,5–2×)",False,,0,True
+cusum_forget_0.99,33,2,"средние (1,5–2×)",False,,0,True
+cusum_lag_6-3,33,2,"средние (1,5–2×)",False,,0,True
+cusum_lag_12-6,33,2,"средние (1,5–2×)",False,,0,True
+v6_threshold_frozen,33,2,"средние (1,5–2×)",False,,0,True
+v6_threshold,34,2,сильные (≥ 2×),True,178.0,0,True
+cusum_global,34,2,сильные (≥ 2×),True,291.0,0,True
+cusum_forget_0.995,34,2,сильные (≥ 2×),True,213.0,0,True
+cusum_forget_0.99,34,2,сильные (≥ 2×),True,194.0,0,True
+cusum_lag_6-3,34,2,сильные (≥ 2×),True,217.0,0,True
+cusum_lag_12-6,34,2,сильные (≥ 2×),True,256.0,0,True
+v6_threshold_frozen,34,2,сильные (≥ 2×),True,205.0,0,True
+v6_threshold,35,2,сильные (≥ 2×),True,126.0,0,True
+cusum_global,35,2,сильные (≥ 2×),True,232.0,0,True
+cusum_forget_0.995,35,2,сильные (≥ 2×),True,167.0,0,True
+cusum_forget_0.99,35,2,сильные (≥ 2×),True,150.0,0,True
+cusum_lag_6-3,35,2,сильные (≥ 2×),True,175.0,0,True
+cusum_lag_12-6,35,2,сильные (≥ 2×),True,217.0,0,True
+v6_threshold_frozen,35,2,сильные (≥ 2×),True,154.0,0,True
+v6_threshold,36,2,сильные (≥ 2×),True,158.0,0,True
+cusum_global,36,2,сильные (≥ 2×),True,281.0,0,True
+cusum_forget_0.995,36,2,сильные (≥ 2×),True,197.0,0,True
+cusum_forget_0.99,36,2,сильные (≥ 2×),True,176.0,0,True
+cusum_lag_6-3,36,2,сильные (≥ 2×),True,223.0,0,True
+cusum_lag_12-6,36,2,сильные (≥ 2×),True,251.0,0,True
+v6_threshold_frozen,36,2,сильные (≥ 2×),True,237.0,0,True
+v6_threshold,37,2,"слабые (< 1,5×)",True,249.0,0,True
+cusum_global,37,2,"слабые (< 1,5×)",False,,0,True
+cusum_forget_0.995,37,2,"слабые (< 1,5×)",True,256.0,0,True
+cusum_forget_0.99,37,2,"слабые (< 1,5×)",True,236.0,0,True
+cusum_lag_6-3,37,2,"слабые (< 1,5×)",True,261.0,0,True
+cusum_lag_12-6,37,2,"слабые (< 1,5×)",False,,0,True
+v6_threshold_frozen,37,2,"слабые (< 1,5×)",False,,0,True
+v6_threshold,38,2,"средние (1,5–2×)",True,112.0,0,True
+cusum_global,38,2,"средние (1,5–2×)",True,250.0,0,True
+cusum_forget_0.995,38,2,"средние (1,5–2×)",True,187.0,0,True
+cusum_forget_0.99,38,2,"средние (1,5–2×)",True,169.0,0,True
+cusum_lag_6-3,38,2,"средние (1,5–2×)",True,203.0,0,True
+cusum_lag_12-6,38,2,"средние (1,5–2×)",True,231.0,0,True
+v6_threshold_frozen,38,2,"средние (1,5–2×)",True,166.0,0,True
+v6_threshold,39,2,"средние (1,5–2×)",True,195.0,0,True
+cusum_global,39,2,"средние (1,5–2×)",True,321.0,0,True
+cusum_forget_0.995,39,2,"средние (1,5–2×)",True,243.0,0,True
+cusum_forget_0.99,39,2,"средние (1,5–2×)",True,223.0,0,True
+cusum_lag_6-3,39,2,"средние (1,5–2×)",True,237.0,0,True
+cusum_lag_12-6,39,2,"средние (1,5–2×)",True,287.0,0,True
+v6_threshold_frozen,39,2,"средние (1,5–2×)",True,212.0,0,True
+v6_threshold,40,2,сильные (≥ 2×),True,136.0,0,True
+cusum_global,40,2,сильные (≥ 2×),True,244.0,0,True
+cusum_forget_0.995,40,2,сильные (≥ 2×),True,172.0,0,True
+cusum_forget_0.99,40,2,сильные (≥ 2×),True,155.0,0,True
+cusum_lag_6-3,40,2,сильные (≥ 2×),True,168.0,0,True
+cusum_lag_12-6,40,2,сильные (≥ 2×),True,198.0,0,True
+v6_threshold_frozen,40,2,сильные (≥ 2×),True,159.0,0,True
+v6_threshold,41,2,сильные (≥ 2×),True,166.0,0,True
+cusum_global,41,2,сильные (≥ 2×),True,267.0,0,True
+cusum_forget_0.995,41,2,сильные (≥ 2×),True,210.0,0,True
+cusum_forget_0.99,41,2,сильные (≥ 2×),True,194.0,0,True
+cusum_lag_6-3,41,2,сильные (≥ 2×),True,216.0,0,True
+cusum_lag_12-6,41,2,сильные (≥ 2×),True,250.0,0,True
+v6_threshold_frozen,41,2,сильные (≥ 2×),True,182.0,0,True
+v6_threshold,42,2,сильные (≥ 2×),True,143.0,0,True
+cusum_global,42,2,сильные (≥ 2×),True,251.0,0,True
+cusum_forget_0.995,42,2,сильные (≥ 2×),True,183.0,0,True
+cusum_forget_0.99,42,2,сильные (≥ 2×),True,164.0,0,True
+cusum_lag_6-3,42,2,сильные (≥ 2×),True,191.0,0,True
+cusum_lag_12-6,42,2,сильные (≥ 2×),True,212.0,0,True
+v6_threshold_frozen,42,2,сильные (≥ 2×),True,176.0,0,True
+v6_threshold,43,2,сильные (≥ 2×),True,141.0,0,True
+cusum_global,43,2,сильные (≥ 2×),True,256.0,0,True
+cusum_forget_0.995,43,2,сильные (≥ 2×),True,184.0,0,True
+cusum_forget_0.99,43,2,сильные (≥ 2×),True,163.0,0,True
+cusum_lag_6-3,43,2,сильные (≥ 2×),True,188.0,0,True
+cusum_lag_12-6,43,2,сильные (≥ 2×),True,210.0,0,True
+v6_threshold_frozen,43,2,сильные (≥ 2×),True,197.0,0,True
+v6_threshold,44,2,"средние (1,5–2×)",True,230.0,0,True
+cusum_global,44,2,"средние (1,5–2×)",True,359.0,0,True
+cusum_forget_0.995,44,2,"средние (1,5–2×)",True,282.0,0,True
+cusum_forget_0.99,44,2,"средние (1,5–2×)",True,264.0,0,True
+cusum_lag_6-3,44,2,"средние (1,5–2×)",True,275.0,0,True
+cusum_lag_12-6,44,2,"средние (1,5–2×)",True,309.0,0,True
+v6_threshold_frozen,44,2,"средние (1,5–2×)",True,331.0,0,True
+v6_threshold,45,2,сильные (≥ 2×),True,145.0,0,True
+cusum_global,45,2,сильные (≥ 2×),True,261.0,0,True
+cusum_forget_0.995,45,2,сильные (≥ 2×),True,190.0,0,True
+cusum_forget_0.99,45,2,сильные (≥ 2×),True,171.0,0,True
+cusum_lag_6-3,45,2,сильные (≥ 2×),True,188.0,0,True
+cusum_lag_12-6,45,2,сильные (≥ 2×),True,276.0,0,True
+v6_threshold_frozen,45,2,сильные (≥ 2×),True,209.0,0,True
+v6_threshold,46,2,"средние (1,5–2×)",True,175.0,0,True
+cusum_global,46,2,"средние (1,5–2×)",True,324.0,0,True
+cusum_forget_0.995,46,2,"средние (1,5–2×)",True,248.0,0,True
+cusum_forget_0.99,46,2,"средние (1,5–2×)",True,228.0,0,True
+cusum_lag_6-3,46,2,"средние (1,5–2×)",True,267.0,0,True
+cusum_lag_12-6,46,2,"средние (1,5–2×)",True,298.0,0,True
+v6_threshold_frozen,46,2,"средние (1,5–2×)",True,264.0,0,True
+v6_threshold,47,2,"средние (1,5–2×)",True,271.0,0,True
+cusum_global,47,2,"средние (1,5–2×)",False,,0,True
+cusum_forget_0.995,47,2,"средние (1,5–2×)",False,,0,True
+cusum_forget_0.99,47,2,"средние (1,5–2×)",True,295.0,0,True
+cusum_lag_6-3,47,2,"средние (1,5–2×)",False,,0,True
+cusum_lag_12-6,47,2,"средние (1,5–2×)",False,,0,True
+v6_threshold_frozen,47,2,"средние (1,5–2×)",False,,0,True
+v6_threshold,48,2,сильные (≥ 2×),True,215.0,0,True
+cusum_global,48,2,сильные (≥ 2×),True,343.0,0,True
+cusum_forget_0.995,48,2,сильные (≥ 2×),True,273.0,0,True
+cusum_forget_0.99,48,2,сильные (≥ 2×),True,250.0,0,True
+cusum_lag_6-3,48,2,сильные (≥ 2×),True,263.0,0,True
+cusum_lag_12-6,48,2,сильные (≥ 2×),True,313.0,0,True
+v6_threshold_frozen,48,2,сильные (≥ 2×),True,272.0,0,True
+v6_threshold,49,2,"средние (1,5–2×)",True,182.0,0,True
+cusum_global,49,2,"средние (1,5–2×)",True,298.0,0,True
+cusum_forget_0.995,49,2,"средние (1,5–2×)",True,220.0,0,True
+cusum_forget_0.99,49,2,"средние (1,5–2×)",True,197.0,0,True
+cusum_lag_6-3,49,2,"средние (1,5–2×)",True,228.0,0,True
+cusum_lag_12-6,49,2,"средние (1,5–2×)",True,256.0,0,True
+v6_threshold_frozen,49,2,"средние (1,5–2×)",True,261.0,0,True
+v6_threshold,50,2,сильные (≥ 2×),True,188.0,0,True
+cusum_global,50,2,сильные (≥ 2×),True,279.0,0,True
+cusum_forget_0.995,50,2,сильные (≥ 2×),True,220.0,0,True
+cusum_forget_0.99,50,2,сильные (≥ 2×),True,207.0,0,True
+cusum_lag_6-3,50,2,сильные (≥ 2×),True,239.0,0,True
+cusum_lag_12-6,50,2,сильные (≥ 2×),True,260.0,0,True
+v6_threshold_frozen,50,2,сильные (≥ 2×),True,195.0,0,True
+v6_threshold,51,2,сильные (≥ 2×),True,154.0,0,True
+cusum_global,51,2,сильные (≥ 2×),True,267.0,0,True
+cusum_forget_0.995,51,2,сильные (≥ 2×),True,192.0,0,True
+cusum_forget_0.99,51,2,сильные (≥ 2×),True,167.0,0,True
+cusum_lag_6-3,51,2,сильные (≥ 2×),True,208.0,0,True
+cusum_lag_12-6,51,2,сильные (≥ 2×),True,226.0,0,True
+v6_threshold_frozen,51,2,сильные (≥ 2×),True,224.0,0,True
+v6_threshold,52,2,сильные (≥ 2×),True,155.0,0,True
+cusum_global,52,2,сильные (≥ 2×),True,286.0,0,True
+cusum_forget_0.995,52,2,сильные (≥ 2×),True,210.0,0,True
+cusum_forget_0.99,52,2,сильные (≥ 2×),True,186.0,0,True
+cusum_lag_6-3,52,2,сильные (≥ 2×),True,218.0,0,True
+cusum_lag_12-6,52,2,сильные (≥ 2×),True,244.0,0,True
+v6_threshold_frozen,52,2,сильные (≥ 2×),True,233.0,0,True
+v6_threshold,53,2,"слабые (< 1,5×)",False,,0,True
+cusum_global,53,2,"слабые (< 1,5×)",False,,0,True
+cusum_forget_0.995,53,2,"слабые (< 1,5×)",False,,0,True
+cusum_forget_0.99,53,2,"слабые (< 1,5×)",False,,0,True
+cusum_lag_6-3,53,2,"слабые (< 1,5×)",False,,0,True
+cusum_lag_12-6,53,2,"слабые (< 1,5×)",False,,0,True
+v6_threshold_frozen,53,2,"слабые (< 1,5×)",False,,0,True
+v6_threshold,54,2,сильные (≥ 2×),True,225.0,0,True
+cusum_global,54,2,сильные (≥ 2×),True,337.0,0,True
+cusum_forget_0.995,54,2,сильные (≥ 2×),True,265.0,0,True
+cusum_forget_0.99,54,2,сильные (≥ 2×),True,252.0,0,True
+cusum_lag_6-3,54,2,сильные (≥ 2×),True,260.0,0,True
+cusum_lag_12-6,54,2,сильные (≥ 2×),True,281.0,0,True
+v6_threshold_frozen,54,2,сильные (≥ 2×),True,278.0,0,True
+v6_threshold,55,2,сильные (≥ 2×),True,128.0,0,True
+cusum_global,55,2,сильные (≥ 2×),True,246.0,0,True
+cusum_forget_0.995,55,2,сильные (≥ 2×),True,176.0,0,True
+cusum_forget_0.99,55,2,сильные (≥ 2×),True,152.0,0,True
+cusum_lag_6-3,55,2,сильные (≥ 2×),True,193.0,0,True
+cusum_lag_12-6,55,2,сильные (≥ 2×),True,226.0,0,True
+v6_threshold_frozen,55,2,сильные (≥ 2×),True,192.0,0,True
+v6_threshold,56,2,сильные (≥ 2×),True,214.0,0,True
+cusum_global,56,2,сильные (≥ 2×),True,308.0,0,True
+cusum_forget_0.995,56,2,сильные (≥ 2×),True,233.0,0,True
+cusum_forget_0.99,56,2,сильные (≥ 2×),True,216.0,0,True
+cusum_lag_6-3,56,2,сильные (≥ 2×),True,228.0,0,True
+cusum_lag_12-6,56,2,сильные (≥ 2×),True,272.0,0,True
+v6_threshold_frozen,56,2,сильные (≥ 2×),True,278.0,0,True
+v6_threshold,57,2,сильные (≥ 2×),True,140.0,0,True
+cusum_global,57,2,сильные (≥ 2×),True,251.0,0,True
+cusum_forget_0.995,57,2,сильные (≥ 2×),True,181.0,0,True
+cusum_forget_0.99,57,2,сильные (≥ 2×),True,162.0,0,True
+cusum_lag_6-3,57,2,сильные (≥ 2×),True,186.0,0,True
+cusum_lag_12-6,57,2,сильные (≥ 2×),True,228.0,0,True
+v6_threshold_frozen,57,2,сильные (≥ 2×),True,172.0,0,True
+v6_threshold,58,2,"средние (1,5–2×)",True,201.0,0,True
+cusum_global,58,2,"средние (1,5–2×)",True,323.0,0,True
+cusum_forget_0.995,58,2,"средние (1,5–2×)",True,246.0,0,True
+cusum_forget_0.99,58,2,"средние (1,5–2×)",True,231.0,0,True
+cusum_lag_6-3,58,2,"средние (1,5–2×)",True,253.0,0,True
+cusum_lag_12-6,58,2,"средние (1,5–2×)",True,327.0,0,True
+v6_threshold_frozen,58,2,"средние (1,5–2×)",True,241.0,0,True
+v6_threshold,59,2,"средние (1,5–2×)",True,343.0,0,True
+cusum_global,59,2,"средние (1,5–2×)",False,,0,True
+cusum_forget_0.995,59,2,"средние (1,5–2×)",False,,0,True
+cusum_forget_0.99,59,2,"средние (1,5–2×)",True,367.0,0,True
+cusum_lag_6-3,59,2,"средние (1,5–2×)",True,358.0,0,True
+cusum_lag_12-6,59,2,"средние (1,5–2×)",False,,0,True
+v6_threshold_frozen,59,2,"средние (1,5–2×)",False,,0,True
+v6_threshold,60,3,сильные (≥ 2×),True,82.0,0,True
+cusum_global,60,3,сильные (≥ 2×),True,182.0,0,True
+cusum_forget_0.995,60,3,сильные (≥ 2×),True,128.0,0,True
+cusum_forget_0.99,60,3,сильные (≥ 2×),True,113.0,0,True
+cusum_lag_6-3,60,3,сильные (≥ 2×),True,136.0,0,True
+cusum_lag_12-6,60,3,сильные (≥ 2×),True,165.0,0,True
+v6_threshold_frozen,60,3,сильные (≥ 2×),True,96.0,0,True
+v6_threshold,61,3,сильные (≥ 2×),True,85.0,0,True
+cusum_global,61,3,сильные (≥ 2×),True,196.0,0,True
+cusum_forget_0.995,61,3,сильные (≥ 2×),True,139.0,0,True
+cusum_forget_0.99,61,3,сильные (≥ 2×),True,123.0,0,True
+cusum_lag_6-3,61,3,сильные (≥ 2×),True,143.0,0,True
+cusum_lag_12-6,61,3,сильные (≥ 2×),True,174.0,0,True
+v6_threshold_frozen,61,3,сильные (≥ 2×),True,100.0,0,True
+v6_threshold,62,3,сильные (≥ 2×),True,103.0,0,True
+cusum_global,62,3,сильные (≥ 2×),True,207.0,0,True
+cusum_forget_0.995,62,3,сильные (≥ 2×),True,149.0,0,True
+cusum_forget_0.99,62,3,сильные (≥ 2×),True,132.0,0,True
+cusum_lag_6-3,62,3,сильные (≥ 2×),True,154.0,0,True
+cusum_lag_12-6,62,3,сильные (≥ 2×),True,180.0,0,True
+v6_threshold_frozen,62,3,сильные (≥ 2×),True,128.0,0,True
+v6_threshold,63,3,сильные (≥ 2×),True,79.0,0,True
+cusum_global,63,3,сильные (≥ 2×),True,189.0,0,True
+cusum_forget_0.995,63,3,сильные (≥ 2×),True,135.0,0,True
+cusum_forget_0.99,63,3,сильные (≥ 2×),True,119.0,0,True
+cusum_lag_6-3,63,3,сильные (≥ 2×),True,143.0,0,True
+cusum_lag_12-6,63,3,сильные (≥ 2×),True,172.0,0,True
+v6_threshold_frozen,63,3,сильные (≥ 2×),True,95.0,0,True
+v6_threshold,64,3,сильные (≥ 2×),True,103.0,0,True
+cusum_global,64,3,сильные (≥ 2×),True,219.0,0,True
+cusum_forget_0.995,64,3,сильные (≥ 2×),True,157.0,0,True
+cusum_forget_0.99,64,3,сильные (≥ 2×),True,139.0,0,True
+cusum_lag_6-3,64,3,сильные (≥ 2×),True,157.0,0,True
+cusum_lag_12-6,64,3,сильные (≥ 2×),True,191.0,0,True
+v6_threshold_frozen,64,3,сильные (≥ 2×),True,146.0,0,True
+v6_threshold,65,3,сильные (≥ 2×),True,68.0,0,True
+cusum_global,65,3,сильные (≥ 2×),True,177.0,0,True
+cusum_forget_0.995,65,3,сильные (≥ 2×),True,119.0,0,True
+cusum_forget_0.99,65,3,сильные (≥ 2×),True,104.0,0,True
+cusum_lag_6-3,65,3,сильные (≥ 2×),True,122.0,0,True
+cusum_lag_12-6,65,3,сильные (≥ 2×),True,152.0,0,True
+v6_threshold_frozen,65,3,сильные (≥ 2×),True,75.0,0,True
+v6_threshold,66,3,сильные (≥ 2×),True,64.0,0,True
+cusum_global,66,3,сильные (≥ 2×),True,172.0,0,True
+cusum_forget_0.995,66,3,сильные (≥ 2×),True,116.0,0,True
+cusum_forget_0.99,66,3,сильные (≥ 2×),True,101.0,0,True
+cusum_lag_6-3,66,3,сильные (≥ 2×),True,125.0,0,True
+cusum_lag_12-6,66,3,сильные (≥ 2×),True,146.0,0,True
+v6_threshold_frozen,66,3,сильные (≥ 2×),True,76.0,0,True
+v6_threshold,67,3,"средние (1,5–2×)",True,119.0,0,True
+cusum_global,67,3,"средние (1,5–2×)",True,224.0,0,True
+cusum_forget_0.995,67,3,"средние (1,5–2×)",True,166.0,0,True
+cusum_forget_0.99,67,3,"средние (1,5–2×)",True,151.0,0,True
+cusum_lag_6-3,67,3,"средние (1,5–2×)",True,172.0,0,True
+cusum_lag_12-6,67,3,"средние (1,5–2×)",True,202.0,0,True
+v6_threshold_frozen,67,3,"средние (1,5–2×)",True,138.0,0,True
+v6_threshold,68,3,сильные (≥ 2×),True,82.0,0,True
+cusum_global,68,3,сильные (≥ 2×),True,187.0,0,True
+cusum_forget_0.995,68,3,сильные (≥ 2×),True,132.0,0,True
+cusum_forget_0.99,68,3,сильные (≥ 2×),True,116.0,0,True
+cusum_lag_6-3,68,3,сильные (≥ 2×),True,145.0,0,True
+cusum_lag_12-6,68,3,сильные (≥ 2×),True,166.0,0,True
+v6_threshold_frozen,68,3,сильные (≥ 2×),True,95.0,0,True
+v6_threshold,69,3,сильные (≥ 2×),True,80.0,0,True
+cusum_global,69,3,сильные (≥ 2×),True,182.0,0,True
+cusum_forget_0.995,69,3,сильные (≥ 2×),True,127.0,0,True
+cusum_forget_0.99,69,3,сильные (≥ 2×),True,112.0,0,True
+cusum_lag_6-3,69,3,сильные (≥ 2×),True,133.0,0,True
+cusum_lag_12-6,69,3,сильные (≥ 2×),True,158.0,0,True
+v6_threshold_frozen,69,3,сильные (≥ 2×),True,95.0,0,True
+v6_threshold,70,3,"средние (1,5–2×)",True,71.0,0,True
+cusum_global,70,3,"средние (1,5–2×)",True,179.0,0,True
+cusum_forget_0.995,70,3,"средние (1,5–2×)",True,118.0,0,True
+cusum_forget_0.99,70,3,"средние (1,5–2×)",True,102.0,0,True
+cusum_lag_6-3,70,3,"средние (1,5–2×)",True,124.0,0,True
+cusum_lag_12-6,70,3,"средние (1,5–2×)",True,149.0,0,True
+v6_threshold_frozen,70,3,"средние (1,5–2×)",True,81.0,0,True
+v6_threshold,71,3,сильные (≥ 2×),True,72.0,0,True
+cusum_global,71,3,сильные (≥ 2×),True,169.0,0,True
+cusum_forget_0.995,71,3,сильные (≥ 2×),True,117.0,0,True
+cusum_forget_0.99,71,3,сильные (≥ 2×),True,103.0,0,True
+cusum_lag_6-3,71,3,сильные (≥ 2×),True,133.0,0,True
+cusum_lag_12-6,71,3,сильные (≥ 2×),True,145.0,0,True
+v6_threshold_frozen,71,3,сильные (≥ 2×),True,85.0,0,True
+v6_threshold,72,3,сильные (≥ 2×),True,65.0,0,True
+cusum_global,72,3,сильные (≥ 2×),True,176.0,0,True
+cusum_forget_0.995,72,3,сильные (≥ 2×),True,116.0,0,True
+cusum_forget_0.99,72,3,сильные (≥ 2×),True,101.0,0,True
+cusum_lag_6-3,72,3,сильные (≥ 2×),True,130.0,0,True
+cusum_lag_12-6,72,3,сильные (≥ 2×),True,153.0,0,True
+v6_threshold_frozen,72,3,сильные (≥ 2×),True,73.0,0,True
+v6_threshold,73,3,сильные (≥ 2×),True,70.0,0,True
+cusum_global,73,3,сильные (≥ 2×),True,167.0,0,True
+cusum_forget_0.995,73,3,сильные (≥ 2×),True,114.0,0,True
+cusum_forget_0.99,73,3,сильные (≥ 2×),True,100.0,0,True
+cusum_lag_6-3,73,3,сильные (≥ 2×),True,130.0,0,True
+cusum_lag_12-6,73,3,сильные (≥ 2×),True,147.0,0,True
+v6_threshold_frozen,73,3,сильные (≥ 2×),True,84.0,0,True
+v6_threshold,74,3,сильные (≥ 2×),True,47.0,0,True
+cusum_global,74,3,сильные (≥ 2×),True,142.0,0,True
+cusum_forget_0.995,74,3,сильные (≥ 2×),True,89.0,0,True
+cusum_forget_0.99,74,3,сильные (≥ 2×),True,77.0,0,True
+cusum_lag_6-3,74,3,сильные (≥ 2×),True,102.0,0,True
+cusum_lag_12-6,74,3,сильные (≥ 2×),True,124.0,0,True
+v6_threshold_frozen,74,3,сильные (≥ 2×),True,55.0,0,True
+v6_threshold,75,3,сильные (≥ 2×),True,88.0,0,True
+cusum_global,75,3,сильные (≥ 2×),True,195.0,0,True
+cusum_forget_0.995,75,3,сильные (≥ 2×),True,138.0,0,True
+cusum_forget_0.99,75,3,сильные (≥ 2×),True,122.0,0,True
+cusum_lag_6-3,75,3,сильные (≥ 2×),True,142.0,0,True
+cusum_lag_12-6,75,3,сильные (≥ 2×),True,169.0,0,True
+v6_threshold_frozen,75,3,сильные (≥ 2×),True,101.0,0,True
+v6_threshold,76,3,сильные (≥ 2×),True,69.0,0,True
+cusum_global,76,3,сильные (≥ 2×),True,171.0,0,True
+cusum_forget_0.995,76,3,сильные (≥ 2×),True,115.0,0,True
+cusum_forget_0.99,76,3,сильные (≥ 2×),True,102.0,0,True
+cusum_lag_6-3,76,3,сильные (≥ 2×),True,128.0,0,True
+cusum_lag_12-6,76,3,сильные (≥ 2×),True,160.0,0,True
+v6_threshold_frozen,76,3,сильные (≥ 2×),True,81.0,0,True
+v6_threshold,77,3,сильные (≥ 2×),True,93.0,0,True
+cusum_global,77,3,сильные (≥ 2×),True,199.0,0,True
+cusum_forget_0.995,77,3,сильные (≥ 2×),True,143.0,0,True
+cusum_forget_0.99,77,3,сильные (≥ 2×),True,127.0,0,True
+cusum_lag_6-3,77,3,сильные (≥ 2×),True,158.0,0,True
+cusum_lag_12-6,77,3,сильные (≥ 2×),True,181.0,0,True
+v6_threshold_frozen,77,3,сильные (≥ 2×),True,113.0,0,True
+v6_threshold,78,3,сильные (≥ 2×),True,77.0,0,True
+cusum_global,78,3,сильные (≥ 2×),True,179.0,0,True
+cusum_forget_0.995,78,3,сильные (≥ 2×),True,122.0,0,True
+cusum_forget_0.99,78,3,сильные (≥ 2×),True,106.0,0,True
+cusum_lag_6-3,78,3,сильные (≥ 2×),True,127.0,0,True
+cusum_lag_12-6,78,3,сильные (≥ 2×),True,166.0,0,True
+v6_threshold_frozen,78,3,сильные (≥ 2×),True,97.0,0,True
+v6_threshold,79,3,сильные (≥ 2×),True,98.0,0,True
+cusum_global,79,3,сильные (≥ 2×),True,198.0,0,True
+cusum_forget_0.995,79,3,сильные (≥ 2×),True,141.0,0,True
+cusum_forget_0.99,79,3,сильные (≥ 2×),True,126.0,0,True
+cusum_lag_6-3,79,3,сильные (≥ 2×),True,148.0,0,True
+cusum_lag_12-6,79,3,сильные (≥ 2×),True,171.0,0,True
+v6_threshold_frozen,79,3,сильные (≥ 2×),True,114.0,0,True
+v6_threshold,80,3,сильные (≥ 2×),True,57.0,0,True
+cusum_global,80,3,сильные (≥ 2×),True,161.0,0,True
+cusum_forget_0.995,80,3,сильные (≥ 2×),True,106.0,0,True
+cusum_forget_0.99,80,3,сильные (≥ 2×),True,92.0,0,True
+cusum_lag_6-3,80,3,сильные (≥ 2×),True,111.0,0,True
+cusum_lag_12-6,80,3,сильные (≥ 2×),True,136.0,0,True
+v6_threshold_frozen,80,3,сильные (≥ 2×),True,68.0,0,True
+v6_threshold,81,3,сильные (≥ 2×),True,63.0,0,True
+cusum_global,81,3,сильные (≥ 2×),True,167.0,0,True
+cusum_forget_0.995,81,3,сильные (≥ 2×),True,113.0,0,True
+cusum_forget_0.99,81,3,сильные (≥ 2×),True,98.0,0,True
+cusum_lag_6-3,81,3,сильные (≥ 2×),True,118.0,0,True
+cusum_lag_12-6,81,3,сильные (≥ 2×),True,152.0,0,True
+v6_threshold_frozen,81,3,сильные (≥ 2×),True,79.0,0,True
+v6_threshold,82,3,сильные (≥ 2×),True,90.0,0,True
+cusum_global,82,3,сильные (≥ 2×),True,195.0,0,True
+cusum_forget_0.995,82,3,сильные (≥ 2×),True,140.0,0,True
+cusum_forget_0.99,82,3,сильные (≥ 2×),True,126.0,0,True
+cusum_lag_6-3,82,3,сильные (≥ 2×),True,152.0,0,True
+cusum_lag_12-6,82,3,сильные (≥ 2×),True,184.0,0,True
+v6_threshold_frozen,82,3,сильные (≥ 2×),True,104.0,0,True
+v6_threshold,83,3,сильные (≥ 2×),True,78.0,0,True
+cusum_global,83,3,сильные (≥ 2×),True,184.0,0,True
+cusum_forget_0.995,83,3,сильные (≥ 2×),True,129.0,0,True
+cusum_forget_0.99,83,3,сильные (≥ 2×),True,113.0,0,True
+cusum_lag_6-3,83,3,сильные (≥ 2×),True,140.0,0,True
+cusum_lag_12-6,83,3,сильные (≥ 2×),True,164.0,0,True
+v6_threshold_frozen,83,3,сильные (≥ 2×),True,94.0,0,True
+v6_threshold,84,3,сильные (≥ 2×),True,55.0,0,True
+cusum_global,84,3,сильные (≥ 2×),True,156.0,0,True
+cusum_forget_0.995,84,3,сильные (≥ 2×),True,103.0,0,True
+cusum_forget_0.99,84,3,сильные (≥ 2×),True,91.0,0,True
+cusum_lag_6-3,84,3,сильные (≥ 2×),True,111.0,0,True
+cusum_lag_12-6,84,3,сильные (≥ 2×),True,150.0,0,True
+v6_threshold_frozen,84,3,сильные (≥ 2×),True,76.0,0,True
+v6_threshold,85,3,сильные (≥ 2×),True,65.0,0,True
+cusum_global,85,3,сильные (≥ 2×),True,171.0,0,True
+cusum_forget_0.995,85,3,сильные (≥ 2×),True,117.0,0,True
+cusum_forget_0.99,85,3,сильные (≥ 2×),True,102.0,0,True
+cusum_lag_6-3,85,3,сильные (≥ 2×),True,117.0,0,True
+cusum_lag_12-6,85,3,сильные (≥ 2×),True,139.0,0,True
+v6_threshold_frozen,85,3,сильные (≥ 2×),True,87.0,0,True
+v6_threshold,86,3,"средние (1,5–2×)",True,115.0,0,True
+cusum_global,86,3,"средние (1,5–2×)",True,222.0,0,True
+cusum_forget_0.995,86,3,"средние (1,5–2×)",True,163.0,0,True
+cusum_forget_0.99,86,3,"средние (1,5–2×)",True,147.0,0,True
+cusum_lag_6-3,86,3,"средние (1,5–2×)",True,169.0,0,True
+cusum_lag_12-6,86,3,"средние (1,5–2×)",True,203.0,0,True
+v6_threshold_frozen,86,3,"средние (1,5–2×)",True,145.0,0,True
+v6_threshold,87,3,"средние (1,5–2×)",True,78.0,0,True
+cusum_global,87,3,"средние (1,5–2×)",True,188.0,0,True
+cusum_forget_0.995,87,3,"средние (1,5–2×)",True,128.0,0,True
+cusum_forget_0.99,87,3,"средние (1,5–2×)",True,112.0,0,True
+cusum_lag_6-3,87,3,"средние (1,5–2×)",True,135.0,0,True
+cusum_lag_12-6,87,3,"средние (1,5–2×)",True,169.0,0,True
+v6_threshold_frozen,87,3,"средние (1,5–2×)",True,91.0,0,True
+v6_threshold,88,3,сильные (≥ 2×),True,61.0,0,True
+cusum_global,88,3,сильные (≥ 2×),True,165.0,0,True
+cusum_forget_0.995,88,3,сильные (≥ 2×),True,110.0,0,True
+cusum_forget_0.99,88,3,сильные (≥ 2×),True,96.0,0,True
+cusum_lag_6-3,88,3,сильные (≥ 2×),True,115.0,0,True
+cusum_lag_12-6,88,3,сильные (≥ 2×),True,138.0,0,True
+v6_threshold_frozen,88,3,сильные (≥ 2×),True,75.0,0,True
+v6_threshold,89,3,сильные (≥ 2×),True,49.0,0,True
+cusum_global,89,3,сильные (≥ 2×),True,147.0,0,True
+cusum_forget_0.995,89,3,сильные (≥ 2×),True,100.0,0,True
+cusum_forget_0.99,89,3,сильные (≥ 2×),True,87.0,0,True
+cusum_lag_6-3,89,3,сильные (≥ 2×),True,125.0,0,True
+cusum_lag_12-6,89,3,сильные (≥ 2×),True,129.0,0,True
+v6_threshold_frozen,89,3,сильные (≥ 2×),True,59.0,0,True
